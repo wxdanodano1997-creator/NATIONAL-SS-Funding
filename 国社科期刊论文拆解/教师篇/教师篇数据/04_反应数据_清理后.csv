@@ -6633,7 +6633,7 @@ P75,中年,57,汉语,河流,river,1,灌溉,灌溉,有效,否,否,,,否
 P75,中年,57,汉语,河流,river,2,流淌,流淌,有效,否,否,,,否
 P75,中年,57,汉语,河流,river,3,干涸,干涸,有效,否,否,,,否
 P75,中年,57,汉语,睡,sleep,1,上床,上床,有效,否,否,,,否
-P75,中年,57,汉语,睡,sleep,2,打嚊,打嚊,有效,否,否,,待判定：刺激词“睡”；可能是“打鼾”或“打呼”,否
+P75,中年,57,汉语,睡,sleep,2,打嚊,打鼾,有效,否,否,错别字,,否
 P75,中年,57,汉语,睡,sleep,3,宾馆,宾馆,有效,否,否,,,否
 P75,中年,57,汉语,微笑,smile,1,快乐的,快乐,有效,否,否,去掉形容词词尾“的”,,否
 P75,中年,57,汉语,微笑,smile,2,好运,好运,有效,否,否,,,否
@@ -11859,7 +11859,7 @@ P17,青年,38,英语,微笑,smile,1,sunshine,sunshine,有效,否,否,,,否
 P17,青年,38,英语,微笑,smile,2,warm,warm,有效,否,否,,,否
 P17,青年,38,英语,微笑,smile,3,innocent,innocent,有效,否,否,,,否
 P17,青年,38,英语,柔软的,soft,1,skin,skin,有效,否,否,,,否
-P17,青年,38,英语,柔软的,soft,2,clond,clond,有效,否,否,,待判定：刺激词soft；也可能是blond,否
+P17,青年,38,英语,柔软的,soft,2,clond,cloud,有效,否,否,拼写错误,,否
 P17,青年,38,英语,柔软的,soft,3,bed,bed,有效,否,否,,,否
 P17,青年,38,英语,特定的,specific,1,detail,detail,有效,否,否,,,否
 P17,青年,38,英语,特定的,specific,2,tiny,tiny,有效,否,否,,,否
@@ -13443,7 +13443,7 @@ P35,中青年,42,英语,热的,hot,1,Weather,weather,有效,否,否,形式规范
 P35,中青年,42,英语,热的,hot,2,Climate,climate,有效,否,否,形式规范（标点、空格、大小写）,,否
 P35,中青年,42,英语,热的,hot,3,Dog,dog,有效,否,否,形式规范（标点、空格、大小写）,,否
 P35,中青年,42,英语,暗指,imply,1,Heart,heart,有效,否,否,形式规范（标点、空格、大小写）,,否
-P35,中青年,42,英语,暗指,imply,2,Implification,implification,有效,否,否,形式规范（标点、空格、大小写）,待判定：刺激词imply；也可能是simplification,否
+P35,中青年,42,英语,暗指,imply,2,Implification,implification,有效,否,否,形式规范（标点、空格、大小写）,,否
 P35,中青年,42,英语,暗指,imply,3,Action,action,有效,否,否,形式规范（标点、空格、大小写）,,否
 P35,中青年,42,英语,厨房,kitchen,1,Mum,mum,有效,否,否,形式规范（标点、空格、大小写）,,否
 P35,中青年,42,英语,厨房,kitchen,2,Smell,smell,有效,否,否,形式规范（标点、空格、大小写）,,否
@@ -15930,7 +15930,7 @@ P62,中年,57,英语,白色的,white,1,black,black,有效,否,否,,,否
 P62,中年,57,英语,白色的,white,2,whiteboard,whiteboard,有效,否,否,,,否
 P62,中年,57,英语,白色的,white,3,white collar,white collar,有效,是,否,,,否
 P63,中年,53,英语,尝试,attempt,1,try,try,有效,否,否,,,否
-P63,中年,53,英语,尝试,attempt,2,comtempt,comtempt,有效,否,否,,待判定：刺激词attempt；也可能是attempt的误拼,否
+P63,中年,53,英语,尝试,attempt,2,comtempt,comtempt,有效,否,否,,,否
 P63,中年,53,英语,尝试,attempt,3,tempt,tempt,有效,否,否,,,否
 P63,中年,53,英语,吸引,attract,1,disttract,distract,有效,否,否,拼写错误,,否
 P63,中年,53,英语,吸引,attract,2,attractive,attractive,有效,否,否,,,否
@@ -19222,7 +19222,7 @@ P99,老年,68,英语,和平,peace,2,quiet,quiet,有效,否,否,,,否
 P99,老年,68,英语,和平,peace,3,unite,unite,有效,否,否,,,否
 P99,老年,68,英语,偏向,prefer,1,refuse,refuse,有效,否,否,,,否
 P99,老年,68,英语,偏向,prefer,2,intent,intent,有效,否,否,,,否
-P99,老年,68,英语,偏向,prefer,3,pretent,pretent,有效,否,否,,待判定：刺激词prefer；也可能是present/pretext,否
+P99,老年,68,英语,偏向,prefer,3,pretent,pretent,有效,否,否,,,否
 P99,老年,68,英语,适当的,proper,1,speach,speach,有效,否,否,,,否
 P99,老年,68,英语,适当的,proper,2,action,action,有效,否,否,,,否
 P99,老年,68,英语,适当的,proper,3,manner,manner,有效,否,否,,,否
@@ -19439,7 +19439,7 @@ P101,老年,61,英语,价值,value,3,Finance.,finance,有效,否,否,形式规�
 P101,老年,61,英语,白色的,white,1,A white wall,a white wall,有效,是,否,形式规范（标点、空格、大小写）,,否
 P101,老年,61,英语,白色的,white,2,Snow.,snow,有效,否,否,形式规范（标点、空格、大小写）,,否
 P101,老年,61,英语,白色的,white,3,White people.,white people,有效,是,否,形式规范（标点、空格、大小写）,,否
-P102,老年,62,英语,尝试,attempt,1,bravity,bravity,有效,否,否,,待判定：刺激词attempt；也可能是brevity,否
+P102,老年,62,英语,尝试,attempt,1,bravity,bravity,有效,否,否,,,否
 P102,老年,62,英语,尝试,attempt,2,cowardice,cowardice,有效,否,否,,,否
 P102,老年,62,英语,尝试,attempt,3,always,always,有效,否,否,,,否
 P102,老年,62,英语,吸引,attract,1,intellect,intellect,有效,否,否,,,否
@@ -20212,7 +20212,7 @@ P110,老年,61,英语,和平,peace,2,calm,calm,有效,否,否,,,否
 P110,老年,61,英语,和平,peace,3,friendly,friendly,有效,否,否,,,否
 P110,老年,61,英语,偏向,prefer,1,like,like,有效,否,否,,,否
 P110,老年,61,英语,偏向,prefer,2,want,want,有效,否,否,,,否
-P110,老年,61,英语,偏向,prefer,3,inclinde,inclinde,有效,否,否,,待判定：刺激词prefer；也可能是incline,否
+P110,老年,61,英语,偏向,prefer,3,inclinde,inclinde,有效,否,否,,,否
 P110,老年,61,英语,适当的,proper,1,right,right,有效,否,否,,,否
 P110,老年,61,英语,适当的,proper,2,good,good,有效,否,否,,,否
 P110,老年,61,英语,适当的,proper,3,nuce,nuce,有效,否,否,,,否

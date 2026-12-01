@@ -45,7 +45,7 @@
 | 英语名词复数、动词第三人称单数还原为原形（如 flowers→flower、women→woman）；-ing、-ed、比较级等**保留原样** | — | 176 |
 | 英式拼写改为美式（如 colour→color） | — | 15 |
 | 连字符改为空格（如 ice-cream→ice cream） | — | 11 |
-| 拼写错误、错别字更正（逐条见校对表） | 1 | 111 |
+| 拼写错误、错别字更正（逐条见校对表） | 2 | 112 |
 | 输入法或语音转写造成的异常字符（如 seα→sea、Friend的→friend） | 1 | 10 |
 | 合成词补空格（如 sittingroom→sitting room） | — | 4 |
 
@@ -72,18 +72,8 @@
 - **同题重复**：同一被试对同一刺激词写了两次相同的反应（共17处）。后出现的那个标为“是”。
 - **疑似语音输入被试**：P69、P72、P91、P107 的汉语反应。
 
-## 需要你确认的项目（`06_待人工判定清单.csv`）
+## 人工确认（`06_待人工判定清单.csv`）
 
-1. **7个不确定的拼写**：目前保留原样，未更正。确认后，在校对表中把“确定性”改为“高”并填写“更正为”，再重新运行脚本即可。
-
-   | 刺激词 | 原始反应 | 可能的意思 |
-   |---|---|---|
-   | soft | clond | cloud？blond？ |
-   | imply | Implification | implication？simplification？ |
-   | attempt | comtempt | contempt？attempt 的误拼？ |
-   | prefer | pretent | pretend？present？ |
-   | attempt | bravity | bravery？brevity？ |
-   | prefer | inclinde | inclined？incline？ |
-   | 睡 | 打嚊 | 打鼾？打呼？ |
+1. **7个不确定的拼写**：已于12月1日确认。clond 更正为 cloud，打嚊 更正为 打鼾；Implification、comtempt、pretent、bravity、inclinde 保留原样。
 
 2. **4名疑似语音输入被试的汉语反应**（360条）：请浏览一遍，看是否有语音识别造成的同音错字。这类错误是真实存在的词，程序无法自动识别。如有，在校对表中补充更正即可。

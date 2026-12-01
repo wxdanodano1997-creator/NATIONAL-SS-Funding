@@ -1,11 +1,4 @@
 ﻿被试编号,语言,刺激词_英,反应位置,原始反应,清理后反应,待人工判定,类别
-P75,汉语,sleep,2,打嚊,打嚊,待判定：刺激词“睡”；可能是“打鼾”或“打呼”,拼写不确定
-P17,英语,soft,2,clond,clond,待判定：刺激词soft；也可能是blond,拼写不确定
-P35,英语,imply,2,Implification,implification,待判定：刺激词imply；也可能是simplification,拼写不确定
-P63,英语,attempt,2,comtempt,comtempt,待判定：刺激词attempt；也可能是attempt的误拼,拼写不确定
-P99,英语,prefer,3,pretent,pretent,待判定：刺激词prefer；也可能是present/pretext,拼写不确定
-P102,英语,attempt,1,bravity,bravity,待判定：刺激词attempt；也可能是brevity,拼写不确定
-P110,英语,prefer,3,inclinde,inclinde,待判定：刺激词prefer；也可能是incline,拼写不确定
 P69,汉语,attempt,1,试着,试着,请检查是否有语音识别造成的同音错字,语音输入核查
 P69,汉语,attempt,2,努力。,努力,请检查是否有语音识别造成的同音错字,语音输入核查
 P69,汉语,attempt,3,试一试。,试一试,请检查是否有语音识别造成的同音错字,语音输入核查

@@ -558,6 +558,7 @@ P75,汉语,dog,2,忠诚的,忠诚,有效,去掉形容词词尾“的”
 P75,汉语,mental,3,身体的,身体,有效,去掉形容词词尾“的”
 P75,汉语,proper,3,合适的,合适,有效,去掉形容词词尾“的”
 P75,汉语,realize,3,快乐的,快乐,有效,去掉形容词词尾“的”
+P75,汉语,sleep,2,打嚊,打鼾,有效,错别字
 P75,汉语,smile,1,快乐的,快乐,有效,去掉形容词词尾“的”
 P75,汉语,value,1,值钱的,值钱,有效,去掉形容词词尾“的”
 P76,汉语,complex,1,简单的,简单,有效,去掉形容词词尾“的”
@@ -1368,6 +1369,7 @@ P16,英语,white,2, Black.,black,有效,形式规范（标点、空格、大小�
 P16,英语,white,3, Clean.,clean,有效,形式规范（标点、空格、大小写）
 P17,英语,imply,1,connocation,connotation,有效,拼写错误
 P17,英语,realize,3,cousciousness,consciousness,有效,拼写错误
+P17,英语,soft,2,clond,cloud,有效,拼写错误
 P18,英语,attempt,1, Try.,try,有效,形式规范（标点、空格、大小写）
 P18,英语,attempt,2, Courage.,courage,有效,形式规范（标点、空格、大小写）
 P18,英语,attract,1, Absorb.,absorb,有效,形式规范（标点、空格、大小写）

@@ -135,15 +135,15 @@
 英语,chatgpt,chatgpt,非标准但有意义的产出，保留原样,高,学习者自造词、专名或罕用词，不改写
 英语,hylic,hylic,非标准但有意义的产出，保留原样,高,学习者自造词、专名或罕用词，不改写
 英语,vblog,vblog,非标准但有意义的产出，保留原样,高,学习者自造词、专名或罕用词，不改写
-英语,clond,cloud,拼写错误（不确定）,待判定,刺激词soft；也可能是blond
-英语,comtempt,contempt,拼写错误（不确定）,待判定,刺激词attempt；也可能是attempt的误拼
-英语,pretent,pretend,拼写错误（不确定）,待判定,刺激词prefer；也可能是present/pretext
-英语,bravity,bravery,拼写错误（不确定）,待判定,刺激词attempt；也可能是brevity
-英语,inclinde,inclined,拼写错误（不确定）,待判定,刺激词prefer；也可能是incline
-英语,implification,implication,拼写错误（不确定）,待判定,刺激词imply；也可能是simplification
+英语,clond,cloud,拼写错误,高,已确认
+英语,comtempt,comtempt,非标准但有意义的产出，保留原样,高,已确认保留原样
+英语,pretent,pretent,非标准但有意义的产出，保留原样,高,已确认保留原样
+英语,bravity,bravity,非标准但有意义的产出，保留原样,高,已确认保留原样
+英语,inclinde,inclinde,非标准但有意义的产出，保留原样,高,已确认保留原样
+英语,implification,implification,非标准但有意义的产出，保留原样,高,已确认保留原样
 汉语,傍敲侧击,旁敲侧击,错别字,高,
 汉语,l偏离,偏离,混入字母,高,
-汉语,打嚊,打嚊,疑似错别字,待判定,刺激词“睡”；可能是“打鼾”或“打呼”
+汉语,打嚊,打鼾,错别字,高,已确认
 汉语,a lucky dog,,非目标语言（汉语任务中的英语反应）,高,记为无效
 汉语,peace,,非目标语言（汉语任务中的英语反应）,高,记为无效
 汉语,sleep,,非目标语言（汉语任务中的英语反应）,高,记为无效
