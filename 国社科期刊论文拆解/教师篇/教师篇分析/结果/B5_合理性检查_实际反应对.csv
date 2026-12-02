@@ -1,0 +1,73 @@
+﻿语言,刺激词,类别,反应1,反应2,余弦距离
+汉语,attempt,最近,做,一次又一次,0.224
+汉语,attempt,最近,新事物,做,0.257
+汉语,attempt,最近,试验,实验,0.26
+汉语,attempt,最远,试一试,做,0.875
+汉语,attempt,最远,试试,新品,0.891
+汉语,attempt,最远,新事物,试一试,0.912
+汉语,attract,最近,魅力,有魅力,0.124
+汉语,attract,最近,有魅力,人,0.254
+汉语,attract,最近,漂亮,有魅力,0.339
+汉语,attract,最远,注意力,老公,0.886
+汉语,attract,最远,磁铁,引来,0.899
+汉语,attract,最远,爱慕,引来,0.9
+汉语,climb,最近,爬架,高,0.257
+汉语,climb,最近,山,高,0.273
+汉语,climb,最近,山,爬架,0.284
+汉语,climb,最远,山脉,跌落,0.849
+汉语,climb,最远,山峰,手脚并用,0.876
+汉语,climb,最远,山峰,进步,0.894
+汉语,complex,最近,情感,感情,0.191
+汉语,complex,最近,问题,难题,0.215
+汉语,complex,最近,问题,情况,0.257
+汉语,complex,最远,人际关系,人,0.93
+汉语,complex,最远,人际关系,计划,0.976
+汉语,complex,最远,人际关系,案子,0.978
+汉语,computer,最近,计算,数据,0.255
+汉语,computer,最近,电脑,计算,0.272
+汉语,computer,最近,电脑,软件,0.277
+汉语,computer,最远,cpu,电,0.859
+汉语,computer,最远,网友,工程师,0.867
+汉语,computer,最远,cpu,便利,0.869
+汉语,dog,最近,猫,狗嵬子,0.177
+汉语,dog,最近,猫,猪,0.201
+汉语,dog,最近,猪,鸡,0.232
+汉语,dog,最远,拉布拉多,鸡,0.941
+汉语,dog,最远,拉布拉多,人,0.966
+汉语,dog,最远,拉布拉多,狗嵬子,0.994
+英语,attempt,最近,trying,attempting,0.135
+英语,attempt,最近,want,intend,0.28
+英语,attempt,最近,try,trying,0.334
+英语,attempt,最远,a plan,tramp,0.892
+英语,attempt,最远,strive,trial,0.923
+英语,attempt,最远,trial,meaning,0.94
+英语,attract,最近,beautiful,very beautiful,0.163
+英语,attract,最近,attention,draw attention,0.179
+英语,attract,最近,draw,draw attention,0.179
+英语,attract,最远,attack,scenery,0.916
+英语,attract,最远,scenery,cause,0.935
+英语,attract,最远,people,appearance,0.95
+英语,climb,最近,go,go up,-0.0
+英语,climb,最近,hill,a hill,-0.0
+英语,climb,最近,go,come up,0.378
+英语,climb,最远,a hill,adhere to,0.985
+英语,climb,最远,hill,adhere to,0.985
+英语,climb,最远,upgrade,cliff,0.987
+英语,complex,最近,hard,hard to do,0.0
+英语,complex,最近,difficult,difficult to understand,0.145
+英语,complex,最近,complicated,complicate,0.189
+英语,complex,最远,mall,expression,0.929
+英语,complex,最远,complicated,community,0.931
+英语,complex,最远,sophisticated,sentence,0.933
+英语,computer,最近,calculate,calculate r,0.247
+英语,computer,最近,game,games,0.27
+英语,computer,最近,science,technology,0.412
+英语,computer,最远,software,count,0.915
+英语,computer,最远,information,mouse,0.915
+英语,computer,最远,technology,count,0.962
+英语,dog,最近,pet,a pet dog,0.111
+英语,dog,最近,cute,an cute animal,0.184
+英语,dog,最近,animal,an cute animal,0.184
+英语,dog,最远,pig,trust,0.913
+英语,dog,最远,sincere,wolf,0.952
+英语,dog,最远,hotdog,trust,0.957
