@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """教师篇 步骤C、D1、D2、D5：计算三个指标与反应词词频；RQ1、RQ2 置换检验；短语型反应描述。
 
-输入：../教师篇数据/04_反应数据_清理后.csv；资源/词向量_本研究用词.npz；资源/反应表示与词频.csv
+输入：../教师篇数据/04_反应数据_清理后.csv；资源/词向量_本研究用词.npz；资源/反应表示与词频.csv（需先运行 05_语料库词频.py）
 输出：结果/C_指标_被试x刺激词.csv（RQ1、RQ3、词频，供 03_混合模型.R 使用）
       结果/C_指标_RQ2_组x刺激词.csv
       结果/D1_RQ1_置换检验.csv、结果/D2_RQ2_置换检验.csv
@@ -26,9 +26,13 @@ d = d[d['反应状态'] == '有效'].copy()
 rep = pd.read_csv(os.path.join(REP_DIR, '反应表示与词频.csv'))
 npz = np.load(os.path.join(REP_DIR, '词向量_本研究用词.npz'))
 W2V = {'汉语': dict(zip(npz['words_zh'], npz['vecs_zh'])), '英语': dict(zip(npz['words_en'], npz['vecs_en']))}
-VEC, ZIPF = {}, {}
+# 词频（均来自 OpenSubtitles2018 语料库实际计数，见 05_语料库词频.py）：
+#   ZIPF   结果变量"反应词词频"：反应整体的频率
+#   ZCOV   协变量：词向量所用各词的平均频率（与向量的构成一致，用于校正低频词向量的噪声）
+VEC, ZIPF, ZCOV = {}, {}, {}
 for r in rep.itertuples(index=False):
-    ZIPF[(r.语言, r.反应)] = r.Zipf
+    ZIPF[(r.语言, r.反应)] = r.Zipf_反应整体
+    ZCOV[(r.语言, r.反应)] = r.Zipf_向量词
     if r.向量方式 != '无':
         v = np.mean([W2V[r.语言][w] for w in str(r.向量所用词).split('|')], axis=0).astype(np.float64)
         VEC[(r.语言, r.反应)] = v / np.linalg.norm(v)
@@ -83,7 +87,7 @@ for L in LANGS:
                 fj = FIRST.get((q, L, cue))
                 if j == i or fj is None or fj == fi or (L, fj) not in VEC: continue
                 D[c, i, j] = 1 - VEC[(L, fi)] @ VEC[(L, fj)]
-                F[c, i, j] = (ZIPF[(L, fi)] + ZIPF[(L, fj)]) / 2
+                F[c, i, j] = (ZCOV[(L, fi)] + ZCOV[(L, fj)]) / 2
                 Wt[c, i, j] = 1
     iu = np.triu_indices(N, 1)
     dd = np.concatenate([D[c][iu][Wt[c][iu] == 1] for c in range(C)])
@@ -167,7 +171,7 @@ for (p, L, cue), x in dd3.groupby(['被试编号', '语言', '刺激词_英']):
     resp = list(x['清理后反应'])
     zf = np.mean([ZIPF[(L, w)] for w in resp])
     vs = [VEC[(L, w)] for w in resp if (L, w) in VEC]
-    zv = np.mean([ZIPF[(L, w)] for w in resp if (L, w) in VEC]) if vs else np.nan
+    zv = np.mean([ZCOV[(L, w)] for w in resp if (L, w) in VEC]) if vs else np.nan
     pr = [1 - vs[a] @ vs[b] for a in range(len(vs)) for b in range(a + 1, len(vs))]
     r3.append({'被试编号': p, '语言': L, '刺激词_英': cue, '个体内语义离散': np.mean(pr) if pr else np.nan, '个体内_反应对数': len(pr),
                '个体内_反应词频': zv, '反应词词频': zf, '有效反应数': len(resp)})
