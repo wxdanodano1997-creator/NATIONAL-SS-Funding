@@ -6,11 +6,12 @@ suppressPackageStartupMessages({library(lme4); library(lmerTest); library(emmean
 emm_options(lmer.df = "satterthwaite", lmerTest.limit = 1e5)
 args <- commandArgs(trailingOnly = FALSE)
 here <- dirname(normalizePath(sub("--file=", "", args[grep("--file=", args)])))
-d <- read.csv(file.path(here, "结果", "C_指标_被试x刺激词.csv"), fileEncoding = "UTF-8-BOM")
+outdir <- Sys.getenv("OUT_DIR", file.path(here, "结果"))   # 核查时可改为其他目录
+d <- read.csv(file.path(outdir, "C_指标_被试x刺激词.csv"), fileEncoding = "UTF-8-BOM")
 d$组别 <- factor(d$组别, levels = c("青年", "中青年", "中年", "老年"))
 d$语言 <- factor(d$语言, levels = c("汉语", "英语"))
 contrasts(d$语言) <- c(0.5, -0.5)
-log <- file(file.path(here, "结果", "D3D4_模型信息.txt"), open = "wt", encoding = "UTF-8")
+log <- file(file.path(outdir, "D3D4_模型信息.txt"), open = "wt", encoding = "UTF-8")
 
 # 依次尝试的随机效应结构：最大结构（Barr et al., 2013）→ 去掉相关 → 只留随机截距
 fit_seq <- function(fixed, data) {
@@ -50,8 +51,8 @@ run <- function(dv, fixed, data, outname, title) {
   out <- data.frame(检验 = ct$contrast, 估计值 = ct$estimate, SE = ct$SE, df = ct$df,
                     CI下限 = ct$lower.CL, CI上限 = ct$upper.CL, t = ct$t.ratio, p = ct$p.value)
   em <- as.data.frame(summary(e))
-  write.csv(out, file.path(here, "结果", paste0(outname, ".csv")), row.names = FALSE, fileEncoding = "UTF-8")
-  write.csv(em[, c("组别", "语言", "emmean", "SE")], file.path(here, "结果", paste0(outname, "_估计边际均值.csv")),
+  write.csv(out, file.path(outdir, paste0(outname, ".csv")), row.names = FALSE, fileEncoding = "UTF-8")
+  write.csv(em[, c("组别", "语言", "emmean", "SE")], file.path(outdir, paste0(outname, "_估计边际均值.csv")),
             row.names = FALSE, fileEncoding = "UTF-8")
   cat("\n====", title, "====\n固定效应：", dv, "~", fixed, "\n随机效应：", f$re, "（", f$note, "）\n观测数：", nrow(data),
       "；被试", length(unique(data$被试编号)), "；刺激词", length(unique(data$刺激词_英)), "\n", file = log)

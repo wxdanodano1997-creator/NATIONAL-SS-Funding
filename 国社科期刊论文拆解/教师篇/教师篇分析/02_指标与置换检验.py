@@ -12,17 +12,19 @@ import os
 import numpy as np, pandas as pd
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-OUT = os.path.join(HERE, '结果')
+OUT = os.environ.get('OUT_DIR', os.path.join(HERE, '结果'))          # 核查时可改为其他目录
+REP_DIR = os.environ.get('REP_DIR', os.path.join(HERE, '资源'))      # 核查时可换用其他参照资源
+os.makedirs(OUT, exist_ok=True)
 GROUPS = ['青年', '中青年', '中年', '老年']
 LANGS = ['汉语', '英语']
-B = 10000                               # 置换次数
+B = int(os.environ.get('N_PERM', 10000))  # 置换次数
 rng = np.random.default_rng(20261202)
 
 # ---------- 读取 ----------
 d = pd.read_csv(os.path.join(HERE, '..', '教师篇数据', '04_反应数据_清理后.csv'))
 d = d[d['反应状态'] == '有效'].copy()
-rep = pd.read_csv(os.path.join(HERE, '资源', '反应表示与词频.csv'))
-npz = np.load(os.path.join(HERE, '资源', '词向量_本研究用词.npz'))
+rep = pd.read_csv(os.path.join(REP_DIR, '反应表示与词频.csv'))
+npz = np.load(os.path.join(REP_DIR, '词向量_本研究用词.npz'))
 W2V = {'汉语': dict(zip(npz['words_zh'], npz['vecs_zh'])), '英语': dict(zip(npz['words_en'], npz['vecs_en']))}
 VEC, ZIPF = {}, {}
 for r in rep.itertuples(index=False):
