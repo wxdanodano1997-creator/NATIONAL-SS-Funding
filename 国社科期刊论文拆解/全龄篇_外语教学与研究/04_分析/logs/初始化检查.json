@@ -1,0 +1,26 @@
+{
+  "checked_at": "2026-11-25T14:34:33.305080+08:00",
+  "scope": "setup_and_source_fingerprints_only",
+  "setup_integrity_passed": true,
+  "source_count": 43,
+  "source_ids_missing": [],
+  "source_ids_changed": [],
+  "setup_files_missing": [],
+  "baseline_config_arithmetic_ok": true,
+  "baseline_n": 237,
+  "theoretical_response_slots": 42660,
+  "baseline_values_independently_reaudited": false,
+  "packages": {
+    "openpyxl": true,
+    "pandas": true,
+    "numpy": true,
+    "scipy": false,
+    "networkx": false,
+    "statsmodels": false,
+    "matplotlib": false,
+    "docx": true,
+    "pypdfium2": true
+  },
+  "scientific_environment_complete": false,
+  "note": "Integrity checks do not constitute data or method validation. Model implementation remains undecided."
+}

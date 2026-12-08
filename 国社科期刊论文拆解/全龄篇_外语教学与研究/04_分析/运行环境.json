@@ -1,0 +1,47 @@
+{
+  "recorded_on": "2026-11-23",
+  "python_executable": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1119-907-0_26.1119.907.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+  "python_version": "3.12.14",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "packages": {
+    "openpyxl": {
+      "available": true,
+      "version": "3.1.5"
+    },
+    "pandas": {
+      "available": true,
+      "version": "3.0.1"
+    },
+    "numpy": {
+      "available": true,
+      "version": "2.3.5"
+    },
+    "scipy": {
+      "available": false,
+      "version": null
+    },
+    "networkx": {
+      "available": false,
+      "version": null
+    },
+    "statsmodels": {
+      "available": false,
+      "version": null
+    },
+    "matplotlib": {
+      "available": false,
+      "version": null
+    },
+    "docx": {
+      "available": true,
+      "version": "1.2.0"
+    },
+    "pypdfium2": {
+      "available": true,
+      "version": "5.13.0"
+    }
+  },
+  "new_packages_installed": false,
+  "scientific_environment_ready": false,
+  "note": "Inventory only. Final inferential implementation and independent environment remain to be configured."
+}

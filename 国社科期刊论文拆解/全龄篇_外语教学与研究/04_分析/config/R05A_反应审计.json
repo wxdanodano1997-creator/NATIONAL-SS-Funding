@@ -1,0 +1,14 @@
+{
+  "version": "R05A-20261125-v1",
+  "sample_manifest": "03_数据/R04B_来源核定_20261125/样本来源与纳入清单_v1.json",
+  "output_dir": "03_数据/R05A_反应版本审计_20261125",
+  "evidence_dir": "02_资料索引/R05A_20261125",
+  "max_read_columns": 145,
+  "missing_rules": {
+    "blank": "None or whitespace-only",
+    "zero": "numeric 0 or text 0 retained and flagged as source missing placeholder",
+    "NA": "exact NA or N/A after trimming retained and flagged; do not expand to none/无/不知道"
+  },
+  "surface_rule": "Preserve original strings, inflections, misspellings, phrases and response positions; trim outer whitespace only in a separate display field",
+  "coding_unit_status": "candidate counts only; no labels generated"
+}

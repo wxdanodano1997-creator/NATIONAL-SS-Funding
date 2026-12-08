@@ -1,0 +1,39 @@
+{
+  "version": "R05A-20261125-v02",
+  "previous_raw_type_count": 15853,
+  "type_count": 14152,
+  "type_by_language": {
+    "CN": 7374,
+    "EN": 6778
+  },
+  "tokens": 41837,
+  "merged_format_types": 1285,
+  "A_n": 14152,
+  "B_n": 2830,
+  "B_fraction_actual": 0.19997173544375355,
+  "B_by_language": {
+    "CN": 1476,
+    "EN": 1354
+  },
+  "sampling_seed": 20261125,
+  "sampling_strata": 60,
+  "classification_basis": "Zhang 2026 final table3 and 4.1-4.3",
+  "old_context_sheet_removed": true,
+  "all_rating_cells_empty": true,
+  "AI_assigned_labels": 0,
+  "content_sha256": "a83495734625ab73c44d7cda75c8a6d8ab275c86dd329f2eeae217ed78413bbb",
+  "source_MMAF_sha256": "eb7c10aad3269936dc0bf5a5f35314b067859e8a0d67d327000d4da98e6737c7",
+  "workbooks": [
+    {
+      "role": "A",
+      "file": "MMAF_A全量type_20261125_v02.xlsx",
+      "sha256": "5ed9761c7c772a2c3afe989b8a41c498537a42419f043bc725228503732de081"
+    },
+    {
+      "role": "B",
+      "file": "MMAF_B随机20%_20261125_v02.xlsx",
+      "sha256": "7fbfb8bf2b5ce87e47e9f55c862e35f055081198d24afecb230fc8924369cc37"
+    }
+  ],
+  "saved_file_checks_passed": true
+}

@@ -1,0 +1,900 @@
+
+[PDF PAGE 1]
+Cognitive Science 48 (2024) e70008
+© 2024 The Author(s). Cognitive Science published by Wiley Periodicals LLC on behalf of Cognitive Science
+Society (CSS).
+ISSN: 1551-6709 online
+DOI: 10.1111/cogs.70008
+Age-Related Diversification and Specialization in the
+Mental Lexicon: Comparing Aggregate and
+Individual-Level Network Approaches
+Dasol Jeong, Thomas T. Hills
+Department of Psychology, University of Warwick
+Received 17 October 2023; received in revised form 6 October 2024; accepted 13 October 2024
+Abstract
+The mental lexicon changes across the lifespan. Prior work, aggregating data among individuals of
+similar ages, found that the aging lexicon, represented as a network of free associations, becomes more
+sparse with age: degree and clustering coefficient decrease and average shortest path length increases.
+However, because this work is based on aggregated data, it remains to be seen whether or not individu￾als show a similar pattern of age-related lexical change. Here, we demonstrate how an individual-level
+approach can be used to reveal differences that vary systematically with age. We also directly compare
+this approach with an aggregate-level approach, to show how these approaches differ. Our individual￾level approach follows the logic of many past approaches by comparing individual data as they are
+situated within population-level data. To do this, we produce a conglomerate network from population￾level data and then identify how data from individuals of different ages are situated within that network.
+Though we find most qualitative patterns are preserved, individuals produce associates that have a
+higher clustering coefficient in the conglomerate network as they age. Alongside a reduction in degree,
+this suggests more specialized but clustered knowledge with age. Older individuals also reveal a pat￾tern of increasing distance among the associates they produce in response to a single cue, indicating a
+more diverse range of associations. We demonstrate these results for three different languages: English,
+Spanish, and Dutch, which all show the same qualitative patterns of differences between aggregate and
+Correspondence should be sent to Dasol Jeong, Department of Psychology, University of Warwick, Gibbet
+Hill Road, Coventry CV4 7AL, UK. E-mail: Dasol.Jeong@warwick.ac.uk
+This is an open access article under the terms of the Creative Commons Attribution License, which permits
+use, distribution and reproduction in any medium, provided the original work is properly cited.
+
+[PDF PAGE 2]
+2 of 24 D. Jeong, T. T. Hills / Cognitive Science 48 (2024)
+individual network approaches. These results reveal how individual-level approaches can be taken with
+aggregate data and demonstrate new insights into understanding the aging lexicon.
+Keywords: Language; Mental lexicon; Network science; Aging
+1. Introduction
+The mental lexicon refers to the mental repository of lexical representations, composed of
+relationships between words based on their meanings, pronunciations, and syntactic proper￾ties (Milin, Feldman, Ramscar, Hendrix, & Baayen, 2017; Wulff, De Deyne, Jones, Mata,
+& Aging Lexicon Consortium, 2019). As such, the mental lexicon represents an important
+component of language processing and production, which is constantly changing across the
+life span. Though vocabulary increases across the lifespan (Brysbaert, Stevens, Mandera
+& Keuleers, 2016; Salthouse, 2004; Verhaeghen, 2003), relationships between words also
+change. In the past decade, researchers have conducted various studies investigating these
+changes: studies have found that the mental lexicon, represented in the form of a network,
+becomes more sparse as individuals age—with words becoming lower in degree (strength
+and number of relations to other words), lower in clustering coefficient (the degree of local
+clustering), and the lengthening of the average shortest path (Cosgrove, Kenett, Beaty, &
+Diaz, 2021; Cosgrove, Beaty, Diaz, & Kenett, 2023; Dubossarsky, De Deyne, & Hills, 2017;
+Kenett, Ungar, & Chatterjee, 2021; Wulff, De Deyne, Aeschbach, & Mata, 2022; Zortea,
+Menegola, Villavicencio, & Salles, 2014). This suggests that older adults have less linked and
+less well-arranged mental lexicons compared to younger adults.
+The approach this work is based on uses network science to make inferences about the
+structure of cognitive representations. Networks represent language using nodes for words
+and edges to represent relationships between words (Kenett, Kenett, Ben-Jacob, & Faust,
+2011; Siew, Wulff, Beckage, & Kenett, 2019; Steyvers & Tenenbaum, 2005; Vitevitch,
+2008, 2022). This approach has been used, for example, to study developmental trajecto￾ries in language acquisition (Citraro et al., 2023; Hills, Maouene, Maouene, Sheya, & Smith,
+2009; Stella, Beckage, Brede, & De Domenico, 2018), phonological processing (Castro &
+Vitevitch, 2023; Vitevitch, 2022), creativity (Beaty & Kenett, 2023), memory processing
+(Hills, Todd, & Jones, 2015; Zemla & Austerweil, 2018), the knowledge representations of
+experts and novices (Siew & Vitevitch, 2020), and differences in natural language use among
+various populations (Stella, Swanson, Li, Hills, & Teixeira, 2022; Stella, Vitevitch, & Botta,
+2022). In each case, the relationships between nodes offer key insights into structural dif￾ferences between populations. These are differences that often cannot be detected merely by
+counting, for example, how many words a person knows. Rather, the information is in the
+structure and network science provides a means to quantify that structure in a rich variety of
+ways (Hills, 2025; Newman, 2018; Wasserman & Faust, 1994)
+While many of the findings cited above have made significant contributions to the field of
+cognitive science, they are largely based on aggregate-level networks, combining data across
+groups of individuals. This is a frequent limitation of using networks to represent language,
+ 15516709, 2024, 11, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/cogs.70008 by Soochow University, Wiley Online Library on [21/11/2024]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+[PDF PAGE 3]
+D. Jeong, T. T. Hills / Cognitive Science 48 (2024) 3 of 24
+because we rarely have representative networks of single individuals in sufficient numbers
+to compare individual differences in network structure (Morais, Olsson, & Schooler, 2013;
+Wulff et al., 2022). Instead, researchers typically compare groups by constructing a lexical
+network for each group and then comparing the resulting group networks. That is, instead
+of looking at the lexical networks of individuals, researchers combine data from multiple
+individuals to produce a single network that is intended to represent a specific population,
+and by inference, to individuals within that population. Though this aggregate approach is
+commonly used in network analysis (Cosgrove et al., 2021; Dubossarsky et al., 2017; Kenett,
+Anaki, & Faust, 2014; Wulff, Hills, & Mata, 2022; Zortea et al., 2014), it potentially produces
+results that obscure individual patterns. For example, when dealing with free associations—in
+which individuals provide words that come to mind in response to a cue word—if there is an
+association between an item produced by one individual in a group and an item produced by
+another individual, the aggregate network could build a relation between those items even
+though no individual has that relation. In sum, the aggregate network may not reflect the
+properties of individual networks. This caveat is ubiquitous across research and persists in
+network science approaches as well (Hills & Kenett, 2022).
+The aggregation problem is a common problem in research that has been noted for many
+years (Estes, 1956; Myung, Kim, & Pitt, 2000). Aggregate data often shows patterns inconsis￾tent with individual data. This is especially problematic in network science, where individuals
+may contribute to different regions of the network (Hills & Kenett, 2022). For an intuitive
+understanding of this, consider the average level of knowledge among history professors.
+Though each may have in-depth knowledge of a specific area of history, no individual profes￾sor is likely to have the breadth of knowledge held by all professors when taken in aggregate.
+Moreover, the sparsity of interconnectivity between professors is unlikely to be reflected in a
+single professor, who is likely to have a highly interconnected and coherent understanding of
+their own area. Thus, inferences about individual differences based on aggregated data face
+serious challenges about both breadth and depth of knowledge.
+Many approaches have attempted to address the problem of aggregate analysis in cogni￾tive representations. For example, Morais et al. (2013) collected associative responses to cue
+words of six individuals using a snowball sampling paradigm. This involved having partici￾pants produce free associates in response to cues, and then using the produced free associates
+as new cues in the next round of free associations. Over a period of 6 weeks, Morais et al.
+(2013) used this method to construct six individual-level semantic networks which had more
+than 1000 nodes each. Following the approach of Morais et al. (2013), Wulff et al. (2022) had
+four younger adults and four older adults produce free associates to thousands of cues and
+then created a semantic network for each individual. The results showed that older adults’
+networks were less similar to each other and had less well-connected structures than younger
+adults’ networks.
+Other studies have compared individual lexical networks across the adult lifespan using
+other methods. For example, researchers have used relatedness judgment tasks to assess par￾ticipants’ individual-based semantic memory networks (Cosgrove et al., 2023; Wulff et al.,
+2022). In these tasks, each individual rates a set of items on how similar or different they
+are. The results of these studies have shown that not only were older adults’ semantic
+ 15516709, 2024, 11, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/cogs.70008 by Soochow University, Wiley Online Library on [21/11/2024]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+[PDF PAGE 4]
+4 of 24 D. Jeong, T. T. Hills / Cognitive Science 48 (2024)
+networks more segregated, they also had more unique lexical representations than those of
+younger adults. In yet another approach (which did not focus on age differences), Zemla and
+Austerweil (2018) use a model called Hierarchical U-INVITE to infer individual networks
+from fluency data using group-level networks as a prior. Each of the approaches mentioned
+above attempts to overcome the complications of aggregate analyses by producing networks
+for individuals.
+In the present work, we take a different approach to this problem by focusing on where
+individual-level data is located within population-level networks. Thus, following the history
+professor analogy above, we are interested in where individual knowledge resides in the col￾lective representation. Our individual-level approach borrows from prior work that makes the
+assumption that individuals can be evaluated based on their position relative to a population￾level standard. Indeed, this is the implicit assumption made in all distributional semantic
+and normative approaches that do not take individual differences into account. That is, we
+measure individuals in relation to a normative standard. In distributional semantic models
+of memory as well as approaches that use free association norms, it is common to assume
+that all individuals share the same representation or basis for constructing that representa￾tion (Griffiths, Steyvers, & Firl, 2007; Hills, Mata, Wilke, & Samanez-Larkin, 2013; Kenett,
+Anaki, & Faust, 2014; Kenett & Hills, 2022; Kumar, Balota, & Steyvers, 2020; Wulff et al.,
+2022). Then, individual differences are measured based on what word choices individuals
+make within the larger aggregate representation. We follow this approach by creating a large
+conglomerate network composed of population-level data, and then ask where individuals lie
+within that representation. This allows us to compute word-level (i.e., node-level) statistics
+for each individual based on where those words are located within the larger lexical network.
+We use the node-level approach to revisit the aggregate-level patterns of lexical aging
+across the adult lifespan investigated in age-related research described above. We also apply
+this analysis to three different languages (English, Spanish, and Dutch) to evaluate whether
+or not these findings are specific to English, or generalize more broadly. For each language,
+we have data from multiple individuals of different ages and we combine these into a single
+conglomerate network for each language. We take this to represent the space of lexical rep￾resentation available to all participants. Then, for each individual, we compute the node-level
+statistics of the associates that individual produces from the conglomerate network. This fol￾lows the general strategy of using the population data to produce a normative standard and
+then asking where individuals reside with respect to that standard (Hills et al., 2013; Wulff
+et al., 2022). Here, we generalize this strategy to network analysis.
+What differences might we expect when focusing on individual-level data? The evidence
+for an increase in the variability of knowledge with age is equivocal (e.g., Salthouse, 2010).
+However, older adults do see a rise in crystallized knowledge and vocabulary across the lifes￾pan (Craik & Bialystok, 2006). Indeed, age is associated with a monotonic rise in the number
+of unique free associates produced in response to cues (Dubossarsky et al., 2017). If, as noted
+by Brysbaert et al. (2016), the increase and diversification of knowledge make it difficult for
+standardized vocabulary tests to capture diverging expertise, then this may reflect specialized
+(i.e., idiosyncratic) knowledge in older adults, much like that provided in the example of his￾tory professors. Applying this thinking to networks, it may, therefore, be the case that older
+ 15516709, 2024, 11, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/cogs.70008 by Soochow University, Wiley Online Library on [21/11/2024]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+[PDF PAGE 5]
+D. Jeong, T. T. Hills / Cognitive Science 48 (2024) 5 of 24
+adults continue to produce lower degree words as they age, reflecting their lower frequency
+in language. However, these words may be more central to knowledge clusters, reflecting a
+higher clustering coefficient. This may be especially true if the aggregated approach across
+more diverse responses in older adults fails to capture the interconnectivity of specialized
+knowledge. In other words, older adults may know more in-depth information (near knowl￾edge clusters), not just information that is more sparsely connected. This latter inference is the
+likely outcome of aggregating data over a community of adults who tend to have specialized
+knowledge about different things, just as we would infer for history professors.
+Overall, the present study aims to compare the aggregate- and individual-level analyses on
+the aging mental lexicon. We demonstrate that these two analyses produce different results
+and take up the implications of these results for theory in the Discussion. In what follows, we
+describe our approach to address this question, focusing on previously collected free associ￾ation data for different age groups across three languages. In comparing our individual-level
+approach with the previous aggregate approach, we show how these results differ in cap￾turing age-related lexical change in theoretically meaningful ways, and specifically how the
+individual-level approach is suggestive of more clustered knowledge in older adults than was
+found in the previous aggregate-level approaches.
+2. Method
+2.1. Data
+In this study, the data sources we used are the SWOW-EN2018 word association data from
+De Deyne, Navarro, Perfors, Brysbaert, and Storms (2019), SWOW-RP word association data
+from Cabana, Zugarramurdi, Valle-Lisboa, and De Deyne (2024), and the Dutch language
+word association data from De Deyne, Navarro, and Storms (2013), which were used for the
+study of English, Spanish, and Dutch, respectively. In all datasets, the majority of partici￾pants were recruited online, some participants in SWOW-RP dataset were recruited from the
+School of Psychology of the Universidad de la República at Montevideo, Uruguay, and some
+participants in Dutch language dataset were first-year students at the Belgium universities of
+Leuven and Ghent.
+We used data for participants aged 16–79 years old. The data from participants who did not
+respond to all instructions were excluded. The data from each dataset were divided into seven
+groups according to participant age: (a) 16–19 years old; (b) 20–29 years old; (c) 30–39 years
+old; (d) 40–49 years old; (e) 50–59 years old; (f) 60–69 years old; and (g) 70–79 years old.
+This follows the dominantly decadal age distribution examined in Dubossarsky et al. (2017),
+and allows us to compare languages across the adult lifespan, taking into account the fact that
+not all languages had data for individuals younger than 16. This necessarily limits us to one
+3-year age group, but the pattern of results stands even excluding this group.
+For each age group, 1000 participants were randomly selected from the dataset. Table 1
+shows basic statistics for the participants. In the Supplementary Material, we examine the
+gender differences.
+ 15516709, 2024, 11, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/cogs.70008 by Soochow University, Wiley Online Library on [21/11/2024]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+[PDF PAGE 6]
+6 of 24 D. Jeong, T. T. Hills / Cognitive Science 48 (2024)
+Table 1
+Summary statistics for the participants
+Gender
+Language Age group Average age (SD) Number of participants Male Female Other
+16–19 17.81 (1.09) 1000 506 490 4
+20–29 24.14 (2.80) 1000 418 577 5
+30–39 33.71 (2.82) 1000 356 642 2
+40–49 44.11 (2.84) 1000 338 660 2
+50–59 54.25 (2.94) 1000 313 685 2
+60–69 64.18 (2.70) 1000 297 703 0
+English 70–79 73.23 (2.72) 1000 417 582 1
+16–19 17.14 (2.13) 1000 233 742 25
+20–29 24.27 (2.95) 1000 199 781 20
+30–39 34.33 (2.89) 1000 181 803 16
+40–49 44.06 (2.84) 1000 143 852 5
+50–59 54.29 (2.91) 1000 122 876 2
+60–69 63.52 (2.90) 1000 79 921 0
+Spanish 70–79 72.99 (2.64) 1000 67 932 1
+16–19 18.11 (0.78) 1000 255 723 22
+20–29 24.42 (2.93) 1000 263 731 6
+30–39 34.77 (2.77) 1000 293 698 9
+40–49 44.96 (2.74) 1000 289 709 2
+50–59 54.73 (2.78) 1000 313 682 5
+60–69 64.08 (2.70) 1000 487 506 7
+Dutch 70–79 73.78 (2.64) 1000 621 373 6
+2.2. Procedure
+Each participant was instructed to enter the first three words that come to mind when they
+saw the cue word presented at the top of the screen. If they did not know the cue word,
+they were instructed to press the “Unknown Word” button. If there was no word that came
+to mind after they answered the first or second word, they were asked to press the “No
+More Responses” button. To avoid chaining, participants were instructed that the word being
+entered should only be related to the word presented at the top of the screen and not to the
+word previously answered. See De Deyne et al. (2019), Cabana et al. (2024), and De Deyne
+et al. (2013) for a more detailed description of the process.
+Participants were randomly selected and not all participants saw all cue words. Thus, cue
+words for each participant are distributed over those provided in De Deyne et al. (2019),
+Cabana et al. (2024), and De Deyne et al. (2013). The number of cue words for English
+was 12,279 and for Spanish was 13,494 and for Dutch was 12,571. Table 2 contains the
+information about the average number of cues presented to each participant.
+ 15516709, 2024, 11, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/cogs.70008 by Soochow University, Wiley Online Library on [21/11/2024]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+[PDF PAGE 7]
+D. Jeong, T. T. Hills / Cognitive Science 48 (2024) 7 of 24
+Table 2
+The average number of cues presented to each participant
+Age group
+Language 16–19 20–29 30–39 40–49 50–59 60–69 70–79
+English 14.71 14.36 14.79 14.90 14.95 14.79 14.56
+Spanish 18.00 18.00 18.00 18.00 18.00 18.00 18.00
+Dutch 15.48 17.54 18.22 18.33 18.48 18.37 18.33
+2.3. Network construction
+2.3.1. Aggregate-level networks
+To produce the aggregate-level networks to compare with the individual-level networks,
+we built networks with the free association data, which contain two types of lexical data: cues
+and associates. In these networks, both cues and associates are represented as nodes. In order
+to make the networks constructed for each age group similar in size, we randomly sampled
+10,000 words to be used as nodes in the data of each age group, and then constructed each
+network using those words. The specific network construction method is as follows:
+1. An edge is created between a cue and each of its associates.
+2. An edge is created between all associates produced in response to the same cue.
+3. If there is a previously established edge between corresponding nodes, the weight of
+the edge is increased by 1.
+Fig. 1 shows a simplified visualization of the construction of an aggregate network for one
+age group.
+In Fig. 1, in the first stage, edges are created between the cue “cat” and each of its asso￾ciates from participant A’s test data. Then, in the second stage, edges are created between
+all associates produced in response to the cue “cat.” Then, in the third stage, additional
+edges are created between the cue “animal” and each of its associates from participant B’s
+test data. Because edges already existed between “animal”-“cat” and “animal”-“dog,” the
+weight of these edges is increased by 1. Then, in the fourth stage, additional edges are cre￾ated between all associates produced in response to the cue “animal.” This increases the edge
+weight between “cat”-“dog.” In this example, the data of Participant A and Participant B are
+the only participants in the age group 20, and the fourth stage becomes the final stage of net￾work construction, resulting in the completion of the aggregate network for that age group. In
+practice, our networks sample 1000 participants for each age group.
+One network was created for each age group of each language. Therefore, a total of seven
+networks were created for each language for one random sampling of 1000 participants for
+each age group. We repeated the random sampling and network construction process 10 times
+to account for stochasticity in the sampling process.
+From networks built for each age group, we reduce the network to the giant component of
+the network, which represents the largest collection of nodes that are all reachable by paths
+(consecutive edges). This removes groups of nodes that may be connected to one another but
+ 15516709, 2024, 11, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/cogs.70008 by Soochow University, Wiley Online Library on [21/11/2024]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+[PDF PAGE 8]
+8 of 24 D. Jeong, T. T. Hills / Cognitive Science 48 (2024)
+Participant A
+Participant B
+Age
+24
+27
+Responses (Associates)
+dog, animal, paw
+dog, cat, rabbit
+paw dog
+cat
+animal
+paw dog
+cat
+animal
+paw dog
+cat
+animal
+rabbit
+2
+paw dog
+cat
+animal
+rabbit
+2
+2 2 2
+1st Stage
+Participant A: Cue-Asso
+2nd Stage
+Participant A: Asso-Asso
+3rd Stage
+Participant B: Cue-Asso
+4th Stage
+Participant B: Asso-Asso
+paw dog
+cat
+animal
+rabbit
+2
+2 2
+Aggregate-Level Network
+Cue
+cat
+animal
+Fig. 1. This illustration shows the process of building a network using free association data of two participants
+in the same age group. This is repeated for all participants in the same age group to make each aggregate-level
+network.
+are not part of the giant component. Table 3 contains the information about the number of
+nodes in the whole network and the average number of nodes in the largest component (the
+giant component) for each language and age group.
+2.3.2. The conglomerate network
+One reason why it is difficult to use the individual-level network approach in network
+studies based on free association task data is because each individual only produces a limited
+number of cue-associate responses. If networks are created for each individual using their
+individual data, each individual network would be sparse because of the limited number of
+cues seen by each participant and the limited number of associates they produce.
+ 15516709, 2024, 11, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/cogs.70008 by Soochow University, Wiley Online Library on [21/11/2024]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+[PDF PAGE 9]
+D. Jeong, T. T. Hills / Cognitive Science 48 (2024) 9 of 24 Table 3 The average number of nodes and standard deviation in the largest component of aggregate-level network Age group Language 16–19 20–29 30–39 40–49 50–59 60–69 70–79 English 9394.3 (38.83) 9484.2 (22.78) 9412.7 (32.97) 9346.4 (20.24) 9165.6 (34.50) 8957.9 (36.84) 9056.5 (20.54) Spanish 8510.4 (55.95) 8834.0 (36.35) 8691.0 (41.97) 8559.6 (34.60) 8499.0 (60.68) 8191.3 (52.43) 8139.5 (56.89) Dutch 9476.0 (23.22) 9159.7 (42.44) 9000.4 (51.41) 8810.6 (54.78) 8492.3 (73.61) 8241.4 (73.36) 7643.9 (61.39) Note. The number of nodes in all whole networks is 10,000. The standard deviation across networks shown in parentheses.
+ 15516709, 2024, 11, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/cogs.70008 by Soochow University, Wiley Online Library on [21/11/2024]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+[PDF PAGE 10]
+10 of 24 D. Jeong, T. T. Hills / Cognitive Science 48 (2024)
+Participant A
+Participant B
+Age
+24
+Responses (Associates)
+dog, animal, paw
+dog, cat, rabbit
+paw dog
+cat
+animal
+paw dog
+cat
+animal
+paw dog
+cat
+animal
+rabbit
+2
+paw dog
+cat
+animal
+rabbit
+2
+2 2 2
+1st Stage
+Participant A: Cue-Asso
+2nd Stage
+Participant A: Asso-Asso
+3rd Stage
+Participant B: Cue-Asso
+4th Stage
+Participant B: Asso-Asso
+paw dog
+cat
+animal
+rabbit
+2
+2 2
+Conglomerate Network
+Cue
+cat
+35 animal
+Fig. 2. This illustration shows the process of building the conglomerate network using free association data from
+participants in different age groups. This is repeated for all participants across all age groups to build the conglom￾erate network. The statistics for the different age groups derived from this network are based on the analysis of the
+position of their nodes within the conglomerate network.
+To solve this problem, we develop a node-level solution that builds a large conglomerate
+network based on all participants across all age groups. We then evaluate individual partici￾pants’ associations within that large conglomerate network for each age group. These steps
+are described below.
+The network construction method of the conglomerate network is the same as the method
+used above to build an aggregate-level network, but instead of using only participants from a
+specific age group, we use participants from all age groups.
+Fig. 2 illustrates a simplified visualization of the construction of the conglomerate network.
+The process of network construction in Fig. 2 is identical to that described in Fig. 1,
+but the participants in this network belong to all age groups. To indicate that different ages
+ 15516709, 2024, 11, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/cogs.70008 by Soochow University, Wiley Online Library on [21/11/2024]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+[PDF PAGE 11]
+D. Jeong, T. T. Hills / Cognitive Science 48 (2024) 11 of 24
+Fig. 3. A representation of the English conglomerate network. Node size is correlated with degree. Node color is
+indicative of the average age of individuals producing the node: bluer nodes represent nodes that are produced for
+a younger average age. There are 37,910 nodes and 407,927 edges. Only nodes with degree higher than 500 are
+labeled. The graph is made with Gephi (Bastian, Heymann, & Jacomy, 2009).
+have different nodes within the conglomerate network, nodes representing the 20s age group
+are depicted with a simple line, while nodes representing the 30s age group are depicted
+with a dotted line. If the data of Participants A and B constitute all the data across all age
+groups, the fourth stage becomes the final stage of network construction, resulting in the
+completion of the conglomerate network. The node-level statistics for nodes within each
+age group in this network are then subject to comparative analysis across the different age
+groups.
+Fig. 3 illustrates the English conglomerate network.
+ 15516709, 2024, 11, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/cogs.70008 by Soochow University, Wiley Online Library on [21/11/2024]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+[PDF PAGE 12]
+12 of 24 D. Jeong, T. T. Hills / Cognitive Science 48 (2024)
+After constructing the conglomerate network, we reduce the network to the giant compo￾nent of the network for the analyses. It is from within this network that we will evaluate the
+statistics of individual-level responses.
+The conglomerate English network had 37,911 nodes and the giant component had 37,910
+nodes. The Spanish network had 43,523 nodes and the giant component had 43,521 nodes,
+and the Dutch network had 53,950 nodes and the giant component had 53,949 nodes
+In sum, the aggregate-level approach compares networks produced by the data from each
+age group, whereas the conglomerate-network approach compares words produced by each
+age group within the conglomerate network, composed of data from all participants.
+2.4. Analyses
+2.4.1. Aggregate-level analyses
+For each age group and aggregate network, we computed the following statistics:
+• Degree: The number of links (edges) a node shares with other nodes, indicating how
+well-connected words are with other words.
+• Clustering coefficient: A local measure of how well the neighboring nodes of a node
+are connected to each other: specifically, the proportion of neighboring nodes that are
+connected with one another in relation to all possible connections. If the clustering
+coefficient is 1, all neighboring nodes are connected to each other; if the clustering
+coefficient is 0, none of the neighboring nodes are connected to each other. This pro￾vides an indication of how likely a word is to reside within a community of similar
+words.
+• Average shortest path length: The number of consecutive edges forming the path
+between two nodes is called the path length. There can be multiple paths between
+two nodes, of which the number of edges in the path across the minimum number
+of edges is called the shortest path. Average shortest path length is the mean of the
+shortest path lengths between all pairs of nodes in the network. This provides an indi￾cation of a network’s size in terms of how near nodes are to one another on average.
+To compute the shortest path length between pairs of nodes, we take the inverse of the
+edge weight (1/weight), representing distances between nodes. Thus, as the weight of
+an edge increases, the distance between the two nodes decreases. The average shortest
+path length is the average of the shortest path between all pairs of nodes in the net￾work. As we are only using the giant component, all nodes are connected by a path.
+Because this measure is a network-level measure, we only use it for the aggregate-level
+networks, as a point of reference for prior work (e.g., Dubossarsky et al., 2017).
+The average measure values were calculated for each of the 10 networks constructed from
+random sampling. For the measures for each of the 10 networks, we performed a linear regres￾sion. The independent variable was the age group, with the youngest age within each group
+(e.g., 20, 30, 40) used as the value. The dependent variable was each of the network statis￾tics. A separate linear regression was applied for each combination of language and statistic,
+ 15516709, 2024, 11, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/cogs.70008 by Soochow University, Wiley Online Library on [21/11/2024]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+[PDF PAGE 13]
+D. Jeong, T. T. Hills / Cognitive Science 48 (2024) 13 of 24
+resulting in a total of nine regressions conducted for the aggregate-level analyses. All analyses
+are conducted after reducing networks to their giant components.
+We further corroborate these results using ANOVAs (as used in Dubossarsky et al., 2017,
+which we provide in the Supplementary Material).
+2.4.2. Individual-level analyses
+To study the change in lexical network across the lifespan, we calculated the following
+three basic network statistics for each associate produced by each participant in each of the
+age groups in the conglomerate network:
+• Degree: The number of links a node shares with other nodes in the conglomerate
+network.
+• Clustering coefficient: A measure of how well the neighboring nodes of a node are
+connected to each other in the conglomerate network. This gives us an indication of the
+extent to which words reside among local clusters of related words.
+• Betweenness centrality: Betweenness centrality measures how often a node is on the
+shortest path between other pairs of nodes in the conglomerate network. This gives us
+an indication how often words lie between clusters of nodes in the network. For the
+statistics above, the mean of each statistic was computed for all associates produced by
+a single individual.
+In addition to the three statistics above, we evaluated “average pairwise distance”:
+• Average pairwise distance: The average distance between associates provided in
+response to a single cue. In order to calculate average pairwise distance, we first
+computed shortest path lengths between all possible pairs of associations provided in
+response to a single cue. To compute the shortest path length between pairs of nodes,
+we take the inverse of the edge weight (1/weight) in the conglomerate network to rep￾resent distances between nodes. After that, the mean of shortest path lengths between
+all associates provided for a single cue was computed. The mean of these means across
+cues indicates the distance between associates, on average, in response to a single cue
+for that participant.
+We performed linear regression with the mean of the statistics for each individual as the
+dependent variable and the age group to which each individual belongs as the independent
+variable. A separate linear regression was applied for each combination of language and
+statistic, resulting in a total of 12 regressions conducted for the individual-level analyses.
+All analyses are conducted after reducing networks to their giant components.
+We used several different statistics at the aggregate level and individual level because
+the aggregate-level analysis focused on the whole network for each age group, while the
+individual-level analysis focused on the nodes used by each individual within the conglom￾erate network. In other words, in the aggregate-level analysis, the statistical values of the
+entire network corresponding to each age group were used as the dependent variable for the
+regression. (Since we constructed 10 networks for each age group through random sampling
+at the aggregate level, each age group has 10 overall network statistics.) The individual-level
+ 15516709, 2024, 11, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/cogs.70008 by Soochow University, Wiley Online Library on [21/11/2024]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+[PDF PAGE 14]
+14 of 24 D. Jeong, T. T. Hills / Cognitive Science 48 (2024)
+Table 4
+Linear regression results (Aggregate-level)
+Measure Language β SE 95% CI [LL, UL] tp
+English −0.0220 0.00200 [−0.025, −0.019] −14.347 <.001
+Spanish −0.0240 0.00100 [−0.026, −0.022] −20.905 <.001
+Degree Dutch −0.0540 0.00300 [−0.060, −0.047] −17.129 <.001
+English −0.0004 0.00008 [−0.0005, −0.0002] −4.444 <.001
+Spanish −0.0010 0.00005 [−0.0011, −0.0009] −19.434 <.001
+Clustering Coefficient Dutch −0.0029 0.00024 [−0.0034, −0.0024] −11.910 <.001
+English 0.0100 0.00100 [0.008, 0.011] 11.958 <.001
+Spanish 0.0190 0.00100 [0.017, 0.020] 27.022 <.001
+Average Shortest Path Length Dutch 0.0280 0.00100 [0.026, 0.031] 22.949 <.001
+Note. β and SE represent regression coefficient and standard error, respectively. LL and UL indicate the lower
+and upper limits of a confidence interval, respectively.
+analysis used the statistical values of the nodes corresponding to the associates provided by
+individuals within each age group as the dependent variable and age group as the indepen￾dent variable.
+2.5. Transparency and openness
+All analysis code files are available through Open Science Framework (OSF) at https://
+osf.io/ud7tv/?view_only=2438dfa00b3447028db112496b267e72. Data were analyzed using
+Python (Van Rossum & Drake, 2009) in the Jupyter notebook environment (Kluyver et al.,
+2016).
+3. Result
+3.1. Aggregate-level network
+Here, we first show that aggregated data within age groups replicates the results found
+in Dubossarsky et al. (2017). Fig. 4 plots differences in degree, clustering coefficient, and
+average shortest path length across the lifespan for the three different languages. For each
+language, degree and clustering coefficient decrease with age, whereas average shortest path
+length increases as participants age. Table 4 shows the results of a linear regression on degree,
+clustering coefficient, and average shortest path length of aggregate-level networks, which
+confirm what is visible in Fig. 4.
+These results corroborate those found in prior work for aggregate-level analyses
+(Dubossarsky et al., 2017; Zortea et al., 2014). Aggregate networks for older adults show
+a pattern of greater decentralization, with lower degree and clustering coefficient and higher
+average shortest path length. Though this pattern is quantitatively different across the differ￾ent languages (see the Supplementary Materials for between-language comparisons for both
+individual and aggregate-level analyses), the qualitative trends are shared across languages.
+ 15516709, 2024, 11, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/cogs.70008 by Soochow University, Wiley Online Library on [21/11/2024]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+[PDF PAGE 15]
+D. Jeong, T. T. Hills / Cognitive Science 48 (2024) 15 of 24
+(a)
+(c)
+(b)
+Fig. 4. Aggregate-level network analysis measures across the lifespan of (A) degree, (B) clustering coefficient, (C)
+average shortest path length with 95% confidence interval. The dotted line of the same color as the regression line
+represents the average value of the measure.
+This indicates that the observed trends are not a property of any specific language or culture,
+for example, but appear best explained by differences in age.
+3.2. Individual-level network
+Fig. 5 illustrates the individual-level network analysis for English, Spanish, and Dutch
+data. As noted above, the data for each age group represents the node-level statistics within
+the conglomerate-level network representing the population data as a whole. For each of the
+three languages, degree falls, corresponding to what was found for the aggregate-level anal￾yses. However, clustering coefficient rises for all languages. This indicates a clear difference
+from the aggregate-level analyses, which showed a decreasing trend in the clustering coeffi￾cient. To further investigate whether individual-level nodes lie in or between clusters, we also
+investigate betweenness centrality. Betweenness centrality declines with age. This suggests
+that older adults recall words that tend to lie within and not between communities of words.
+ 15516709, 2024, 11, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/cogs.70008 by Soochow University, Wiley Online Library on [21/11/2024]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+[PDF PAGE 16]
+16 of 24 D. Jeong, T. T. Hills / Cognitive Science 48 (2024)
+(a) (b)
+(c) (d)
+Fig. 5. Individual-level network analysis measures across the lifespan of (A) degree, (B) clustering coefficient, (C)
+betweenness centrality, (D) average pairwise distance with 95% confidence interval. The dotted line of the same
+color as the regression line represents the average value of the measure.
+The average-pairwise distance also rises with age. This indicates that within responses to an
+individual cue, older adults tend to produce responses that are more distant from one another.
+This suggests that variability in responses to a single cue increases with age. Though this
+pattern could be inferred for the aggregate data from prior work (e.g., Dubossarsky et al.,
+2017), that work could not speak to this pattern within individuals, which we show here. This
+is notable, in that this suggests that older adults are less similar to each other when producing
+associates in series than are younger adults, even though the associates they produce appear
+to reflect more specialized knowledge.
+Table 5 shows the results of linear regressions on degree, clustering coefficient, between￾ness centrality, and average pairwise distance for the individual-level network analyses.
+4. Discussion
+In this paper, we analyzed English, Spanish, and Dutch data using two approaches: an
+aggregate-level approach and an individual-level approach. Our findings indicate that though
+ 15516709, 2024, 11, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/cogs.70008 by Soochow University, Wiley Online Library on [21/11/2024]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+[PDF PAGE 17]
+D. Jeong, T. T. Hills / Cognitive Science 48 (2024) 17 of 24
+Table 5
+Linear regression results (Individual-level)
+Measure Language β SE 95% CI [LL, UL] tp
+English −0.93600 4.1e−02 [−1.017, −0.856] −22.798 <.001
+Spanish −0.83400 4.2e−02 [−0.916, −0.751] −19.766 <.001
+Degree Dutch −2.25300 6.2e−02 [−2.376, −2.133] −36.377 <.001
+English 0.00090 4.0e−05 [0.0008, 0.0010] 20.653 <.001
+Spanish 0.00070 5.0e−05 [0.0006, 0.0008] 13.929 <.001
+Clustering Coefficient Dutch 0.00180 5.0e−05 [0.0017, 0.0019] 32.391 <.001
+English −0.00003 3.0e−06 [−0.00004, −0.00003] −15.250 <.001
+Spanish −0.00003 3.0e−06 [−0.00004, −0.00003] −11.151 <.001
+Betweenness Centrality Dutch −0.00010 3.0e−06 [−0.00010, −0.00009] −31.171 <.001
+English 0.00120 7.0e−05 [0.0011, 0.0014] 17.153 <.001
+Spanish 0.00150 1.1e−04 [0.0013, 0.0017] 13.694 <.001
+Average Pairwise Distance Dutch 0.00360 8.0e−05 [0.0034, 0.0038] 44.028 <.001
+older adults tend to produce associates of lower degree using both network approaches, those
+two approaches differ with respect to whether associates are chosen from more or less clus￾tered regions of the network. That is, when using the aggregate-level approach, the associates
+of older adults were selected from less clustered regions, whereas with the individual-level
+approach, they were selected from more clustered regions. We also find, using individual￾level analyses, that older adults produce associates with lower betweenness centrality, and
+produce associates that are more distant from one another even within responses to a single
+cue. We discuss these findings further below.
+Using the aggregate-level analysis, all three languages showed similar results to previ￾ous studies (Cosgrove et al., 2023; Dubossarsky et al., 2017; Wulff et al., 2022; Zortea et al.,
+2014). Overall, degree and clustering coefficient decreased with age, and average shortest path
+length increased. This suggests that as people age, their lexical network gradually becomes
+less clustered and well connected, revealing a pattern of increasing sparseness. The observa￾tion that this pattern was consistent across languages suggests this may be a general property
+of aging lexicons, not specific to any language. However, our results for the individual-level
+analyses show that some of these results do not reflect a property of individuals, but rather of
+age cohorts.
+The results for degree are preserved across both analyses. Frequency is often correlated
+with degree in lexical networks (De Deyne et al., 2019), and thus this is indicative of older
+adults potentially producing words of lower frequency, reflecting more specialized vocabu￾lary (e.g., Salthouse, 2010). However, our individual-level analyses show a different pattern
+for clustering coefficient, indicating associates that are more localized within semantic clus￾ters. This is further corroborated by a fall in betweenness centrality, which indicates that the
+associates older adults produce lie less often between communities, but rather within them.
+What might explain the differences between the aggregate- and individual-level approaches?
+One explanation is that older adults have more specialized knowledge, differing more from
+one another than younger adults, which when aggregated across older individuals produces
+ 15516709, 2024, 11, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/cogs.70008 by Soochow University, Wiley Online Library on [21/11/2024]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+[PDF PAGE 18]
+18 of 24 D. Jeong, T. T. Hills / Cognitive Science 48 (2024)
+a less clustered representation. As described for the history professors, if each individual has
+dense knowledge about a specific subject, this may appear disconnected when aggregated
+across individuals, failing to reflect the knowledge structure of any individual.
+Notably, this sparsity in aggregate-level networks may be further confounded by methods
+that use thresholds for whether or not edges are kept in the final network, as was done in
+Dubossarsky et al. (2017). If few individuals produce similar responses, because of more
+variable knowledge, then the edges between nodes will be weaker than if many individuals
+produce the same responses. If a threshold is then used to remove weak edges, this produces
+sparse and disconnected networks for more variable or diverse communities even though their
+lexical representations may be more dense (Hills, 2025).
+One additional novel finding of this work is that the variability in older adults is also present
+within individuals. The result of average pairwise distance indicates that as an individual
+ages they tend to produce more diverse responses to a single stimulus. Among the three
+responses they provide to each stimulus, the average pairwise distance rises. This is simi￾lar to the entropy findings reported in Dubossarsky et al. (2017). However, once again, in
+Dubossarsky et al. (2017), this could not be disconnected from a group- level effect. The rise
+in variability within individuals is consistent with a rise in interconnected knowledge and clut￾ter, often proposed as explanations for age-related cognitive decline (Amer, Wynn, & Hasher,
+2022; Buchler & Reder, 2007; Hills, 2025; Weeks, Grady, Hasher, & Buchsbaum, 2020).
+This could be due to representational changes (network enrichment) as proposed by Buchler
+and Reder (2007), or as a result of changes in cognitive control, as proposed by Amer et al.
+(2022). Our results cannot speak directly to this distinction. However, alongside evidence for
+increased crystallized intelligence in older adults (e.g., Craik & Bialystok, 2006), our results
+support clutter or competition effects associated with more specialized (low degree) knowl￾edge near associative clusters (higher clustering coefficient).
+This crowding is consistent with several suggestions that older adults’ mental lexicons
+reflect the influence of enrichment caused by lifelong learning. This is in contrast to what
+may be inferred from aggregate-level networks, which may be interpreted to reflect sparsity￾inducing age-related degradation, consistent with lower clustering coefficients. One example
+of this enrichment account argues that the change in lexical performance in older adulthood
+is not due to cognitive decline, but is a natural consequence of learning (Hills, 2025; Ram￾scar, Hendrix, Shaoul, Milin, & Baayen, 2014; Ramscar, Sun, Hendrix, & Baayen, 2017;
+Ramscar, 2022; Taler, Johns, & Jones, 2020). Older adults tend to show poorer performance
+in the paired-associate learning test for less common word pairs—a test that assesses how
+well participants learn and recall a given pair of stimuli. The argument that this is due to
+learning follows naturally from applying a discriminative learning model to a set of common
+associative pairs. For example, when a Rescorla–Wagner model (Rescorla & Wagner, 1972)
+is taught a series of common associative pairs, more learning leads to a stronger association
+among common pairs but a weaker (negative) association among uncommon pairs (Ramscar
+et al., 2014; Ramscar et al., 2017; Ramscar, 2022). This makes the uncommon pairs harder
+to learn. According to this explanation, common associates that occur together in the real
+world (like “dog” and “cat”) should be clustered more in older than younger adults’ mental
+ 15516709, 2024, 11, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/cogs.70008 by Soochow University, Wiley Online Library on [21/11/2024]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+[PDF PAGE 19]
+D. Jeong, T. T. Hills / Cognitive Science 48 (2024) 19 of 24
+lexicons. This may be consistent with our results showing that older adults produce words
+nearer clusters of other words.
+The results of this study offer a narrative for understanding the process of language acqui￾sition across the lifespan. In earlier life, a person first learns hub words that bind a network
+together across diverse contexts (Hills et al., 2009; Hills et al., 2010; Stella et al., 2017). How￾ever, a word acquired in earlier life may have a relatively lower clustering coefficient as it is
+not clustered with words with specialized meaning, but is a general word that applies across
+a broad range of topics. In later life, a person may then gradually acquire more peripheral
+language that accumulates around more specialized topics, in regions with nodes of higher
+clustering coefficients. However, because this knowledge is more specialized, it is likely to
+be of lower degree. This phenomenon may indicate not cognitive deterioration but rather the
+consequence of lifelong learning, with individuals becoming increasingly differentiated from
+one another via their growing specialized knowledge. Our results suggest that this process
+occurs throughout the adult lifespan.
+Our narrative is a simplified dimensionalization, with respect to core and periphery, of what
+is arguably a much more complicated process. Numerous studies suggest that the development
+of lexical structure is influenced by many factors such as learning environment (Hills et al.,
+2009), phonological similarity (Siew & Vitevitch, 2020), feature distinctiveness (Engelthaler
+& Hills, 2017), and knowledge gaps (Hills & Siew, 2018; Sizemore et al., 2018). Moreover,
+additional factors influence what people are exposed to and remember across the lifespan
+(Li et al., 2024; Li & Siew, 2022). These can also include environmental factors, such as
+cultural change, changes in the meaning of words, and changes in media exposure (Hills,
+2019; Li et al., 2020; Pilgrim et al., 2023). Thus, while our results document meaningful
+lexical differences, future work will be needed to untangle the many potential influences
+underlying these differences.
+Our study has several limitations. Though we devised a new approach to identify individual
+differences in age-related patterns of free association, we do not directly measure individual
+knowledge representations. Our results reflect the position of associated knowledge within
+the conglomerate knowledge representation of the population. It may be that older individ￾uals do not have network representations with the individual node-level properties that we
+derive here. Older adults might have less clustered networks (Wulff et al., 2022), but cer￾tain node-level properties might lead those words to be preserved as associates as individuals
+age. For example, older adults may tend to prefer specialized terminology, even as the coher￾ence of knowledge around that terminology degrades. This is an open question that could be
+addressed by developing methods to obtain individual networks from larger communities of
+older adults, such as using natural language data to derive networks from language produced
+by individuals (Hills, 2025). In addition, analysis of associates could focus on the extent to
+which they reflect specialized knowledge, for example, by looking at interconnected knowl￾edge within specific domains, as well as between-person comparisons to evaluate age-related
+divergence in specialization.
+The results of this study may also be affected by cohort effects, a general issue in cross￾sectional age-related research. Cohort effects refer to differences in groups that are not asso￾ciated with developmental effects on cognitive abilities, but rather differences in lifelong
+ 15516709, 2024, 11, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/cogs.70008 by Soochow University, Wiley Online Library on [21/11/2024]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+[PDF PAGE 20]
+20 of 24 D. Jeong, T. T. Hills / Cognitive Science 48 (2024)
+experiences associated with culture and other environmental effects. Cohort effects could also
+include differences in older adults’ ability to access online experimental platforms, which
+might influence the representativeness of online samples differentially across the lifespan
+(Cosgrove et al., 2023; Greene & Naveh-Benjamin, 2022). Some of the participants in all of
+the datasets we used were recruited online. Also, participants in the older adult groups almost
+certainly experienced different education pathways than the younger groups, which may have
+focused on more or less specialized knowledge. For example, typing is rarely taught in mod￾ern schools, whereas computer knowledge is. Furthermore, other cohort effects, such as the
+Flynn Effect and cultural changes in word usage (Li & Siew, 2022; Pilgrim, Guo, & Hills,
+2023), might influence the kinds of words individuals produce based not on cognitive ability
+but on cultural differences in language experience and exposure.
+The unequal gender distribution of the dataset may influence the results as well. The dataset
+utilized in this study consists of a higher number of female participants compared to male
+participants across all three languages. We conducted independent t-tests between the results
+of the individual-level analyses (conglomerate network) results of the male and female groups
+(see the Supplementary Material Section A). However, for aggregate-level analyses, separate
+networks for each gender must be constructed to compare the two groups. However, since the
+male group is typically much smaller than the female group, the resulting network sizes differ
+significantly, making such comparisons unreliable.
+In sum, our results reveal the change in individual-level mental lexicons across the lifespan,
+which were not observable in aggregate-level network analysis, demonstrate these differences
+across three languages, and reveal how network analysis allows us to look more closely at
+patterns of development. These results may suggest that the linguistic changes in older adults
+are not simply due to cognitive decline. Rather, they may be attributed to lifelong learning
+experiences, with older adults tending to produce associates that are of lower degree but nearer
+clusters of other associates, indicating more specialized knowledge.
+Author contributions
+The authors made the following contributions. Dasol Jeong: Conceptualization, formal
+analysis, writing—original draft preparation, writing—review and editing; Thomas T. Hills:
+Writing— review and editing, supervision.
+References
+Aceves, P., & Evans, J. A. (2024). Human languages with greater information density have higher communication
+speed but lower conversation breadth. Nature Human Behaviour, 8(4), 644–656.
+Amer, T., Wynn, J. S., & Hasher, L. (2022). Cluttered memory representations shape cognition in old age. Trends
+in Cognitive Sciences, 26(3), 255–267.
+Bastian, M., Heymann, S., & Jacomy, M. (2009). Gephi: An open source software for exploring and manipulating
+networks. Proceedings of the International AAAI Conference on Web and Social Media, 3(1), 361–362.
+Beaty, R. E., & Kenett, Y. N. (2023). Associative thinking at the core of creativity. Trends in Cognitive Sciences,
+27(7), 671–683.
+ 15516709, 2024, 11, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/cogs.70008 by Soochow University, Wiley Online Library on [21/11/2024]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+[PDF PAGE 21]
+D. Jeong, T. T. Hills / Cognitive Science 48 (2024) 21 of 24
+Brysbaert, M., Stevens, M., Mandera, P., & Keuleers, E. (2016). How many words do we know? Practical esti￾mates of vocabulary size dependent on word definition, the degree of language input and the participant’s age.
+Frontiers in Psychology, 7, 1116. https://doi.org/10.3389/fpsyg.2016.01116
+Buchler, N. E. G., & Reder, L. M. (2007). Modeling age-related memory deficits: A two-parameter solution.
+Psychology and Aging, 22(1), 104–121.
+Cabana, Á., Zugarramurdi, C., Valle-Lisboa, J. C., & De Deyne, S. (2024). The “small world of words” free
+association norms for rioplatense Spanish. Behavior Research Methods, 56(2), 968–985. https://doi.org/10.
+3758/s13428-023-02070-z
+Castro, N., & Vitevitch, M. S. (2023). Using network science and psycholinguistic megastudies to examine the
+dimensions of phonological similarity. Language and Speech, 66(1), 143–174.
+Citraro, S., Warner-Willich, J., Battiston, F., Siew, C. S., Rossetti, G., & Stella, M. (2023). Hypergraph models of
+the mental lexicon capture greater information than pairwise networks for predicting language learning. New
+Ideas in Psychology, 71, 101034.
+Cosgrove, A. L., Beaty, R. E., Diaz, M. T., & Kenett, Y. N. (2023). Age differences in semantic network structure:
+Acquiring knowledge shapes semantic memory. Psychology and Aging, 38(2), 87–102.
+Cosgrove, A. L., Kenett, Y. N., Beaty, R. E., & Diaz, M. T. (2021). Quantifying flexibility in thought: The
+resiliency of semantic networks differs across the lifespan. Cognition, 211, 104631.
+Coupé, C., Oh, Y. M., Dediu, D., & Pellegrino, F. (2019). Different languages, similar encoding efficiency: Com￾parable information rates across the human communicative niche. Science Advances, 5(9), eaaw2594.
+Craik, F. I. M., & Bialystok, E. (2006). Cognition through the lifespan: Mechanisms of change. Trends in Cognitive
+Sciences, 10(3), 131–138.
+De Deyne, S., Navarro, D. J., Perfors, A., Brysbaert, M., & Storms, G. (2019). The “small world of words” English
+word association norms for over 12,000 cue words. Behavior Research Methods, 51(3), 987–1006.
+De Deyne, S., Navarro, D. J., & Storms, G. (2013). Better explanations of lexical and semantic cognition using
+networks derived from continued rather than single-word associations. Behavior Research Methods, 45(2),
+480–498.
+Dubossarsky, H., De Deyne, S., & Hills, T. T. (2017). Quantifying the structure of free association networks across
+the life span. Developmental Psychology, 53(8), 1560–1570.
+Engelthaler, T., & Hills, T. T. (2017). Feature biases in early word learning: Network distinctiveness predicts age
+of acquisition. Cognitive Science, 41(S1), 120–140.
+Estes, W. K. (1956). The problem of inference from curves based on group data. Psychological Bulletin, 53(2),
+134–140.
+Greene, N. R., & Naveh-Benjamin, M. (2022). Adult age differences in specific and gist associative episodic
+memory across short- and long-term retention intervals. Psychology and Aging, 37(6), 681–697.
+Griffiths, T. L., Steyvers, M., & Firl, A. (2007). Google and the mind: Predicting fluency with PageRank. Psycho￾logical Science, 18(12), 1069–1076.
+Hills, T. T. (2019). The dark side of information proliferation. Perspectives on Psychological Science, 14(3), 323–
+330.
+Hills, T. T. (2025). Behavioral network science: Language, mind, and society. Cambridge University Press.
+Hills, T. T., & Kenett, Y. N. (2022). Is the mind a network? Maps, vehicles, and skyhooks in cognitive network
+science. Topics in Cognitive Science, 14(1), 189–208.
+Hills, T. T., Maouene, J., Riordan, B., & Smith, L. B. (2010). The associative structure of language: Contextual
+diversity in early word learning. Journal of Memory and Language, 63(3), 259–273.
+Hills, T. T., Maouene, M., Maouene, J., Sheya, A., & Smith, L. (2009). Longitudinal analysis of early semantic
+networks: Preferential attachment or preferential acquisition? Psychological Science, 20(6), 729–739.
+Hills, T. T., Mata, R., Wilke, A., & Samanez-Larkin, G. R. (2013). Mechanisms of age-related decline in memory
+search across the adult life span. Developmental Psychology, 49(12), 2396–2404.
+Hills, T. T., & Siew, C. S. Q. (2018). Filling gaps in early word learning. Nature Human Behaviour, 2(9), 622–623.
+Hills, T. T., Todd, P. M., & Jones, M. N. (2015). Foraging in semantic fields: How we search through memory.
+Topics in Cognitive Science, 7(3), 513–534.
+ 15516709, 2024, 11, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/cogs.70008 by Soochow University, Wiley Online Library on [21/11/2024]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+[PDF PAGE 22]
+22 of 24 D. Jeong, T. T. Hills / Cognitive Science 48 (2024)
+Kenett, Y. N., Anaki, D., & Faust, M. (2014). Investigating the structure of semantic networks in low and high
+creative persons. Frontiers in Human Neuroscience, 8, 407.
+Kenett, Y. N., & Hills, T. T. (2022). Editors’ introduction to networks of the mind: How can network science
+elucidate our understanding of cognition? Topics in Cognitive Science, 14(1), 45–53.
+Kenett, Y. N., Kenett, D. Y., Ben-Jacob, E., & Faust, M. (2011). Global and local features of semantic networks:
+Evidence from the Hebrew mental lexicon. PLOS ONE, 6(8), e23912.
+Kenett, Y. N., Ungar, L., & Chatterjee, A. (2021). Beauty and wellness in the semantic memory of the beholder.
+Frontiers in Psychology, 12, 696507. https://doi.org/10.3389/fpsyg.2021.696507
+Kluyver, T., Ragan-Kelley, B., Pérez, F., Granger, B., Bussonnier, M., Frederic, J., Kelley, K., Hamrick, J., Grout,
+J., Corlay, S., Ivanov, P., Avila, D., Abdalla, S., Willing, C., & Jupyter Development Team. (2016). In F.
+Loizides & B. Schmidt (Eds.), Jupyter notebooks – A publishing format for reproducible computational work￾flows (pp. 87–90). IOS Press.
+Kumar, A. A., Balota, D. A., & Steyvers, M. (2020). Distant connectivity and multiple-step priming in large-scale
+semantic networks. Journal of Experimental Psychology: Learning, Memory, and Cognition, 46(12), 2261–
+2276.
+Li, Y., Breithaupt, F., Hills, T., Lin, Z., Chen, Y., Siew, C. S. Q., & Hertwig, R. (2024). How cognitive selection
+affects language change. Proceedings of the National Academy of Sciences, 121(1), e2220898120.
+Li, Y., Hills, T., & Hertwig, R. (2020). A brief history of risk. Cognition, 203, 104344.
+Li, Y., & Siew, C. S. Q. (2022). Diachronic semantic change in language is constrained by how people use and
+learn language. Memory & Cognition, 50(6), 1284–1298.
+Milin, P., Feldman, L. B., Ramscar, M., Hendrix, P., & Baayen, R. H. (2017). Discrimination in lexical decision.
+PLOS ONE, 12(2), e0171935.
+Morais, A. S., Olsson, H., & Schooler, L. J. (2013). Mapping the structure of semantic memory. Cognitive Science,
+37(1), 125–145.
+Myung, I. J., Kim, C., & Pitt, M. A. (2000). Toward an explanation of the power law artifact: Insights from
+response surface analysis. Memory & Cognition, 28(5), 832–840.
+Newman, M. E. (2018). Networks. Oxford University Press.
+Pilgrim, C., Guo, W., & Hills, T. T. (2023). The rising entropy of English in the attention economy. https://arxiv.
+org/abs/2107.12848
+Ramscar, M. (2022). Psycholinguistics and aging. Oxford University Press.
+Ramscar, M., Hendrix, P., Shaoul, C., Milin, P., & Baayen, H. (2014). The myth of cognitive decline: Non-linear
+dynamics of lifelong learning. Topics in Cognitive Science, 6(1), 5–42.
+Ramscar, M., Sun, C. C., Hendrix, P., & Baayen, H. (2017). The mismeasurement of mind: Life-Span changes in
+Paired-Associate-Learning scores reflect the “cost” of learning, not cognitive decline. Psychological Science,
+28(8), 1171–1179.
+Rescorla, R. A., & Wagner, A. R. (1972). A theory of pavlovian conditioning: Variations in the effectiveness
+of reinforcement and nonreinforcement. In A. H. Black & W. F. Prokasy (Eds.), Classical Conditioning II:
+Current Research and Theory (pp. 64–99). New York: Appleton-Century-Crofts.
+Salthouse, T. A. (2004). What and when of cognitive aging. Current Directions in Psychological Science, 13(4),
+140–144.
+Salthouse, T. A. (2010). Selective review of cognitive aging. Journal of the International Neuropsychological
+Society, 16(5), 754–760.
+Siew, C. S. Q. (2020). Applications of network science to education research: Quantifying knowledge and the
+development of expertise through network analysis. Education Sciences, 10(4), 101.
+Siew, C. S. Q., & Vitevitch, M. S. (2020). An investigation of network growth principles in the phonological
+language network. Journal of Experimental Psychology: General, 149(12), 2376–2394.
+Siew, C. S. Q., Wulff, D. U., Beckage, N. M., & Kenett, Y. N. (2019). Cognitive network science: A review of
+research on cognition through the lens of network representations, processes, and dynamics. Complexity, 2019,
+2108423.
+ 15516709, 2024, 11, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/cogs.70008 by Soochow University, Wiley Online Library on [21/11/2024]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+[PDF PAGE 23]
+D. Jeong, T. T. Hills / Cognitive Science 48 (2024) 23 of 24
+Sizemore, A. E., Karuza, E. A., Giusti, C., & Bassett, D. S. (2018). Knowledge gaps in the early growth of semantic
+feature networks. Nature Human Behaviour, 2(9), 682–692.
+Stella, M., Beckage, N. M., & Brede, M. (2017). Multiplex lexical networks reveal patterns in early word acquisi￾tion in children. Scientific Reports, 7(1), 46730.
+Stella, M., Beckage, N. M., Brede, M., & De Domenico, M. (2018). Multiplex model of mental lexicon reveals
+explosive learning in humans. Scientific Reports, 8(1), 2259.
+Stella, M., Swanson, T. J., Li, Y., Hills, T. T., & Teixeira, A. S. (2022). Cognitive networks detect structural patterns
+and emotional complexity in suicide notes. Frontiers in Psychology, 13, 917630. https://doi.org/10.3389/fpsyg.
+2022.917630
+Stella, M., Vitevitch, M. S., & Botta, F. (2022). Cognitive networks extract insights on COVID-19 vaccines from
+English and Italian popular tweets: Anticipation, logistics, conspiracy and loss of trust. Big Data and Cognitive
+Computing, 6(2), 52.
+Steyvers, M., & Tenenbaum, J. B. (2005). The large-scale structure of semantic networks: Statistical analyses and
+a model of semantic growth. Cognitive Science, 29(1), 41–78.
+Taler, V., Johns, B. T., & Jones, M. N. (2020). A large-scale semantic analysis of verbal fluency across the aging
+spectrum: Data from the Canadian longitudinal study on aging. Journals of Gerontology. Series B, Psychologi￾cal Sciences and Social Sciences, 75(9), e221–e230.
+Van Rossum, G., & Drake, F. L. (2009). Python 3 reference manual. CreateSpace.
+Verhaeghen, P. (2003). Aging and vocabulary scores: A meta-analysis. Psychology and Aging, 18(2), 332–339.
+Vitevitch, M. S. (2008). What can graph theory tell us about word learning and lexical retrieval? Journal of Speech,
+Language, and Hearing Research, 51(2), 408–422.
+Vitevitch, M. S. (2022). What can network science tell us about phonology and language processing? Topics in
+Cognitive Science, 14(1), 127–142.
+Wasserman, S., & Faust, K. (1994). Social network analysis: Methods and applications. Cambridge University
+Press.
+Weeks, J. C., Grady, C. L., Hasher, L., & Buchsbaum, B. R. (2020). Holding on to the past: Older adults show lin￾gering neural activation of No-Longer-Relevant items in working memory. Journal of Cognitive Neuroscience,
+32(10), 1946–1962.
+Wulff, D. U., De Deyne, S., Aeschbach, S., & Mata, R. (2022). Using network science to understand the aging
+lexicon: Linking individuals’ experience, semantic networks, and cognitive performance. Topics in Cognitive
+Science, 14(1), 93–110.
+Wulff, D. U., De Deyne, S., Jones, M. N., Mata, R., & Aging Lexicon Consortium. (2019). New perspectives on
+the aging lexicon. Trends in Cognitive Sciences, 23(8), 686–698.
+Wulff, D. U., Hills, T. T., & Mata, R. (2022). Structural differences in the semantic networks of younger and older
+adults. Scientific Reports, 12(1), 21459.
+Zemla, J. C., & Austerweil, J. L. (2018). Estimating semantic networks of groups and individuals from fluency
+data. Computational Brain & Behavior, 1, 36–58.
+Zortea, M., Menegola, B., Villavicencio, A., & de Salles, J. F. (2014). Graph analysis of semantic word association
+among children, adults, and the elderly. Psicologia: Reflexão e Crítica, 27(1), 90–99.
+Supporting Information
+Additional supporting information may be found
+online in the Supporting Information section at the end
+of the article.
+Table A1. Results of independent t-test between male
+and female groups (English)
+ 15516709, 2024, 11, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/cogs.70008 by Soochow University, Wiley Online Library on [21/11/2024]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+[PDF PAGE 24]
+24 of 24 D. Jeong, T. T. Hills / Cognitive Science 48 (2024)
+Table A2. Results of independent t-test between male
+and female groups (Spanish)
+Table A3. Results of independent t-test between male
+and female groups (Dutch)
+Table B1. One-way ANOVA results (Aggregate-level)
+Table B2. Tukey HSD results between adjacent age
+groups (Aggregate-level)
+Table B3. One-way ANOVA results (Individual-level)
+Table B4. Tukey HSD results between adjacent age
+groups for degree and clustering coefficient (Individual￾level)
+Table B5. Tukey HSD results between adjacent age
+groups for betweenness centrality and average pairwise
+distance (Individual-level)
+Table C1. Pairwise comparisons on each pair of inter￾action terms (Aggregate-level)
+Table C2. Pairwise comparisons on each pair of inter￾action terms (Individual-level)
+ 15516709, 2024, 11, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/cogs.70008 by Soochow University, Wiley Online Library on [21/11/2024]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License

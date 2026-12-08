@@ -1,0 +1,22 @@
+{
+  "executable": "C:\\Users\\Matthew\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "openpyxl": "3.1.5",
+  "config": {
+    "version": "R04-20261125-v1",
+    "sources": "02_资料索引/来源清单.json",
+    "output_dir": "03_数据/R04_样本审计_20261125",
+    "evidence_dir": "02_资料索引/R04_20261125",
+    "max_read_columns": 145,
+    "identity_normalization": "NFKC, strip, casefold only; identity matching is not a cleaning rule",
+    "missing_identity_values": [
+      "",
+      "0",
+      "none",
+      "nan"
+    ],
+    "minimum_profile_matches": 60,
+    "minimum_runner_up_gap": 20
+  },
+  "script_sha256": "a25f0977c5fdad37719fae80b79340a25ee24a099eb9618762fc3e8ba8064649"
+}

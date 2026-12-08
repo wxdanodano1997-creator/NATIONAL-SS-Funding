@@ -1,0 +1,56 @@
+[
+  {
+    "id": "L03_publisher",
+    "url": "https://www.cambridge.org/core/journals/language-teaching/article/abs/word-association-research-and-the-l2-lexicon/D8EF85FD456582DE61FEA17AFDA25E1A",
+    "final_url": "https://www.cambridge.org/core/journals/language-teaching/article/abs/word-association-research-and-the-l2-lexicon/D8EF85FD456582DE61FEA17AFDA25E1A",
+    "accessed": "2026-11-24",
+    "status": "downloaded",
+    "file": "L03_publisher.html",
+    "bytes": 1737465,
+    "sha256": "3d7a34a6b528cf8395690c38357545dfdf02738116585bcc8c3b0706dbf251fd",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "id": "L02_pubmed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28569517/",
+    "final_url": "https://pubmed.ncbi.nlm.nih.gov/28569517/",
+    "accessed": "2026-11-24",
+    "status": "downloaded",
+    "file": "L02_pubmed.html",
+    "bytes": 5590,
+    "sha256": "d325393f9e57658b1d0676106ed86c63b5fb55f447ee2c70e24bdfd26c032e53",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "id": "B01_publisher",
+    "url": "https://journals.sagepub.com/doi/10.1177/0267658319827053",
+    "accessed": "2026-11-24",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "B02_baltes",
+    "url": "https://www.imprs-life.mpg.de/25277/022_baltes_1987.pdf",
+    "final_url": "https://www.imprs-life.mpg.de/25277/022_baltes_1987.pdf",
+    "accessed": "2026-11-24",
+    "status": "downloaded",
+    "file": "B02_baltes.pdf",
+    "bytes": 1561564,
+    "sha256": "182d08e62b69dc3360f0f9b2d405be0f24e5287e7396120c7ebfdc2dd48bf3ff",
+    "content_type": "application/pdf"
+  },
+  {
+    "id": "L01_repository",
+    "url": "https://wrap.warwick.ac.uk/id/eprint/188373/",
+    "accessed": "2026-11-24",
+    "status": "failed",
+    "error": "<urlopen error _ssl.c:993: The handshake operation timed out>"
+  },
+  {
+    "id": "L04_publisher",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1155/2019/2108423",
+    "accessed": "2026-11-24",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  }
+]

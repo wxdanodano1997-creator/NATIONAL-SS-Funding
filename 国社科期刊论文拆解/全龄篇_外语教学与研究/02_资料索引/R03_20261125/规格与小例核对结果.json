@@ -1,0 +1,66 @@
+{
+  "checked_on": "2026-11-25",
+  "passed": true,
+  "scope": "specification_and_known_answer_examples_only",
+  "categories": 16,
+  "shared_categories_in_this_design": 13,
+  "classification_codes_match_original_S030": true,
+  "original_source_fingerprints_checked": 3,
+  "author_code_readonly_checks": [
+    {
+      "file": "Individual_Level_Dutch.ipynb",
+      "unweighted_degree_and_clustering": true,
+      "response_occurrence_mean": true,
+      "notebook_executed": false
+    },
+    {
+      "file": "Individual_Level_English.ipynb",
+      "unweighted_degree_and_clustering": true,
+      "response_occurrence_mean": true,
+      "notebook_executed": false
+    },
+    {
+      "file": "Individual_Level_Spanish.ipynb",
+      "unweighted_degree_and_clustering": true,
+      "response_occurrence_mean": true,
+      "notebook_executed": false
+    }
+  ],
+  "method_review_rows": 29,
+  "adaptation_or_unknown_rows": 12,
+  "known_answers": {
+    "published_figure2": {
+      "nodes": 5,
+      "edges": 9,
+      "weight_sum": 12,
+      "individual_A_mean_degree": "11/3",
+      "individual_A_mean_C": "8/9"
+    },
+    "token_vs_type_mean_degree": {
+      "token": "11/3",
+      "type": "7/2"
+    },
+    "repeated_response_trial": {
+      "edge_weight_sum": 5,
+      "self_loop_events_excluded": 1
+    },
+    "single_trial_clique": {
+      "degree": 3,
+      "C": 1
+    },
+    "missing_response_fixture": "degree1 and degree0 C=0 by convention; missing tokens are not nodes",
+    "denominator_fixture": {
+      "SEM_all": "6/8",
+      "PARA_given_SEM": "4/6",
+      "leaf_all": "2/8",
+      "leaf_given_PARA": "2/4"
+    }
+  },
+  "limitations": [
+    "No author notebook executed",
+    "No project study data opened or analyzed",
+    "Known-answer examples are not the formal R11 implementation",
+    "Full graph versus giant component is an explicit working adaptation",
+    "Shared reference inference and cross-language scale remain pending R07"
+  ]
+}

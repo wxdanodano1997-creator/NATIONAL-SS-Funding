@@ -1,0 +1,50 @@
+[
+  {
+    "ref_id": "L01",
+    "path": "研究对象文献/2024-Jeong-Age‐Related Diversification and Spe.pdf",
+    "sha256": "cb8ba5a4d2aaacbc3cdfc4a476ae7d7a070576fd148c6506fa021cf899a1cb16",
+    "pages": 24,
+    "text_chars": 74623
+  },
+  {
+    "ref_id": "L02",
+    "path": "网络分析文献/2017-Dubossarsky-Quantifying the structure of1.pdf",
+    "sha256": "c3bef1e27bd1b9117df45567ade3239517d2e5274ed7d313cedd05af4e419746",
+    "pages": 12,
+    "text_chars": 61245
+  },
+  {
+    "ref_id": "L03",
+    "path": "语义分析文献/2020-LT--Fitzpatrick--WA research and the L2 l.pdf",
+    "sha256": "8ac06631b54335175d99ecbf0cc298548d67290568db672ee9b7f5dbd0e9b204",
+    "pages": 38,
+    "text_chars": 180090
+  },
+  {
+    "ref_id": "L04",
+    "path": "文献综述第一章-心理词库/心理词库的网络结构/2019-Siew-Cognitive network science_ A review.pdf",
+    "sha256": "6dcd93d64c5c3681ec2cdff58c76db9156aa301572b26f1abef73beae5e23341",
+    "pages": 25,
+    "text_chars": 136327
+  },
+  {
+    "ref_id": "B01",
+    "path": "语义分析文献\\2021-Jiang-Form prominence in the L2 lexicon_.pdf",
+    "sha256": "d90a2ed2323f2831e70ca465f7c87fc96d4816d490844f488af9437e1ae5d03f",
+    "pages": 22,
+    "extracted_pages": [
+      1,
+      2
+    ]
+  },
+  {
+    "ref_id": "B02",
+    "path": "全龄篇_外语教学与研究\\02_资料索引\\R02_20261124\\公开网页\\B02_baltes.pdf",
+    "sha256": "182d08e62b69dc3360f0f9b2d405be0f24e5287e7396120c7ebfdc2dd48bf3ff",
+    "pages": 16,
+    "extracted_pages": [
+      1,
+      3
+    ]
+  }
+]

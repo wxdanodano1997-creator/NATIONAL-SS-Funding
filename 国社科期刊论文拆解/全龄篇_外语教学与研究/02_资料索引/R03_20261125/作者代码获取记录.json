@@ -1,0 +1,35 @@
+[
+  {
+    "name": "Individual_Level_Dutch.ipynb",
+    "url": "https://osf.io/download/n628j/?view_only=2438dfa00b3447028db112496b267e72",
+    "osf_file_id": "6680ed3cb0ed5904e779e6f8",
+    "modified": "2024-06-30T05:29:32.695932",
+    "sha256": "97052d08836564d25abf2302c1f1786da0e8b5e7677b0d9759456381a8ee9a30",
+    "bytes": 423660,
+    "code_cells": 63,
+    "status": "downloaded_not_executed",
+    "accessed": "2026-11-25"
+  },
+  {
+    "name": "Individual_Level_English.ipynb",
+    "url": "https://osf.io/download/jky8q/?view_only=2438dfa00b3447028db112496b267e72",
+    "osf_file_id": "6680ed3eb0ed5904e779e6fa",
+    "modified": "2024-06-30T05:29:34.990064",
+    "sha256": "89035024d5ccd95cc0761c3868c94e7603de9497c77b9564644b478e71d2edc8",
+    "bytes": 375276,
+    "code_cells": 62,
+    "status": "downloaded_not_executed",
+    "accessed": "2026-11-25"
+  },
+  {
+    "name": "Individual_Level_Spanish.ipynb",
+    "url": "https://osf.io/download/ajg9f/?view_only=2438dfa00b3447028db112496b267e72",
+    "osf_file_id": "6680ed3fb0ed5904e779e6fc",
+    "modified": "2024-06-30T05:29:35.180339",
+    "sha256": "fa5a4b0233ac6e2cb8602117c1863f8799fd5eb1546f2ccb68c2e8c40ab94cbe",
+    "bytes": 422572,
+    "code_cells": 62,
+    "status": "downloaded_not_executed",
+    "accessed": "2026-11-25"
+  }
+]

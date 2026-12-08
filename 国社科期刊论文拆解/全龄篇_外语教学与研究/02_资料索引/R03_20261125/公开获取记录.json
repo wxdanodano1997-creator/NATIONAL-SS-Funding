@@ -1,0 +1,56 @@
+[
+  {
+    "key": "osf_project",
+    "url": "https://osf.io/ud7tv/?view_only=2438dfa00b3447028db112496b267e72",
+    "final_url": "https://osf.io/ud7tv/?view_only=2438dfa00b3447028db112496b267e72",
+    "status": "downloaded",
+    "bytes": 4207,
+    "sha256": "1eb781c7cf6f50c3c0088c3f8fbaf113dc2a928b4df3a5aa94e776f9c627a32c",
+    "file": "osf_project.html",
+    "accessed": "2026-11-25"
+  },
+  {
+    "key": "osf_api",
+    "url": "https://api.osf.io/v2/nodes/ud7tv/files/osfstorage/?view_only=2438dfa00b3447028db112496b267e72",
+    "final_url": "https://api.osf.io/v2/nodes/ud7tv/files/osfstorage/?view_only=2438dfa00b3447028db112496b267e72",
+    "status": "downloaded",
+    "bytes": 15790,
+    "sha256": "d0fd7fd2ffd143c51a3a8f611672fd1b2a24a4012340ec8756f9bd4caf7555cc",
+    "file": "osf_api.json",
+    "accessed": "2026-11-25"
+  },
+  {
+    "key": "wiley_full",
+    "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/cogs.70008",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden",
+    "accessed": "2026-11-25"
+  },
+  {
+    "key": "nx_clustering",
+    "url": "https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.cluster.clustering.html",
+    "status": "downloaded",
+    "file": "nx_clustering.html",
+    "bytes": 40120,
+    "sha256": "956687ece7b69b1e871a6720853867bbd50aa4956a150dcbbb862e2064d419e6",
+    "accessed": "2026-11-25"
+  },
+  {
+    "key": "nx_degree",
+    "url": "https://networkx.org/documentation/stable/reference/classes/generated/networkx.Graph.degree.html",
+    "status": "downloaded",
+    "file": "nx_degree.html",
+    "bytes": 30629,
+    "sha256": "6b96512e5bf0b1095148224fa318a96b7c7d13e2e1fa1e672cc648daef88b77a",
+    "accessed": "2026-11-25"
+  },
+  {
+    "key": "nx_betweenness",
+    "url": "https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.centrality.betweenness_centrality.html",
+    "status": "downloaded",
+    "file": "nx_betweenness.html",
+    "bytes": 59032,
+    "sha256": "5d0143708268fb5c391d9375dca3b9f94d5388a5a4e033a133edacb6f05978a6",
+    "accessed": "2026-11-25"
+  }
+]

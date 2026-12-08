@@ -1,0 +1,181 @@
+{
+  "version": "R04B-20261125-v1",
+  "base_source_fingerprints": {
+    "S001": true,
+    "S002": true,
+    "S003": true,
+    "S004": true,
+    "S005": true,
+    "S006": true,
+    "S007": true,
+    "S008": true,
+    "S009": true,
+    "S010": true,
+    "S011": true,
+    "S012": true,
+    "S013": true,
+    "S014": true,
+    "S015": true,
+    "S016": true,
+    "S017": true,
+    "S018": true,
+    "S019": true,
+    "S020": true,
+    "S021": true,
+    "S022": true,
+    "S023": true,
+    "S024": true,
+    "S025": true,
+    "S026": true,
+    "S027": true,
+    "S028": true,
+    "S029": true,
+    "S030": true,
+    "S031": true,
+    "S032": true,
+    "S033": true,
+    "S034": true,
+    "S035": true,
+    "S036": true,
+    "S037": true,
+    "S038": true,
+    "S039": true,
+    "S040": true,
+    "S041": true,
+    "S042": true,
+    "S043": true
+  },
+  "supplement_n": 13,
+  "supplement_aliases_to_base_n": 5,
+  "bridge_unique_complete_IDs_both_languages": true,
+  "bridge_pair_metadata_equal": true,
+  "people": 237,
+  "raw_identity_link_rows": 474,
+  "selection_changes": [
+    {
+      "language": "EN",
+      "selected_name": "陈晨",
+      "group": "初二",
+      "selected_source": "R04B-F01|初二高二英语-60人|row=2",
+      "own_prior_source": "R04B-F02|初二高二英语-88人|row=2",
+      "own_equal": 0,
+      "best_prior_source": "R04B-F02|初二高二英语-88人|row=45",
+      "best_prior_name": "最若熙",
+      "best_equal": 90
+    }
+  ],
+  "raw_duplicates": [
+    {
+      "cohort": "adolescent_CN_初二",
+      "mode": "strict",
+      "n": 2,
+      "sources": "S012|初二汉语|row=33;S012|初二汉语|row=35",
+      "names_or_local_ids": "王子睿;杨叶凡"
+    },
+    {
+      "cohort": "adolescent_CN_初二",
+      "mode": "diagnostic_POS_and_terminal_punctuation",
+      "n": 2,
+      "sources": "S012|初二汉语|row=33;S012|初二汉语|row=35",
+      "names_or_local_ids": "王子睿;杨叶凡"
+    },
+    {
+      "cohort": "teacher_EN_30-40",
+      "mode": "strict",
+      "n": 2,
+      "sources": "S016|30-40|row=13;S016|30-40|row=18",
+      "names_or_local_ids": "12;17"
+    },
+    {
+      "cohort": "teacher_EN_30-40",
+      "mode": "diagnostic_POS_and_terminal_punctuation",
+      "n": 2,
+      "sources": "S016|30-40|row=13;S016|30-40|row=18",
+      "names_or_local_ids": "12;17"
+    }
+  ],
+  "teacher_age_changes_n": 0,
+  "teacher_age_changes": [],
+  "teacher_joint_identity_min_score": 122,
+  "teacher_joint_identity_min_gap": 82,
+  "LS0001_approved_restoration_slots": 90,
+  "LS0001_approved_restoration_missing": 29,
+  "raw_strict_match_min": {
+    "CN": 1,
+    "EN": 0
+  },
+  "raw_diagnostic_match_min": {
+    "CN": 39,
+    "EN": 20
+  },
+  "low_diagnostic_matches_under_60": [
+    {
+      "participant_id": "LS0001",
+      "language": "EN",
+      "matches": 0,
+      "raw": "S012|初二英语|row=2"
+    },
+    {
+      "participant_id": "LS0132",
+      "language": "CN",
+      "matches": 59,
+      "raw": "S015|30-40|row=13"
+    },
+    {
+      "participant_id": "LS0146",
+      "language": "CN",
+      "matches": 39,
+      "raw": "S015|30-40|row=28"
+    },
+    {
+      "participant_id": "LS0189",
+      "language": "EN",
+      "matches": 42,
+      "raw": "S016|51-60|row=10"
+    },
+    {
+      "participant_id": "LS0207",
+      "language": "CN",
+      "matches": 55,
+      "raw": "S015|51-60|row=28"
+    },
+    {
+      "participant_id": "LS0212",
+      "language": "EN",
+      "matches": 46,
+      "raw": "S016|61-70|row=3"
+    },
+    {
+      "participant_id": "LS0221",
+      "language": "EN",
+      "matches": 20,
+      "raw": "S016|61-70|row=12"
+    },
+    {
+      "participant_id": "LS0226",
+      "language": "EN",
+      "matches": 56,
+      "raw": "S016|61-70|row=17"
+    },
+    {
+      "participant_id": "LS0233",
+      "language": "CN",
+      "matches": 58,
+      "raw": "S015|61-70|row=24"
+    }
+  ],
+  "batch_counts": {
+    "adolescent": 60,
+    "Hunan": 39,
+    "Wuxi": 21,
+    "teacher": 117
+  },
+  "single_language_records_eligible": {
+    "CN": 237,
+    "EN": 233
+  },
+  "complete_paired_primary_n": 233,
+  "inclusion_decisions_recorded": true,
+  "response_version_locked": false,
+  "note": "User-approved LS0001 restoration and EN quarantine4 recorded; raw records preserved. R05 must audit surfaces; R07 must lock exact models and graph membership."
+}

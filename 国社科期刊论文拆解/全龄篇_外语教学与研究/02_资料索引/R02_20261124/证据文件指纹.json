@@ -1,0 +1,90 @@
+{
+  "registered_on": "2026-11-24",
+  "files": [
+    {
+      "path": "B01_相关页提取.txt",
+      "sha256": "c3d9d80fed0117ea58c2345b367ef6b2e602ec1e93582f56ef6f6d871d19abed",
+      "bytes": 6165
+    },
+    {
+      "path": "B02_相关页提取.txt",
+      "sha256": "951804b229baaecf3fd3eb81af3d32d2b16b118a02e44d95f7c4855799da22aa",
+      "bytes": 11223
+    },
+    {
+      "path": "L01_全文提取.txt",
+      "sha256": "b56c11cc73815763a79bb075bd8fa49d73a1dd3b6655cfa5435012eef18175ba",
+      "bytes": 76127
+    },
+    {
+      "path": "L02_全文提取.txt",
+      "sha256": "469e0ac55559a147dc2fe09db24faf4d511a21f242c42f1a900a6b283951ba99",
+      "bytes": 62633
+    },
+    {
+      "path": "L03_全文提取.txt",
+      "sha256": "5cad1dffe0aef6f50fd90bcc3971811209fa2c6f4a940e9541b3685a24f12944",
+      "bytes": 183810
+    },
+    {
+      "path": "L04_全文提取.txt",
+      "sha256": "89b42c831c0430444ff8d261ee7b7b018906c6ba5d123f6e200771de8b93a899",
+      "bytes": 141050
+    },
+    {
+      "path": "公开网页\\B02_baltes.pdf",
+      "sha256": "182d08e62b69dc3360f0f9b2d405be0f24e5287e7396120c7ebfdc2dd48bf3ff",
+      "bytes": 1561564
+    },
+    {
+      "path": "公开网页\\B04_PLOS.xml",
+      "sha256": "a8a1549db683509bc4f172915ef4d928670b48dcdbba4f2c30295376c732587b",
+      "bytes": 127012
+    },
+    {
+      "path": "公开网页\\B05_Hayes.html",
+      "sha256": "df7ea78fe649a19a9cc4a278144ffcd1a7b0069ab502604bc5d558dd206f3ac0",
+      "bytes": 1100384
+    },
+    {
+      "path": "公开网页\\B05_Hayes_text.txt",
+      "sha256": "e9c96cfdcb90aeb1c0e7ff448d02fd3bfd69a870b7665147b87506fabeb07bc1",
+      "bytes": 98511
+    },
+    {
+      "path": "公开网页\\B07_preprint.html",
+      "sha256": "0d8873298a872156141ef3542dcbeda0b0a41538ef25d92bb949a3aae8812825",
+      "bytes": 303267
+    },
+    {
+      "path": "公开网页\\B07_preprint_text.txt",
+      "sha256": "b7bc3f57b7a33c2d38c5c215d4d0e6dc9633040e88e9497f12125ac9ae70c2ec",
+      "bytes": 61522
+    },
+    {
+      "path": "公开网页\\L02_pubmed.html",
+      "sha256": "d325393f9e57658b1d0676106ed86c63b5fb55f447ee2c70e24bdfd26c032e53",
+      "bytes": 5590
+    },
+    {
+      "path": "公开网页\\L03_publisher.html",
+      "sha256": "3d7a34a6b528cf8395690c38357545dfdf02738116585bcc8c3b0706dbf251fd",
+      "bytes": 1737465
+    },
+    {
+      "path": "公开获取记录.json",
+      "sha256": "af36e83f2efd0937a26ff8d2dc5d54b2484cfee06163eb9d8be73ce258081d6d",
+      "bytes": 2095
+    },
+    {
+      "path": "本地来源指纹.json",
+      "sha256": "8b524b24edfcb5096bdc10ae22c2491bea041c981c746352b7867022e31455b2",
+      "bytes": 1597
+    },
+    {
+      "path": "近期公开获取记录.json",
+      "sha256": "a74f5c5883b4187db5f8a9f1220f5214c60fb182905171e027a4d2505cef7243",
+      "bytes": 1604
+    }
+  ]
+}

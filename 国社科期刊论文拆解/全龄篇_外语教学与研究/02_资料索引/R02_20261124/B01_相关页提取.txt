@@ -1,0 +1,83 @@
+[PDF PAGE 1]
+https://doi.org/10.1177/0267658319827053
+Second Language Research
+2021, Vol. 37(1) 69–90
+© The Author(s) 2019
+Article reuse guidelines: 
+sagepub.com/journals-permissions
+DOI: 10.1177/0267658319827053
+journals.sagepub.com/home/slr
+second
+language
+research
+Form prominence in the 
+L2 lexicon: Further evidence 
+from word association
+Nan Jiang
+University of Maryland, USA
+Jianqin Zhang
+Shanghai University, China
+Abstract
+Two lines of evidence emerged in the past suggesting that lexical form seemed to play a more 
+important role in the organization of the second language (L2) mental lexicon than in that of the 
+first language (L1) lexicon. They were masked orthographic priming in L2 word recognition and 
+an elevated proportion of form-related responses in L2 word association. However, findings 
+from previous word association studies were inconsistent regarding (1) how often L2 speakers 
+produced form-related responses (flood–blood) and (2) whether L2 speakers were more likely 
+than L1 speakers to provide such responses. Attributing this inconsistency to two methodological 
+causes, the classification of form-related responses and the selection of stimuli, the present study 
+adopted an improved approach by quantifying the definition of form-related responses and by 
+selecting stimuli that had both strong semantic associates and orthographically similar words 
+as potential responses. The latter improvement helped remove the bias for producing either 
+meaning-based or form-based responses. A group of 30 English native speakers and two groups of 
+65 non-native speakers were tested on the same set of stimuli of 74 English words. Three findings 
+were obtained: (1) non-native speakers produced significantly more form-related responses than 
+native speakers, (2) the two non-native speaker group who differed in L2 experiences showed 
+comparable results, and (3) the participants’ familiarity with the stimuli and the lexical frequency 
+of the stimuli negatively correlated with the proportion of form-related responses among non￾native speakers. These results provided more compelling evidence for form prominence in the 
+L2 lexicon.
+Keywords
+form prominence, second language processing, the L2 lexicon, word association
+Corresponding author:
+Nan Jiang, University of Maryland, 3215 Jimenez Hall, College Park, MD 20742, USA 
+Email: njiang@umd.edu
+827053SLR0010.1177/0267658319827053Second Language ResearchJiang and Zhang
+research-article2019
+Article
+[PDF PAGE 2]
+70 Second Language Research 37(1)
+I Introduction
+An important aspect of second language (L2) acquisition research is to examine how an 
+L2 is similar to or different from an individual’s first language (L1) in mental representa￾tion and processing. Investigating how the L2 mental lexicon is organized and how this 
+organization is different from or similar to that of the first language (L1) lexicon repre￾sents one line of such research.
+Two methodological approaches dominated this research: the priming paradigm and 
+the word association paradigm. In the former, a stimulus (the prime) is displayed prior to 
+another stimulus (the target) to determine whether or how the prime would affect the 
+recognition of the target in a task such as lexical decision. A priming effect, often in the 
+form of a facilitation in the recognition of the target, is taken as evidence for some type 
+of lexical relation or interaction in the mental lexicon. A researcher can manipulate both 
+the task and the prime-target relation to examine a rich array of lexical connections 
+through lexical effects such as semantic priming, morphological priming, orthographic 
+priming, and phonological priming. In the word association (WA) paradigm, a word (the 
+stimulus) is presented to a participant who has to provide the first word (the response) 
+coming to the mind in the frequently used discrete free association version of the task. 
+The participants’ responses are classified, tallied, and evaluated as evidence for how 
+words are organized in the lexicon.
+1 The role of form-based connections in the L2 lexicon
+Some evidence obtained in these two paradigms indicated that form-based connections 
+seemed to play a more prominent role in the organization of the L2 lexicon than in that 
+of the L1 lexicon. The first line of evidence came from morphological priming studies. 
+In this research, it is common to compare priming effects for morphologically related 
+prime-target pairs (e.g. classroom–room) and morphologically unrelated pairs, includ￾ing pairs that overlap in orthography but not in morphology, such as rubber–rub, lis￾ten–ten.
+1 In L1 processing research, native speakers (NSs) usually produced reliable 
+morphological priming effects, but they seldom showed an orthographic priming effect 
+(e.g. Gonnerman et al., 2007; Longtin et al., 2003; Rastle et al., 2000). In L2 process￾ing, however, an orthographic priming effect was frequently observed. Diependaele 
+et al. (2011) were the first to document this effect. They used three types of prime￾target pairs (each with their own control pair): morphologically and semantically 
+related (e.g. viewer–view), morphologically decomposable but morphologically and 
+semantically unrelated (e.g. corner–corn where -er is a legitimate suffix even though 
+it is not in this word), and orthographically similar but morphologically and semanti￾cally unrelated and non-decomposable (e.g. freeze–free). They tested English NS 
+(Experiment 1), Spanish speakers of English as a second language (ESL) (Experiment 
+2), and Dutch ESL speakers (Experiment 3) with the same set of materials. For the 
+orthographic condition which is the focus of the present discussion, there was a non￾significant priming effect among English NS, but both ESL speaker groups showed a 
+significant orthographic priming effect (14 ms in both cases). Heyer and Clahsen 
+(2015) were the first to attempt to specifically assess the orthographic priming effect 

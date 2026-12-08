@@ -1,0 +1,2501 @@
+
+[PDF PAGE 1]
+Review Article
+Cognitive Network Science: A Review of Research on
+Cognition through the Lens of Network Representations,
+Processes, and Dynamics
+Cynthia S. Q. Siew ,
+1,2 Dirk U. Wulff ,
+3,4 Nicole M. Beckage ,
+5 and Yoed N. Kenett 6
+1
+University of Warwick, UK
+2
+National University of Singapore, Singapore
+3
+University of Basel, Switzerland
+4
+Max Planck Institute for Human Development, Germany
+5
+University of Wisconsin, USA
+6
+University of Pennsylvania, USA
+Correspondence should be addressed to Cynthia S. Q. Siew; cynthia@nus.edu.sg
+Received 7 September 2018; Revised 9 April 2019; Accepted 16 April 2019; Published 17 June 2019
+Academic Editor: Ana Meˇstrovi´c
+Copyright © 2019 Cynthia S. Q. Siew et al. This is an open access article distributed under the Creative Commons Attribution
+License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original work is properly
+cited.
+Network science provides a set of quantitative methods to investigate complex systems, including human cognition. Although
+cognitive theories in different domains are strongly based on a network perspective, the application of network science
+methodologies to quantitatively study cognition has so far been limited in scope. This review demonstrates how network science
+approaches have been applied to the study of human cognition and how network science can uniquely address and provide
+novel insight on important questions related to the complexity of cognitive systems and the processes that occur within those
+systems. Drawing on the literature in cognitive network science, with a focus on semantic and lexical networks, we argue three
+key points. (i) Network science provides a powerful quantitative approach to represent cognitive systems. (ii) The network science
+approach enables cognitive scientists to achieve a deeper understanding of human cognition by capturing how the structure, i.e.,
+the underlying network, and processes operating on a network structure interact to produce behavioral phenomena. (iii) Network
+science provides a quantitative framework to model the dynamics of cognitive systems, operationalized as structural changes in
+cognitive systems on different timescales and resolutions. Finally, we highlight key milestones that the field of cognitive network
+science needs to achieve as it matures in order to provide continued insights into the nature of cognitive structures and processes.
+1. Introduction
+Networks are everywhere. The friends you interact with in
+real life and on social media form your social network.
+Webpages form a network that you navigate through when
+you browse the World Wide Web. The same holds for
+roads, train tracks, or waterways for navigation in the real
+world. Over the past two decades, an increasing number of
+studies have applied network science methodologies across
+diverse scientific fields to study complex systems (e.g., [1–3]).
+Complex systems involve multiple components that interact
+with each other to give rise to complex behavior.This includes
+the human brain and the cognitive processes it gives rise to,
+such as memory and language (e.g., [4–8]). Network science
+is based on mathematical graph theory and provides a set of
+powerful quantitative methods to investigate these systems as
+networks (e.g., [9]).
+In recent years, network science has become a popular
+tool in the study of structures and dynamics at the neural level
+of the brain [3, 10]. Despite the rich potential of the methods,
+research in cognitive phenomena has applied these tools to
+a lesser extent. This review aims to discuss how network
+science approaches have been applied to the study of human
+cognition and how network science can uniquely address and
+shed novel light on important questions related to cognitive
+systems and the processes that occur within those systems.
+Hindawi
+Complexity
+Volume 2019, Article ID 2108423, 24 pages
+https://doi.org/10.1155/2019/2108423
+
+[PDF PAGE 2]
+2 Complexity
+In particular, we aim to establish the following three points
+by an in-depth discussion of the extant literature on cognitive
+network science. This review is organized into three sections,
+each of these addressing one of the three issues.
+(1) Network Science Provides a Quantitative Approach to
+Represent Cognitive Systems. One important goal of cogni￾tive science is to model cognitive structures, for instance,
+semantic memory—our memory for facts or events (e.g.,
+[5, 11, 12]), and the mental lexicon—the part of long-term
+memory where lexical representations are stored (e.g., [8,
+13, 14]). This goal of formalizing cognitive representations
+is reflected in the diversity of approaches that have been
+employed including symbolic approaches (e.g., [15]), con￾nectionist or neural network approaches (e.g., [16–18]), and
+combinations of the two (e.g., [19, 20]). We argue that a
+network science approach can provide a powerful alternative
+framework for modeling and quantifying cognitive repre￾sentations in diverse domains. Network science provides a
+suite of computational tools that allows the cognitive scientist
+to explicitly examine the structural properties of cognitive
+systems—something that can be difficult to achieve with,
+for instance, connectionist approaches where the structure
+of a cognitive system is obfuscated within a black box of
+“hidden” layers [21]. Section 2 focuses on cognitive repre￾sentations and architectures, demonstrating how network
+science approaches can be used to represent and describe the
+structural properties of cognitive systems. This section also
+introduces the reader to some basic terminology of networks.
+(2) Network Science Facilitates a Deeper Understanding of
+Human Cognition by Allowing the Researcher to Consider How
+Network Structure and the Processes Operating on the Network
+Structure Interact to Produce Behavioral Phenomena. Another
+strength of the network science approach is the ability to
+not only quantify aspects related to the structure of cognitive
+systems, but also to model the processes that operate within
+these systems. For instance, a model of memory retrieval
+typically requires two core components—a representation of
+memories and a process to retrieve them. Within a network
+approach, these components might be modeled, for instance,
+as a network representation that depicts semantic memory
+as a network of similar concepts and a random walk process
+that walks randomly across the semantic network, emitting
+a sequence of nodes that approximates the outputs of the
+retrieval process as implemented by the random walk that
+traverses the underlying network structure. Generally, the
+joint consideration of structure and process emerges natu￾rally from a network approach and provides a parsimonious
+account of human behavior and cognition in domains such
+as semantic memory and lexical retrieval. Section 3 focuses
+on the processes that occur in cognitive and lexical networks.
+We highlight how a thorough understanding of cognitive
+processes requires close consideration of how the structure
+of the cognitive system interacts with processes to account
+for complex human behavior.
+(3) Network Science Provides a Framework to Model Structural
+Changes in Cognitive Systems on Multiple Scales. Another area
+of research that cognitive scientists are deeply involved in
+concerns the development and decline of cognitive systems
+[8]. Research in areas such as language acquisition and cog￾nitive aging has revealed that cognitive systems are dynamic
+and are sensitive to changes in the linguistic environment
+[22], accumulation of experience over time [23, 24], and
+deficits or other age-related decline in sensory processing
+[25]. Dynamic changes may occur over longer timescales,
+reflecting the long-term accumulation of experiences, and
+smaller timescales, reflecting the dynamic nature of semantic
+memory in response to different contexts and experimental
+tasks [26]. We show how network science methods can
+provide new ways of quantifying and modeling the dynamics
+in these areas. Section 4 focuses on the dynamics of cognitive
+networks and specifically discusses research focusing on the
+factors that lead to structural changes in the network, and
+thus in cognition and behavior, on multiple timescales.
+Cognitive science has largely employed network science
+methodologies to study the relationships between words and
+concepts (e.g., [5, 11, 27, 28]), aside from applications to social
+relationships (e.g., [29]). While a wide range of cognitive
+constructs can be represented as a network, the review will
+primarily focus on research studying memory and language￾related phenomena using networks. Nevertheless, we note
+that network science can be a valuable tool far beyond the
+study of words and concepts (see Table 1) and encourage
+researchers to consider how network science methods can be
+used to address a broad spectrum of research questions in the
+cognitive sciences.
+2. Cognitive Constructs as Networks
+Networks are composed of two elements: nodes that represent
+the conceptual entities of interest (e.g., persons, websites, or
+words) and edgesthat represent the relationships among those
+units (e.g., friendship, hyperlinks, or semantic similarity).
+While additional aspects can be considered as is done in
+bipartite and multiplex networks (defined below), identifying
+these two basic elements in the system of study is sufficient
+to formalize the system as a network and to employ the
+powerful tools provided by network science. Network science
+approaches often capitalize on the fact that relationships
+between nodes (i.e., edges) can be as important as the
+nodes themselves, if not more important. A first challenge in
+studying cognitive systems as networks is to represent these
+systems in a meaningful way in terms of nodes and edges.
+2.1. Network Representations of Cognitive Systems. Cognitive
+science traditionally has a strong interest in words and con￾cepts as the basis for thought, reasoning, and communication
+(e.g., [37]). Much research has been dedicated to studying
+the properties of words, such as their frequency in natural
+language, their valence, or their concreteness (e.g., [38]).
+While these efforts have been instrumental for predicting the
+behavior of human memory and lexical retrieval, researchers
+have also found that much can be gained by considering the
+relationships between words within a network representation.
+Consider, for instance, the free association task that requires
+participants to freely generate associative responses to a given
+
+[PDF PAGE 3]
+Complexity 3
+Table 1: Examples of cognitive networks and their cognitive application.
+Cognitive Network Nodes Edges Relevant research areas
+Semantic network Words
+Semantic relationships, including
+free associations, shared features,
+taxonomic, cooccurrence,
+semantic roles
+Language acquisition; cognitive
+aging; semantic priming;
+creativity/insight; cognitive
+search and navigation; semantic
+memory
+Form similarity network Words Phonological or orthographic
+similarity
+Lexical retrieval; production;
+speech errors; memory recall;
+word learning
+Syntactic network Words; phrases; sentences Cooccurrence; parse trees;
+syntactic dependencies
+Language acquisition; language
+evolution; syntactic learning
+Concept network Concepts; ideas Cooccurrence; causal; feature
+similarity
+Learning; memory; concept
+formation
+Informational network Shapes; pictures; any unit of
+information
+Temporal cooccurrence;
+communication; transmission
+Statistical learning of external
+structure; information
+transmission
+Clinical, personality networks Symptoms; personality traits;
+items on a questionnaire
+Statistical relationship such as
+partial correlations; comorbidity
+Clinical psychopathology;
+personality disorders
+Social network People Friendship; followers on social
+media; face to face interactions
+Collective problem solving;
+decision making; echo chambers;
+polarization
+cue, i.e., responding with the words dog, purr, and kitten to
+the cue word cat [31, 39, 40]. These associative responses
+can be represented as a semantic network, for example, by
+defining nodes as words and edges as the associative strength
+between words, i.e., the likelihood that one word is named as
+an association to another word. Representing the data in this
+way has allowed research to observe that a word’s degree, a
+popular node metric derived from a network (defined below),
+predicts how well words can be learned [28, 41].
+Associative strength is one of many options to con￾struct networks of words. Edges between words can also be
+constructed based on the number of shared features (e.g.,
+the concepts banana and cheese are connected as they are
+both yellow in color; [42], see also [43]), their semantic
+relations, such as synonymy (e.g., happy and joy share similar
+meanings), hypernymy (e.g., maple is a tree), and meronymy
+(e.g., a bird has a beak; see [44]), their phonological similarity
+(i.e., words that sound similar are connected to each other;
+[32, 45, 46]), their orthographic similarity (i.e., words that
+have similar spellings are connected to each other; [47, 48]),
+their cooccurrences in naturalistic speech [49], language
+corpora statistics [50], and manually annotated syntactic
+dependency relationships ([51, 52]; see [53], for a review).
+Likewise, research has studied different linguistic units other
+than words by mapping letters [54, 55], syllables or segments
+[56], or entire documents [57] onto nodes. Furthermore,
+research has applied network science methods to examine
+the semantic [58], stylistic [59, 60], typological [61–63],
+and phonological [45, 64] structure of languages other than
+English. Figure 1 shows examples of cognitive networks.
+The minimum requirement for representing a cognitive
+system as a network is to identify nodes and edges. However,
+there is much more information that can be represented.
+For instance, networks can be specified with multiple types
+of nodes to distinguish between cues and responses in an
+associative network, creating a bipartite network [36]. Simi￾larly, networks can be specified with multiple types of edges,
+for instance, to represent both phonological and semantic
+similarity between words, creating a multiplex network [65,
+66]. Finally, edges can be weighted and directed in order
+to reflect the strength and directionality of a relationship,
+respectively. Directionality and strengths have been used to
+account, for instance, for the fact that a cue word triggers a
+response at a higher rate than the other way around, such as
+the case with dog frequently cuing the response bone but bone
+only infrequently cuing dog, with higher associates to words
+like skeleton or body instead [31, 36].
+The construction of networks leaves much freedom to
+the researcher and renders it possible to represent a wide
+variety of cognitive systems as networks. For instance, the
+emerging area of network psychometrics represents statistical
+relationships between personality traits or items in a symp￾tom questionnaire as a network, seeking to better understand
+the causal structure of human personality and psychological
+disorders (see [67, 68] for reviews). This approach is rapidly
+being established in personality and clinical research as a
+fruitful alternative to traditional approaches that use latent
+variable modeling, which assumes the presence of a latent
+variable that accounts for psychological and personality
+disorders, whereas the network approach emphasizes the
+relationships (i.e., edges) between symptoms and the impor￾tance of considering the causal pathways that can lead to the
+emergence of a disorder (e.g., [69–72]). Moreover, networks
+have been used to represent the external environment that
+people are embedded in, such as their social network or the
+informational space that learners are exposed to. Emerging
+work is showing that quantifying such external structures
+could lead to new insights into a number of topics of deep
+
+[PDF PAGE 4]
+4 Complexity
+CLASS
+SPEAK TALK
+ENGLISH
+SAY
+BORING
+GRAMMAR
+VOCABULARY
+LECTURE
+FREEDOM
+SOUND
+WORDS
+MICROPHONE VOICE
+NERVOUS
+DEBATE
+PRESIDENT
+MOUTH
+POLITICIAN
+STATEMENT
+LANGUAGE
+COMMUNICATION
+CONVERSATION
+SPEECH
+THERAPY
+TONE
+PRESENTATION
+IMPEDIMENT
+SERMON
+PLATFORM
+apeak
+beach
+cede
+each leach
+p
+patch
+peace
+peach
+peak
+peal
+pease
+peat
+peen
+peep
+peeve
+perch
+pitch
+poach
+pouch
+preach
+putsch
+reach
+seek
+sleek sneak
+spade
+speak
+speck
+sped
+speech
+speed
+spike
+spoke
+spook
+spud
+steed
+swede
+teach
+Semantic network Phonological network
+Figure 1: Examples of cognitive networks. Semantic network of free associations to the word speech (Left) and phonological network of words
+that sound similar to the word speech (Right).
+interest to cognitive scientists, including the influence of a
+speaker’s social network size on language processing [73],
+language evolution [74, 75], how students represent their
+conceptual understanding of a body of knowledge [76–78],
+problem solving and decision making in groups [79, 80],
+and how learners are able to extract the external structure
+of the world via statistical learning [81, 82]. See Table 1
+for a summary of different types of cognitive networks and
+relevant cognitive science topics.
+In summary, representing cognitive structures in terms
+of a network offers high degrees of flexibility to researchers
+investigating various cognitive phenomena (see Table 1). The
+nodes and edges in any cognitive network should represent
+theoretically motivated constructs, with nodes depicting
+an appropriate and relevant scale of representation and
+edges defining a meaningful relationship between nodes
+[83]. Choosing a network representation can be likened
+to choosing a measurement instrument. Different network
+representations will reveal different aspects of the underlying
+cognitive system. Ultimately, it is up to the researcher to
+decide which aspects to place the focus on.
+2.2. How Can Network Structures Be Characterized? A key
+strength of studying cognitive systems as networks is the
+accessibility of reliable, well-established quantitative mea￾sures and tools, reflecting the long history of graph theory
+and its mathematical foundations [84], as well as its continual
+refinement and development (for instance, in the area of mul￾tiplex networks, [85]). In this section, we present common
+measures used to quantify aspects of networks at three scales
+of structure in network representations: (i) the microscopic
+structure, i.e., a “node’s eye view” of structural properties of
+individual nodes and edges, (ii) the mesoscale, involving a
+subset of nodes and the substructures that they form, and
+(iii) the macroscale, i.e., a “network’s eye view” summarizing
+the entire network structure. To highlight how these three
+different scales provide novel opportunities for the study of
+cognition, we review measures on each of these scales and
+how they have been employed to improve our understanding
+of cognition.
+2.2.1. Microscopic Network Measures. At the microscopic
+level, network analysis examines different properties of nodes
+and edges, most commonly focusing on quantifying the
+“importance” of a node in the graph representation via
+measures of centrality [86–88].
+One popular measure of node centrality is the node’s
+degree, 𝑘𝑖, i.e., the number of edges connected to a node.
+Nodes of higher degrees are directly connected to a higher
+number of nodes in the network and can have an important
+role in, for instance, exchanging information across the net￾work [4]. A node’s degree also defines a node’s “neighborhood
+size”, a property that has often been used in the context
+of phonological and orthographic networks of word forms
+to predict lexical retrieval times, where edges commonly
+represent an edit distance of one phoneme [89] or one letter
+[90]. Here, the degree of a node defines the level of similarity
+of a word form to other word forms.
+Another property of nodes derived from its immediate
+neighborhood is local clustering coefficient, 𝑐𝑖, which char￾acterizes the extent to which the neighbors of a node are
+interconnected. Specifically, clustering coefficient measures
+the extent to which a node’s neighbors are also neighbors
+of each other (similar to the notion of transitivity in social
+networks, i.e., are your friends also friends of each other;
+[91]). As shown in Figure 2, it is possible for a word with
+
+[PDF PAGE 5]
+Complexity 5
+High C word
+back
+bad
+badge
+badger
+bag ban
+bang
+bash
+bass
+bat
+batch bath
+budge
+cadge
+Low C word
+bog
+dog
+fog
+hog lag
+laud
+law
+lawn
+league
+leg
+log
+long
+loss
+lug
+Figure 2: A word with high clustering coefficient (Left) and a word with low clustering coefficient (Right) are shown below. Notice that both
+words have the same number of phonological neighbors, i.e., degree. Adapted from Chan & Vitevitch [30].
+the same degree to have different values of 𝑐𝑖
+, reflecting
+differences in the internal structure of their neighborhoods.
+Similar to a node’s degree, a node’s clustering coefficient
+will influence the flow of information through and around a
+node. Along these lines, recent psycholinguistic research has
+shown that people are sensitive to nuances in the similarity
+structure of words as operationalized by 𝑐𝑖. The clustering
+coefficient of words has small but measurable influences on
+how people recognize spoken [30] and written words [48, 92],
+produce speech [93], learn new words [94], and recall words
+in memory tasks [95].
+Both node degree and local clustering coefficient con￾sider only the immediate neighborhood of the node of
+interest. To characterize the importance of a node beyond
+its immediate neighborhood, measures such as closeness
+centrality or PageRank centrality can be used. Closeness
+centrality is computed as the inverse of the average shortest
+path length (defined in more detail below) to all other
+nodes in the network [96]. Closeness centrality of words
+computed from phonological and orthographic similarity
+networks has been shown to influence spoken [97] and
+visual word recognition [48], picture naming performance
+among people with aphasia [98], and performance in a mental
+navigation task [99]. PageRank centrality is widely known as
+an algorithm used to rank websites in Google search results
+[100]. PageRank centrality can be thought of in terms of
+a “fluid” that flows throughout the network and pools at
+the most important nodes. The general idea is that more
+important nodes (websites) receive more “fluid” (endorse￾ment) from nodes (websites) that are themselves important
+in a recursive fashion. Although PageRank centrality was
+developed for the purpose of optimizing web search, Griffiths,
+Steyvers, and Firl [41] showed that an implementation of
+the PageRank algorithm on language networks was better
+able to account for people’s responses in a fluency task as
+compared to traditional predictors such as word frequency
+or associate frequency—suggesting strong parallels between
+the mechanisms underlying successful information retrieval
+in search engines and in human memory.
+Finally, the shortest path, or shortest distance between
+two nodes, 𝑑(𝑛𝑖,𝑛𝑗), can be used to reveal something about
+the relationship of (nonneighboring) nodes rather than the
+nodes themselves. For instance, path length between two
+nodes in cognitive and language networks influence the
+misperception of spoken words [101], judgments of semantic
+relatedness [27, 102], and picture naming performance in
+people with aphasia [98].
+Many other network measures that we do not discuss here
+in detail for the sake of brevity have been shown to have mea￾surable effects on human behavior. These measures include
+assortative mixing by degree [103], key players [104, 105],
+whether a node resides in the largest connected component
+of the network or in smaller connected components [106,
+107], network connectivity of a node’s broader neighborhood
+that included its immediate neighbors and nonneighboring
+words [108], and many others that have yet to be thoroughly
+explored in the cognitive sciences, such as betweenness
+centrality (see [109], for a review detailing the influence of
+various network metrics on language processing, and [110],
+for a review of various centrality measures).
+2.2.2. Mesoscopic Network Measures. At the mesoscopic level,
+research has focused on network community structure.
+Communities refer to the grouping of nodes into subnet￾works based on their connectivity, i.e., how strongly they
+are interconnected. To identify communities in networks,
+existing algorithms aim to maximize connectivity within
+clusters while minimizing connectivity between clusters [111].
+The identification of communities and the nodes they include
+can provide interesting insights regarding a cognitive system.
+In the domain of language, for instance, community detection
+can be used to identify semantic fields or categories [11].
+The ability of community detection algorithms to describe a
+network in terms of a set of communities is typically captured
+using a measure known as modularity [111, 112]. Investigations
+at the neural level in the brain [113–115], for instance, have
+consistently shown how the community structure of neural
+networks changes with the progression of several different
+psychopathologies [116, 117].
+Recent studies have also highlighted the significance of
+modularity in cognitive networks in both healthy and clinical
+populations [46, 118–120]. For example, the semantic network
+of individuals with high functioning autism (Asperger’s
+syndrome) has been found to exhibit higher modularity
+
+[PDF PAGE 6]
+6 Complexity
+than matched controls, which offers one possible account
+of their rigidity in processing language [118]. Moreover,
+high modularity observed in the phonological network was
+suggested to constrain the spreading of activation in lexical
+retrieval [46] and higher modularity observed in semantic
+networks was negatively related to individual differences in
+creative ability [34, 121].
+2.2.3. Macroscopic Network Measures. Measures of the mac￾roscopic structure of networks speak to the overall organiza￾tion of networks as opposed to node level or community level
+structures. These measures can reveal emergent properties
+of a system visible only when considering the network as
+a whole, which can play an important role in the system’s
+behavior. Below we describe macroscopic network measures
+that have been used to study cognitive systems.
+Average Node Measures. Networks are regularly characterized
+with the averages of local, node-based measures described
+above, such as average degree, average shortest path length,
+and average (local) clustering coefficient (e.g., [11, 28]). One
+pattern that frequently emerges in a variety of systems is
+known as a small world structure, characterized by high
+local clustering and moderate average shortest path lengths,
+relative to similarly sized, density matched, randomly drawn
+networks [91]. This small world property may be important
+in the domain of cognition for two reasons. First, small world
+structures have been found to be an almost universal property
+of real-world networks across diverse domains including
+biological networks (e.g., [122, 123]), social networks (e.g.,
+[124]), and information networks (e.g., [125]). Second, small
+world structures may emerge from systematic growth pro￾cesses that may adapt to environmental constraints to give
+rise to a beneficial structure. For instance, the small world
+structure of brain networks has been said to reflect the trade￾off between short neuronal distances between brain regions
+and the costs associated with creating these connections,
+with the conclusion that small world structure may provide
+a means to optimize the organizational structure of neurons
+[113]. The idea of optimized organization in brain networks
+is related to the idea of network efficiency, 𝐸𝐺, referring to
+a network’s ability to quickly exchange information (Table 2;
+[126]).
+“Small world-ness” is also a ubiquitous feature of many
+types of language networks, including semantic networks
+[28], phonological networks of various languages [32, 45],
+the orthographic network of English [48], and syntactic
+networks [52]; although we note that some people debate
+the usefulness of measuring small world structure as Watts
+and Strogatz [91] showed that even an extremely structured
+lattice will exhibit small world structure when a small amount
+of random rewiring of edges is introduced. Similar to the
+argument concerning brain networks, small world properties
+in language networks might arise due to two competing
+aspects of language learning and use—distinctiveness (e.g.,
+each object having a unique word mapping) and memory
+constraints (e.g., the easiest language to learn is one where
+a single word refers to everything). These two competing
+features of language may result in the emergence of local
+clusters of similar meaning and form but a low average path
+length due to the influence of memory constraints resulting
+in the reuse of words and sublexical segments [50, 127].
+Finally, the small world structure in semantic and lexical
+networks could provide important clues into how the struc￾ture of such cognitive systems might be exploited in order to
+maximize the efficiency of search processes within semantic
+memory or prevent catastrophic failures in lexical structures
+[11, 128].
+Degree Distribution. The degree distribution, P(k), of a net￾work indicates how many nodes have a given number of
+connections in the network (i.e., its degree). In many natu￾rally occurring networks many nodes have low degree (few
+connections) and a few nodes have very high degree (many
+connections). The degree distribution of some networks is
+often best approximated by a power law (see Clauset et al.
+[129] for a counter argument to the idea that power laws
+accurately capture degree distributions in networks.) such
+that 𝑃(𝑘) ≈ 𝑘−𝛾 and is typically referred to as scale-free
+networks when the exponent, 𝛾, is between 2 and 3 [129,
+130]. The term scale-free refers to the fact that the second
+and higher order moments tend to go to infinity, implying
+that the degree distribution has infinite variance. Scale-free
+degree distributions include nodes with degrees much larger
+than the average degree of the network, which are often
+referred to as hubs. The scale-free property of networks has
+been linked to a network’s resilience to random node failure.
+That is, studies of percolation processes have found that the
+connectivity in scale-free networks withstand a continued,
+random deletion of edges longer than networks with other
+degree distributions [131].
+The degree distributions of semantic networks consis￾tently follow an approximate power law distribution, with
+the exponents of the best fitting power laws converging at
+∼3 (see Figure 3, left; [28]). This has been demonstrated
+across semantic networks constructed from free associations
+[31] and from more complex semantic relationships (e.g.,
+WordNet; [44]), suggesting commonalities in the seman￾tic organization of word meanings ([132]; but see [133]).
+On the other hand, the degree distributions of phono￾logical networks of various languages appear to be best
+fit by a truncated power law ([45]; see Figure 3, right),
+which have implications for candidate models of network
+growth.
+To account for the ubiquity of scale-free degree distri￾butions observed in naturally occurring networks, Barabasi ´
+and Albert [134] proposed an influential model of network
+growth known as preferential attachment where, as new
+nodes are added to the network, these nodes are more
+likely to be connected to nodes with higher degree (i.e.,
+more connections). Therefore, highly connected words are
+more likely to acquire new connections, resulting in a
+“rich-get-richer” effect. Steyvers and Tenenbaum [28] sug￾gested that the growth of semantic networks could have
+occurred in a similar manner, by conceptualizing prefer￾ential attachment as a process of semantic differentiation
+in which words are likely to be learned if they connect
+to other words with many varied meanings, increasing the
+
+[PDF PAGE 7]
+Complexity 7
+Table 2: Definitions of network science terms and variables.
+Term/variable Definition
+𝑁 number of nodes, 𝑁, in graph
+𝐸 number of edges, 𝐸, in graph
+network density
+ratio of the number of edges to the maximum number of possible edges
+2𝐸
+𝑁 (𝑁−1)
+distance, 𝑑(𝑛𝑖
+,𝑛𝑗) shortest path between node 𝑖 and node 𝑗
+𝑑(𝑛𝑖
+,𝑛𝑗) where 𝑛𝑖
+,𝑛𝑗 ∈𝑁
+average shortest path length, 𝐿
+average length of shortest path between pairs of nodes
+𝐿=
+1
+𝑁(𝑁 − 1) ∙∑
+𝑖 ̸ =𝑗
+𝑑 (𝑛𝑖
+,𝑛𝑗)
+diameter, 𝐷 largest shortest path between nodes
+𝐷= max 𝑛𝑖∈𝑁,𝑛𝑗∈𝑁𝑑 (𝑛𝑖
+,𝑛𝑗)
+closeness centrality
+inverse of the sum of the length of the shortest paths between node i and all other
+nodes in the graph
+𝐶𝑖 = 1
+∑𝑗 𝑑 (𝑛𝑖
+,𝑛𝑗)
+degree, 𝑘𝑖 number of edges attached to node 𝑖
+average degree, ⟨𝑘⟩ average number of edges per node in network
+⟨𝑘⟩ = 1
+𝑁
+𝑁
+∑
+𝑛=𝑖
+𝑘𝑖
+local clustering coefficient, 𝑐𝑖
+number of edges between the neighbors of node 𝑖 divided by the maximum
+number of edges between those neighbors
+𝑐𝑖 = 2|𝑒𝑗𝑘|
+𝑘𝑖
+(𝑘𝑖 − 1) where 𝑛𝑗,𝑛𝑘 ∈𝑁𝑖
+,𝑒𝑗𝑘 ∈𝐸
+average clustering coefficient, ⟨𝐶⟩
+average clustering coefficient of nodes in the network
+⟨𝐶⟩ = 1
+𝑁
+𝑁
+∑
+𝑛=𝑖
+𝑐𝑖
+modularity, 𝑄 proportion of edges that fall within subgroups of nodes minus the expected
+proportion if edges were randomly distributed, range [−1, 1]
+average efficiency, 𝐸𝐺
+measure of how efficiently information is exchanged in the network
+𝐸𝐺 = 1
+𝑛 (𝑛−1) ∑
+𝑖 ̸ =𝑗∈𝑁
+1
+𝑑 (𝑛𝑖
+,𝑛𝑗)
+largest connected component largest group of nodes in the network that are connected to each other in a single
+component
+degree distribution, 𝑃(𝑘) probability distribution of node degrees in the network
+𝛾 power-law exponent for the degree distribution
+Small world structure network with short average path lengths and relatively high clustering coefficient
+(relative to a random graph with similar density)
+scale-free network network with a degree distribution that is power-law distributed
+child’s vocabulary and helping the child learn the various
+meanings of words. The truncated power law of phonolog￾ical networks may instead suggest that a different under￾lying process operates on the growth of the phonological
+network.
+2.3. Methodological Tools and Resources for Cognitive Network
+Analysis. In this section, we showcase a selection of resources
+that are available for cognitive scientists who are interested in
+estimating and analyzing cognitive networks. The number of
+available open source toolboxes to conduct cognitive network
+analysis is growing rapidly; below we cover a nonexhaustive
+list of the most relevant resources that enable the analysis,
+modeling, and visualization of cognitive and language net￾works.
+NetworkToolbox: Methods and Measures for Brain, Cog￾nitive, and Psychometric Network Analysis [135]: this R
+toolbox comprehensively implements network analysis and
+graph theory measures used in neuroscience, cognitive
+science, and psychology. NetworkToolbox includes various
+
+[PDF PAGE 8]
+8 Complexity
+Semantic Network Phonological Network
+1
+10
+100
+1000
+log(frequency)
+10 100
+log(k)
+1 10
+log(k)
+1
+10
+100
+1000
+10000
+log(frequency)
+Figure 3: Degree distributions of semantic network constructed from Nelson et al.’s [31] free association norms and the phonological network
+from Vitevitch [32].
+filtering methods for psychometric networks and efficiency￾cost optimization for brain networks (https://cran.r-project
+.org/web/packages/NetworkToolbox/index.html).
+SemNetCleaner: An Automated Cleaning Tool for Seman￾tic and Linguistic Data [136]: this R package implements
+several functions that automatize the cleaning, binarizing,
+and spell-checking of text data. It also removes plurals and
+continuous strings, converges, and finalizes text data for
+semantic network analysis (https://cran.r-project.org/web/
+packages/SemNetCleaner/index.html).
+memnet: Network Tools for Memory Research [24]: mem￾net provides a set of network science tools efficiently imple￾mented for research in human memory. The memnet R
+package contains methods for inferring networks from verbal
+fluency data, implementing network growth models and
+diverse (switcher-) random walk processes, and tools to
+analyze and visualize networks (https://cran.r-project.org/
+web/packages/memnet/index.html).
+spreadr: Simulating Spreading Activation in a Network
+[137]: spreadr enables cognitive scientists and psychologists
+to conduct computer simulations that implement spreading
+activation in a network representation (https://cran.r-project
+.org/web/packages/spreadr/index.html).
+SNAFU: The Semantic Network and Fluency Utility [33]:
+SNAFU provides psychologists with the tools to generate
+semantic networks from category/verbal fluency data (e.g.,
+name as many as animals as possible in 1 minute) and to com￾pare the semantic networks of different groups or individ￾uals (https://alab.psych.wisc.edu/projects/2017/12/08/snafu.
+html).
+The Aging Lexicon Project [8]: the Aging Lexicon Project
+contains resources related to the study of the mental lex￾icon across the lifespan, including resources to measure
+and represent the linguistic environment, tools to quantify
+and model the mental lexicon over the lifespan, as well
+as a comprehensive list of open-access linguistic norms,
+natural language corpora, and behavioral megastudy data
+(https://aginglexicon.github.io/).
+The Brain Connectivity Toolbox [138]: the brain connectiv￾ity toolbox is a comprehensive toolbox of MATLAB scripts,
+dedicated to analyzing networks. While several of the scripts
+compiled under this toolbox were primarily developed to
+analyze brain networks, they are well-suited to analyze cogni￾tive networks as well (https://sites.google.com/site/bctnet/).
+Psychometric network analysis: while outside the scope of
+this review, it is important to note that several R toolboxes
+have been developed to analyze psychometric networks (i.e.,
+the analysis of psychometric questionnaires as networks
+to study psychopathology and personality). Such toolboxes
+include qgraph (https://cran.r-project.org/web/packages/
+qgraph/index.html), bootnet (https://cran.r-project.org/web/
+packages/bootnet/index.html), and mlVAR (https://cran.r￾project.org/web/packages/mlVAR/index.html). For further
+detail, the reader is referred to Epskamp, Borsboom, and
+Fried [139].
+2.4. Summary. This section provided an overview of various
+network measures at the micro-, meso-, and macrolevels
+and highlighted cases where these network measures were
+predictive of human behavior or provided novel insight into
+human cognition, predominantly drawn from the domain
+of language processing and semantic memory. Furthermore,
+we summarize a noncomprehensive list of main toolboxes
+that can allow the cognitive scientistto estimate and analyze
+cognitive networks.
+3. Processes in Cognitive Networks
+Now we turn to models that may account for processes
+that occur in the kinds of cognitive networks discussed
+
+[PDF PAGE 9]
+Complexity 9
+above. In this section we begin with an overview of the
+classic spreading activation theory in cognitive psychology
+and discuss extensions inspired by random walk models that
+are popular in network science research. We then discuss
+how these processes can account for behavioral findings
+implemented in a network representation and provide insight
+into latent cognitive processes from various domains in
+human cognition, including lexical retrieval, creativity, and
+cognitive search and navigation.
+3.1. Cognitive Processes in Networks. A key advantage of the
+network science approach relevant for cognitive science is
+that it is possible to formalize processes that operate on
+the structure of a network. One of the earliest attempts to
+conceptualize cognitive processes on a network of nodes
+and their relationships focused on human semantic memory
+to explain an intricate taxonomy of human reasoning [140,
+141]. When asked to verify statements such as a robin is
+an animal or a robin is a bird, participants typically take
+longer to verify the former statement as compared to the
+latter [142]. To account for this response time discrepancy,
+human semantic memory was assumed to exhibit a tree-like
+network organization, in which nodes represented concepts
+and edges represented whether words were elements of a
+higher order concept. In such a network, the triad, robin,
+bird, and animal, forms a line with robin being connected
+to bird and bird being connected to animal. Any reasoning
+process seeking to identify whether two concepts are, at
+least, indirectly connected via “is-contained-in” relationships
+would consequently have to traverse two edges to verify the
+first statement (i.e., the edges depicting a robin is a bird and
+birds are animals) but only one edge to verify the second
+(i.e., the edge that depicts a robin is a bird). This model of
+network processing represents one of the classic examples
+explaining behavioral phenomena as a combination of an
+underlying network representation and a process operating
+on the network.
+Later, Collins and Loftus [27] generalized the insight that
+network structure in tandem with a retrieval process can
+account for human behavior and developed the theory of
+spreading activation in semantic memory (see also [143]).
+The key contribution of this theory was to make explicit the
+process operating on a semantic network when executing
+a cognitive task and to link the outputs of that process to
+participant performance and response times. Specifically, in
+the spreading activation theory it was assumed that reading or
+thinking about a concept would activate the concept and that
+this activation would spread to neighboring concepts in the
+network, priming related concepts and making them easier
+to retrieve. The process of spreading activation proposed by
+Collins and Loftus [27] implicitly assumes the presence of
+some cognitive resource (i.e., activation) that can be assigned
+to specific nodes, spread among connected nodes in a prede￾fined network, and decay over time (as formally implemented
+in [143, 144]; see also [137]). This spread of activation quickly
+decays over time and distance in the semantic network
+[145]. Overall, the success of the spreading activation account
+demonstrates the significance of formalizing a process that
+captures search within a cognitive representation.
+Network science provides new ways of expanding the
+original conceptualization of spreading activation by Collins
+and Loftus [27] by formalizing diffusion models over net￾work representations. Diffusion processes on a network have
+been independently used to extensively study and predict
+epidemics of disease spread and of contagious ideas in a
+population (e.g., [146, 147]). The models of diffusion devel￾oped in these domains can be similarly used and adapted to
+study how information or activation “spreads” in a cognitive
+network. Although different implementations of network
+diffusion models exist, one core idea that illustrates the
+power of such network process models is the notion of a
+random walk on a network. A random walk model is a na¨ıve
+search process that moves from node to node as function
+of a set of transition probabilities specifying the probability
+of moving from one node to any of its directly connected
+neighboring nodes. Note that when combined with a decay
+parameter, a random walk model becomes similar to a model
+of spreading activation [6]. However, despite their similarity,
+there are noteworthy differences in the implementations and
+goals of spreading activation in the tradition of Collin and
+Loftus [27] and random walk models by network scientists.
+Specifically, random walk models produce individual paths
+taken by the walk (e.g., an ordered list of words; see Figure 4),
+whereas a process of spreading activation produces a pattern
+of activation levels among nodes in the network and how they
+change over time. In contrast to random walks, spreading
+activation represents the aggregate, long-run behavior arising
+from an underlying basic process which could be modeled
+as a random walk. Diffusion models provide a means of
+exploring existing cognitive theories and insights such as
+spreading activation and have the ability to account for
+individual decision processes as well as describe the func￾tioning of various cognitive systems. In recent years, various
+empirical studies have demonstrated how memory search can
+be modeled as a random walk process over semantic memory
+and have shown predictive power in accounting for human
+behavior [33, 148–151].
+In the rest of this section, we showcase in greater detail
+recent empirical work showing how behavioral data from
+experiments can be used to provide a deeper understanding
+of the interaction of structure and processes that occur in cog￾nitive and lexical networks. Each subsequent section focuses
+on a different cognitive domain—specifically, lexical retrieval,
+creative processes, and search and navigation in cognitive
+networks—that draw on either the process of random walks
+or the theoretical construct of spreading activation to account
+for relevant behavioral findings. The final section focuses
+on a key debate in the cognitive science regarding the
+complexities of disentangling structure and process in the
+domain of cognitive search and attempts to show how
+network science methods can contribute to this important
+debate.
+3.2. Lexical Retrieval. The theory of spreading activation as
+proposed by Collins and Loftus [27] offers a blueprint for a
+mechanistic explanation to several psycholinguistic studies
+examining similarity effects on language processing. As
+mentioned in Section 2.2.1 (Microscopic Network Measures),
+
+[PDF PAGE 10]
+10 Complexity
+cat
+dog
+lion
+hamster
+leopard
+elephant
+giraffe
+zebra tiger
+Censored random walk:
+(b) Paths of censored random walks on a semantic network.
+Nodes that were visited more than once are
+“censored”
+(a) Semantic network of animal
+category.
+List 1: dog, cat, lion, elephant, lion, tiger, lion...
+List 2: cat, hamster, dog, cat, lion, leopard, lion...
+List 3: elephant, zebra, leopard, lion, leopard...
+Figure 4: An example of a random walk process on a semantic network to account for responses in a fluency task. Adapted from Zemla &
+Austerweil [33].
+network measures such as degree, local clustering coefficient,
+closeness centrality, and many others can be calculated for
+individual words. Critically these features may determine
+how activation spreads throughout a network and, thus,
+influences behavioral performance in psycholinguistic and
+memory tasks. Studies that have investigated such behavioral
+tasks have found that words with more clustered neighbor￾hoods (words with high 𝑐𝑖 values) are more slowly responded
+to in spoken [30] and visual word recognition tasks [48, 92],
+and more slowly produced [93] than words in less clustered
+neighborhoods. In these psycholinguistic tasks, participants
+typically are presented with, and respond to, words that have
+either high or low values on a particular network measure
+(e.g., higher or lower clustering coefficients, or higher or
+lower closeness centralities) in order to detect its influence
+on the efficiency of lexical retrieval that is typically indicated
+by faster reaction times and higher accuracy. Examples of
+such psycholinguistic tasks include lexical decision, where
+participants decide whether the presented stimulus repre￾sented a real word or a nonsense word, and speeded naming,
+where participants read out loud the presented word. Fast
+reaction times and high accuracy rates on these tasks indicate
+greater efficiency of lexical retrieval (i.e., a processing benefit
+or advantage). To account for clustering coefficient effects
+in word recognition of words versus nonwords, Chan and
+Vitevitch [30] provide a theoretical account that assumes
+a spreading activation process operating on a phonological
+network, where a word’s structural characteristics affect how
+activation spreads through the network. Words with low clus￾tering coefficients are hypothesized to receive more activation
+(and hence a processing advantage) from its neighbors as
+compared to those with high clustering coefficients because
+activation in the latter case is more likely to be shared
+among neighbors resulting in lower levels of activation for
+the target word. This account of a possible mechanism for
+word confusability within a theoretical spreading activation
+framework was further formalized and validated in computer
+simulations conducted by Vitevitch, Ercal and Adagarla
+([152]; see also [137]).
+Although spreading activation process as discussed above
+is mainly related to the local structural properties of words,
+the spreading activation process can also be used to account
+for findings showing that global structural aspects of words in
+the network influence lexical retrieval. Such findings suggest
+that closeness centrality of words influence spoken and visual
+word recognition [48, 97], that the size of the component
+that words reside in (i.e., whether the target word is in the
+largest connected component or an isolate) influences spoken
+word recognition, serial recall, and picture naming [106, 107],
+and that assortative mixing by degree, the tendency for nodes
+with similar degrees to be connected to each other, influences
+failures in lexical retrieval [103]. Among these results, the
+finding of a processing advantage for high closeness centrality
+words in spoken word recognition [97] is especially interest￾ing as this finding goes against the general finding that greater
+similarity does not tend to help recognition (e.g., degree and
+local clustering effects result in poorer recognition; [30, 89]).
+To account for the processing advantage for high closeness
+centrality words, however, we can again draw on spread￾ing activation theory. Goldstein and Vitevitch [97] suggest
+that, as a result of the activation of lexical representations
+spreading over time, high closeness centrality words will
+accumulate more activation than less central words due to
+their topologically advantageous location in the network.
+This higher accumulation of long-term activation provides
+an explanation for the processing benefit of words with high
+closeness centrality that counteract the more immediate, neg￾ative effects of neighborhood size and clustering—namely,
+that words that reside in structurally important locations in
+the network are suggested to have higher resting activation
+levels due to residual activation from other words in the
+network.
+
+[PDF PAGE 11]
+Complexity 11
+Low Creative High Creative
+Figure 5: 2-D representation of a 96 node (cue words) semantic network of individuals with high and low levels of creative ability. Edges
+represent a binary, symmetric relation between nodes. Adapted from Kenett et al. [34].
+3.3. Creative Processes. Another cognitive domain where
+spreading activation has proven to be a powerful framework
+is creativity. Theories of the creative process attribute a key
+role to spreading activation over memory to account for
+individual differences in creativity [153–155]. Such theories
+propose that creativity is related to the ability to combine
+together weakly related (i.e., distant) concepts into new
+concepts that are both novel and appropriate. On average, the
+further away the combined components are in a semantic net￾work, the more novel the new concept will be [154]. A number
+of studies have applied network science methodologies to
+examine the idea that creativity involves the combination of
+distant concepts. These studies have shown how differences
+in semantic memory structure relate to individual differences
+in creativity, both at the group level (Figure 5; [34]) and at
+the individual level [121]. In group-level studies, semantic
+networks of low and high creative individuals were measured
+using a continuous free association task, which required
+participants to generate as many associations they can think
+of in one minute to a list of cue words. These responses
+were then used to determine the overlap of associations for
+all pairs of cue words (cf. [27]), which gave rise to separate
+semantic networks of low and high creative individuals [34,
+40]. Individual-level networks were measured directly using
+relatedness judgments for all possible pairs of a list of target
+words. This approach allowed linking the resulting semantic
+networks to individual-level measures of creative ability [121].
+Focusing on the macro- and mesolevel structure, these
+studies found that higher levels of creativity were associ￾ated with semantic networks that exhibit higher clustering
+coefficients, smaller average shortest path lengths, and lower
+modularity in community structure. The authors argue that
+the structural macroscopic properties of the semantic net￾work of higher creative individuals facilitate the spread of
+activation across network communities in their semantic
+memory, leading to the generation of more novel ideas as
+activation reaches nodes in the network that are further apart
+from each other. Indeed, simulated random walks over the
+semantic networks of individuals of low and high creative
+ability revealed that the simulated search processes over the
+semantic network of highly creative individuals reached dis￾tant nodes and nodes with weaker relations ([156]; see [157],
+for further empirical support). These findings demonstrate
+how network science can quantitatively investigate how the
+structure of a cognitive system constrains processing on the
+representation [153, 158].
+3.4. Mental Navigation and Cognitive Search. A large body of
+research has shown that people search their internal cognitive
+spaces in similar ways as they would in an external, physical
+space (e.g., [159–161]), implying that spatial and cognitive
+search processes have similar evolutionary roots [162]. Rep￾resenting semantic memory as networks essentially produces
+a map of semantic space that allows one to mathematically
+trace search processes as paths in a network and make
+predictions about how structural properties of such network
+maps influence cognitive search behavior.
+In one study, Iyengar et al. [99] had participants play
+a word-morph game that required them to transform one
+word into another by only changing one letter at the time
+(e.g., ball--tall--tale--take). This word game is analogous
+to finding a path in a lexical network of word forms. The
+results showed that over time participants began to actively
+utilize network landmarks, hub words, and words of high
+closeness centrality, to drastically improve their performance
+both in terms of time and minimal number of word forms
+used. In another study, individuals were able to successfully
+identify the shortest path between a start word to a target
+word within a predefined semantic network based on free
+association norms [150, 163]. This result indicates that people
+
+[PDF PAGE 12]
+12 Complexity
+are able to actively exploit both global and local structure of
+semantic memory in order to estimate the distance between
+two words and to use that information to guide their search
+(see also, [164–166]).
+Similar conclusions were drawn from more open-ended
+search tasks requiring individuals to actively explore their
+mental representations, such as category and letter fluency
+tasks. In verbal fluency tasks, individuals are required to
+retrieve from memory, in a fixed amount of time, as many
+elements belonging to a semantic category (e.g., name all the
+animals that you can think of) or words beginning with a
+specific letter (e.g., name all the words beginning with the
+letter 'S') as they can [167, 168]. Previous work has used
+behavioral data obtained from the fluency task to infer the
+structure of semantic networks via various estimation or
+inferential techniques (e.g., [33, 128, 169]) and to analyze and
+compare macro- and/or mesolevel network structure. This
+has led to important insights into the structural differences
+in semantic networks between younger and older adults [24,
+170], less creative and highly creative individuals [118, 171], the
+first and second languages of bilinguals [172], and individuals
+with low or high openness to experience, a personality trait
+related to intellectual curiosity and an active imagination
+[173].
+The sequences that individuals produce in verbal fluency
+tasks (in particular when listing items from a semantic
+category) can, however, also be used to study the search
+processes involved when individuals forage their mental
+representations. The finding that items with high semantic
+relatedness and many shared features tend to cluster together
+(e.g., [174]) was proposed to be related to an active search
+process that dynamically switches between retrieval cues
+[160, 161, 175, 176]. Other work has shown that micro (node￾level) information such as PageRank centrality was most
+predictive of word recall [41] and that process models such
+as random walks could account for verbal fluency data
+([33, 148]; Goni et al., 2010). A prevailing question in this ˜
+line of research is whether such search processes are better
+accounted for by a foraging process or a random walk remains
+open to debate and research ([177]; see next section).
+Collectively, the studies discussed above provide impor￾tant insights into how people navigate and retrieve infor￾mation from their semantic and linguistic networks. Strong
+behavioral evidence and model-based approaches show that
+people are able to successfully search their mental represen￾tations in flexible ways to accomplish a variety of cognitive
+tasks, such as converting a word to another word, searching
+the semantic space as quickly and efficiently as possible, or
+generating creative ideas. The ability of network processes
+to capture behavioral differences suggests that the network
+science perspective provides ways to formulate testable
+hypotheses with regard to how individuals are accessing and
+navigating these cognitive structures.
+3.5. Disentangling Structure and Process. A critical and open
+debate in cognitive network science is whether insights into
+the network structure and representations can be obtained
+independently from the retrieval processes operating upon
+it. This debate arises from the fact that both the underlying
+structure and the process operating on the representation
+are flexible enough to produce a wide array of behavior.
+Consider, for example, a verbal fluency task on the country
+category (i.e., name as many countries as you can think
+of), where participants can use various retrieval cues to
+help them complete the task. For a participant who uses
+the geographic relationships between countries as a retrieval
+cue, France and Spain would be very close, whereas France
+and French Polynesia would be very distant. On the other
+hand, for a participant who uses the phonological (sound￾based) relationships among country names as a retrieval
+cue, France and Spain are now distant, whereas France and
+French Polynesia would be close as they share the same
+first sound. Research has found that individuals can flexibly
+switch between such retrieval strategies, essentially creating
+“wormholes” in memory, where shortcuts are (momentarily)
+created in the memory space to connect previously distant
+concepts ([161]; see also, [178]).
+The indeterminacy problem, which is associated with the
+notion that both representation and retrieval processes can
+be powerful explanations of human behavior, has been the
+focus of a recent debate on models of the verbal fluency task.
+In modeling verbal fluency using a semantic space extracted
+from a text corpus, Hills et al. found evidence for an active
+search process that dynamically switches between subcate￾gories of the semantic space [160, 179]. Shortly after, Abbott,
+Austerweil, and Griffiths [148] argued that a simple random
+walk model operating on a semantic network constructed
+from free associations—a model that does not require a
+switching process—is equally plausible as a mechanism of
+search in verbal fluency tasks, suggesting that a simpler
+model could reproduce the original results found by Hills,
+Jones, and Todd [160]. However, Abbott et al. evaluated
+the verbal fluency search on a network estimated from free
+association data, which—as subsequently argued by Jones,
+Hills, and Todd [180]—may already contain traces of the
+underlying search processes in semantic memory, rendering
+it unnecessary to account for such traces using an elaborate
+search model.
+There have been a few attempts to disentangle process
+and structure (e.g., [177, 181]). One approach to address
+this issue is by developing research designs that directly
+compare representation-based hypotheses against process￾based hypotheses on the same type of behavioral data. One
+such attempt was recently conducted by Kenett et al. [171],
+who examined the relationships between semantic network
+structure, creative ability, and intelligence in a large sample
+of individuals. The sample of participants were divided
+according to two dimensions – low/high creativity and
+low/high intelligence, and the animal category networks of all
+groups were estimated and compared. The authors found that
+creative ability and intelligence were associated with different
+structural aspects of the semantic network as estimated from
+the verbal fluency task. Specifically, intelligence was related to
+higher average shortest path length and modularity, whereas
+creativity was related to higher “small worldness” properties
+of the semantic network. Taking intelligence as a proxy
+for the contribution of cognitive control processes such as
+attention and working memory, and creativity as an emergent
+
+[PDF PAGE 13]
+Complexity 13
+property of the underlying network structure, these results
+suggest different contributions for process and representa￾tions and demonstrate one possible path for disentangling the
+two.
+The bottom line of this open debate of the influence of
+structure and process on cognitive representations is that
+unless one of the two is clearly identified, it is difficult, if not
+impossible, to make strong inferences from data about the
+other. Currently, a growing body of work focuses on examin￾ing the reliability and reproducibility of estimating networks
+in both cognitive and psychological networks [24, 33, 69, 170,
+173] and this task of network estimation remains an important
+challenge for network science approaches to understand the
+details of a given cognitive system. Another area of avid
+development and a promising route to addressing the inde￾terminacy problem is the employment of plausible learning
+models to learn a semantic structure from digitized text and
+images rather than responses in behavioral tasks. Structure
+created in this way will contain little trace of the processes
+operating on it, and may allow for cleaner separation of the
+contribution of structure and process [180]. Moreover, many
+of these learning models, such as the BEAGLE model [182],
+process the environmental input incrementally, principally
+allowing for the modeling of developmental changes in the
+network structure.
+3.6. Summary. In this section, we discussed recent empirical
+work that provided a deeper understanding of the interaction
+of structure and processes that occur in cognitive and lexical
+networks. We focused on the cognitive domains of lexical
+retrieval, cognitive search, and creativity to illustrate how
+the process of random walks or spreading activation can
+be implemented in a cognitive network representation to
+account for a variety of behavioral phenomena and offer
+novel insights and testable predictions of how individuals
+might be accomplishing these tasks. These studies not only
+emphasize the importance of considering how the structure
+of the underlying network interacts with processes operating
+in it, but also the complexities of disentangling structure and
+processes, particularly in the domain of cognitive search.
+We conclude that the consideration of structure and pro￾cess emerges naturally from a network science approach
+by compelling researchers to explicitly define and model
+the relationship between structure and process in order to
+account for human behavior and cognition. Formalizing
+the relationship between process and structure enriches our
+theoretical understanding of the interplay between cognitive
+processes and cognitive structures in various domains.
+4. Network Dynamics across
+Multiple Timescales
+Conceptualizing cognitive systems in terms of a network
+representation not only motivates cognitive scientists to think
+more explicitly about the structure of cognitive systems
+(Section 2: Network Representations of Cognitive Systems)
+and how cognition might be captured by processes operating
+on a network (Section 3: Processes in Cognitive Networks),
+but also stimulates the question of how a particular structure
+arose and how this structure develops and changes across
+time.
+In this section, we posit that semantic and lexical
+networks are inherently dynamic—the structure of such
+cognitive systems changes at multiple timescales and in
+response to (i) linguistic input and experiences that reflect
+the long-term accumulation of knowledge and (ii) exposure
+to experimental tasks and manipulations that trigger more
+immediate functional changes in semantic memory [26, 183].
+The first part of this section focuses on developing semantic
+networks to capture the process of language acquisition. The
+second part focuses on semantic networks of older adults.
+Finally, the third part focuses on individual differences in
+semantic networks. Although it is possible to examine the
+network dynamics of the language system itself, i.e., how the
+structure of language has evolved over time (see [184, 185],
+for examples), we focus our discussion of network dynamics
+on cognitive network structures that are relevant for semantic
+memory and lexical access.
+4.1. Developmental Networks. Rather than focusing on a sin￾gle snapshot of a network in time, some recent investigations
+include a temporal dimension to quantify and elucidate how
+network representations of individuals change across the
+lifespan. For instance, Hills et al. [35, 186] used normative data
+from the MacArthur-Bates Communicative Development
+Inventory (CDI; [187]), a vocabulary checklist completed
+by parents to indicate the words produced by their child
+across development, to empirically study normative language
+development using networks.These data can be used to create
+semantic networks that develop over the course of language
+acquisition by placing edges between words that an average
+child knows at a given time point. Here edges can represent
+semantic associations that are based on adult free association
+norms (e.g., [31]) or cooccurrences in child-directed speech
+[188]. Semantic networks created in this way conceptualize a
+normative child’s semantic knowledge at various time points
+during development (see [188–190], for modeling of indi￾vidual children’s semantic network acquisition). To capture
+development over time, Hills and colleagues performed a
+statistical comparison of three different models of network
+growth (see Figure 6): preferential attachment, preferential
+acquisition, and lure of the associates. In the spirit of Barabasi ´
+& Albert’s original model [134], the preferential attachment
+model predicts that words that connect to well-connected
+words already known by the (normative) child will be learned
+earlier. The preferential acquisition model predicts that words
+are learned earlier if they are highly connected in the learning
+environment as approximated by the full (adult) semantic
+network. Finally, the lure of associates model predicts that
+new words are more likely to be learned if they result in the
+addition of more connections to the network of words already
+known by the child.
+Comparing these models, Hills et al. found that the
+preferential attachment model was in fact not a good fit to
+the normative CDI data and that the preferential acquisition
+model was able to best account for vocabulary growth in
+early semantic networks [35, 186, 191]. These modeling results
+highlight that the learning environment plays an important
+
+[PDF PAGE 14]
+14 Complexity
+Preferential attachment
+A
+B
+C
+D
+N1
+N2
+N3
+N4
+Preferential acquisition
+A
+B
+C
+D
+N1
+N2
+N3
+N4
+Lure of associates
+A
+B
+C
+D
+N1
+N2
+N3
+N4
+Figure 6: The three growth models of semantic networks. Note that the models make different predictions about which words are more
+likely to be acquired first despite having the same underlying network structure. Smaller, grey nodes indicate the words already known to the
+normative child and larger white nodes are words that are not yet learned. The red node is more likely to be acquired before the other nodes
+based on the model’s prediction. Adapted from Hills et al. [35].
+role in language acquisition—words that occur in many dif￾ferent contexts (and hence are well-connected) in the learning
+environment are more likely to be acquired before less
+connected words in the learning environment. Additionally,
+these results also demonstrate that growth models other than
+preferential attachment (and other related variations) can
+lead to scale-free degree distributions of semantic networks.
+The growth mechanisms underlying semantic and lan￾guage networks remain, however, imperfectly understood
+(for an overview, see [192]). For instance, Hills et al. [186]
+found that the preferential acquisition model accounted for
+growth of semantic networks with edges constructed from
+free associations, but not for semantic networks with edges
+constructed from shared features, suggesting that different
+growth processes may govern different aspects of language.
+In phonological networks, psycholinguistic evidence seems
+to support the lure of associates model [193, 194], although
+this model remains to be empirically tested against other
+growth models such as preferential attachment and pref￾erential acquisition. The difference between semantic and
+phonological networks could provide unique insight into the
+acquisition process of children—for example, phonological
+information may be more constrained by phonological form
+characteristics of the child’s current vocabulary, whereas
+semantic knowledge may be readily observed in the physical
+environment, accounting for the difference in the contribu￾tion of the child’s current vocabulary in phonological and
+semantic domains (e.g., see [66]).
+Studies have recently pursued new approaches by exam￾ining language acquisition in terms of feature networks
+[195, 196], or multiplex networks representing both semantic
+and phonological information [65, 66]. One particularly
+informative approach has been to study atypical acquisition
+processes. Using the previously described approach of con￾verting vocabulary checklist data into semantic networks and
+then further analyzing its network structure, Beckage, Smith,
+and Hills [188] examined the semantic networks of children
+who were classified as late talkers and found that the semantic
+networks of late talkers had, on average, higher average path
+length and lower clustering as compared to the semantic net￾works of typically developing children, even after controlling
+for differences in network size or the age of the child. These
+differences between typically developing children and those
+with risk of language impairment suggested a maladaptive
+tendency in late talkers to acquire “odd” words that were less
+connected in the semantic network (see also [49]). Studying
+the structure of semantic networks of children with cochlear
+implants, Kenett et al. [169] also found differences in the
+semantic network of children with cochlear implants as
+compared to the semantic network of typically developing
+children. Specifically, they observed shorter average path
+lengths for children with cochlear implants relative to typi￾cally developing children, suggesting an underdevelopment
+of the semantic network due to impoverished input.
+4.2. Aging Networks. The development of semantic networks
+does not halt with onset of adulthood (see [8], for a review).
+Language learning and change continues throughout the
+lifespan. Wulff and colleagues [24, 170] examined the seman￾tic networks of younger and older adults (as estimated from
+semantic fluency data and similarity ratings obtained from
+both populations) and found that both the aggregate and
+individual older adults’ networks exhibited lower entropy in
+the degree distribution, larger average shortest path lengths,
+and smaller clustering coefficients relative to the aggregate
+and individual networks of younger adults. Using free asso￾ciations obtained from a cross-sectional sample across the
+lifespan to estimate semantic networks for groups of young,
+middle-aged, and older adults, Dubossarsky, De Deyne, and
+Hills [36] similarly found that structure of the semantic
+network in early life reverses, in parts, in later life (see
+Figure 7; for similar results see [197]). Behavioral research on
+cognitive aging usually finds that older adults take more time
+and perform worse on variety of cognitive tasks involving
+memory, concentration, and reasoning than younger adults,
+which is commonly attributed to cognitive slowing [198, 199].
+
+[PDF PAGE 15]
+Complexity 15
+Young adult
+N = 100
+E = 231
+L = 3.10
+C = 0.034
+Middle aged adult
+N = 200
+E = 1959
+L = 2.03
+C = 0.101
+Older adult
+N = 300
+E = 1046
+L = 2.51
+C = 0.052
+Figure 7: The structure of free association networks changes across the lifespan, with the youngest network on the left and the oldest network
+on the right. Over the lifespan, the network grows in size (i.e., the number of nodes, N, increases). The network is quite sparse in early life,
+becomes most densely connected early in adulthood, and becomes less connected in old age. Adapted from Dubossarsky, De Deyne, and
+Hills [36].
+However, the findings of Dubossarsky et al. [36] and Wulff
+et al. [170] fuel an interesting hypothesis regarding age￾related decline in cognitive function. Based on the observed
+differences in the structure of semantic networks, changes
+in the underlying representation of knowledge might be
+held partly accountable for behavioral changes in older
+adulthood [8, 23, 24, 200]. Older adults have access to a larger
+vocabulary, implying a larger network representation with
+more nodes and edges. Their larger network may exact higher
+search costs in accessing and navigating the representation
+which may account for the observed cognitive slowing.
+Assuming a process akin to spreading activation, it is further
+conceivable that other changes in structure affecting, for
+instance, the average path length or clustering coefficient, of
+older adults’ networks may play an additional role. Thus, in
+the case of age-related cognitive decline, the application of a
+network approach has led to a promising rival explanation to
+established theories, paving the way for a new perspective on
+an important issue considering our aging society.
+In light of the growing importance of age-related degen￾erative diseases, such as dementia and Alzheimer’s disease,
+it is especially worthwhile to study models that may capture
+possible mechanisms underlying these changes in behavior
+and provide a link to memory representations. To understand
+the cognitive mechanisms underlying pathological decline,
+studies have focused on comparing healthy individuals to
+clinical patients. In one study, Borge-Holthoefer, Moreno,
+and Arenas [201] conducted simulations based on a net￾work model of language degradation in order to account
+for hyperpriming among people with Alzheimer’s disease.
+Hyperpriming refers to increased priming effects observed in
+patients with Alzheimer’s as compared to healthy controls in
+naming and lexical decision tasks [202], despite the fact that
+Alzheimer’s patients have more difficulties in other memory
+related tasks. Their simulations showed that a process of
+edge degradation provided a possible mechanism for why
+individuals with Alzheimer’s disease show evidence of hyper￾priming. Specifically, the effect appeared to be driven by
+the fact that weak (distinctive) associations were lost earlier
+than stronger (common) associations, leading to a loss of
+distinctiveness between primes and targets and an increase
+in priming effects for related words. This result suggests
+that changes in aging semantic networks are not simply the
+“inverse” of early development.
+4.3. Individual Differences in Networks. The structural differ￾ences observed in semantic networks of younger and older
+adults, as discussed above, indicate that mental representa￾tions are shaped, to some extent, by the specific environmen￾tal input that individuals are exposed to [8]. This has broad
+implications beyond research on development and aging
+and specifically in the domain of personality and individual
+differences. If we accept the premise that the experiences of
+individuals can influence their mental representations, this
+naturally provides a plausible mechanistic explanation that
+could help us understand individual differences observed
+in the structure of mental representations—differences that
+reflect the accumulation of experiences over an individual’s
+life. In line with this idea, research has demonstrated links
+between semantic network structure and personality. Recent
+work by Christensen, Kenett, Cotter, Beaty, and Silvia [173]
+found that the semantic networks of people with higher
+openness to experience (where semantic networks were
+inferred from verbal fluency responses and levels of open￾ness were measured using an independently administered
+personality questionnaire) were more interconnected and
+better organized as compared to the semantic networks of
+people with lower openness to experience. One possible
+explanation for this result is that individuals who are open to
+experiences are drawn to, and subsequently exposed to, more
+diverse environments, which may encourage the formation
+of diverse associations and may thus account for the higher
+interconnectivity observed in their semantic networks.
+The link between experience and the underlying network
+structure may also have implications for other domains, such
+as creativity and problem solving. As discussed earlier, higher
+creative people exhibit less modular semantic networks than
+lower creative people [34, 153], which is accompanied by a
+
+[PDF PAGE 16]
+16 Complexity
+reduction in path length and may facilitate insight problem
+solving [203]. These results suggest a codependent relation￾ship between personality and mental representations, where
+individuals with different personalities seek out different
+experiences, which shapes their mental representations and,
+in turn, their behavior and personality.
+To date, almost all cognitive network studies have esti￾mated cognitive networks of groups. To truly examine
+individual differences in cognitive networks and how they
+may relate to other cognitive and psychological constructs,
+methods must be developed to estimate cognitive networks at
+the level of the individual. Only a few studies have attempted
+to estimate an individual’s semantic network. Morais, Ols￾son, and Schooler [133] collected free associations from
+participants based on an associative “snow-ball” sampling
+approach, where participants provided associations to a set
+of “seed” cue words in the first iteration, and in the second
+iteration, associations to their own associative responses in
+the previous iteration, and so on. These data were used to
+estimate semantic networks of each individual. Austerweil
+and colleagues [33, 204] developed a computational approach
+to estimate individual semantic networks from semantic
+fluency data, based on a censored random walk model of
+memory retrieval (see also [24]).
+Other studies estimated individual semantic networks
+based on semantic relatedness ratings [24, 121] and related the
+structural properties of these individual semantic networks
+to individual differences with respect to the individual’s age
+([24]; see Section 4.2), or the individual’s creative ability and
+intelligence measures [121]. The latter study replicated the
+group-based network analysis of Kenett et al. [34] described
+above, by finding a positive correlation with CC, a negative
+correlation with ASPL, and a trending negative correlation
+with Q and creative abilities. Furthermore, the authors
+showed how the ASPL of each participant’s network and their
+measure of fluid intelligence predicted creative thinking [121],
+providing further evidence demonstrating how process and
+structure of memory might be independently measured.
+Although additional methodological development is
+required, these methods provide researchers with the means
+to estimate individual cognitive networks. Current theories
+of semantic memory view semantic memory as a dynamic
+system that is contingent on different contexts (e.g., envi￾ronment, age) and individual differences (e.g., creativity,
+personality traits), with short- and long-term effects on
+semantic memory reflecting the cognitive processes oper￾ating on semantic representations [8, 26, 183]. Therefore,
+quantifying the properties of cognitive systems, such as
+semantic memory, at the individual level can greatly advance
+our understanding of their complex structure and dynamics.
+4.4. Summary. The tools of network science have revealed
+interesting differences in the network structure of various
+populations (e.g., younger vs. older adults, healthy vs. clinical
+populations, individuals with low openness to experience vs.
+individuals with high openness to experience). Such findings
+support the idea that network representations and processes
+are inherently dynamic, compelling cognitive scientists to
+formalize theoretical and algorithmic explanations for how
+these differences emerge in the first place. By combining
+process or growth models provided by network science with
+empirical data from the cognitive sciences, researchers can
+formalize relationships between (network) representation
+and processes that operate within the representation and
+construct models that take into account the contributions of
+external factors, such as the linguistic environment of young
+language learners, transient changes that are due to creative
+abilities, or the accumulative effects of semantic knowledge
+acquired in a person’s lifetime. The framework of process and
+structure can offer explanations and predictions of changes in
+the structure of cognitive representation, which in turn affects
+our understanding of language and cognitive processes in a
+continual, interacting cycle.
+5. Summary and Conclusions
+In this review, we demonstrate the usefulness of the network
+science approach to the study of cognition in at least three
+ways.
+(1) Network Science Provides a Quantitative Approach to
+Represent Cognitive Systems. To demonstrate the quantitative
+power of network science in describing cognitive systems,
+Section 2 discussed how networks can represent a variety
+of cognitive systems, including language, semantic memory,
+personality traits, and the language environment of indi￾viduals (see Table 1). Furthermore, we highlighted a host
+of network measures that are available to the researcher
+when he or she commits to the theoretical decision of
+representing the cognitive system of interest as a network. We
+reviewed previous research using these tools to characterize
+the structure and behavior of networks on the micro-, meso-,
+and macroscopic levels in order to derive novel insights.
+(2) Network Science Facilitates a Deeper Understanding of
+Human Cognition by Allowing Researchers to Consider How
+Network Structure and the Processes Operating on the Network
+Structure Interact to Produce Behavioral Phenomena. Sec￾tion 3 focused on processes operating on networks. Network
+representations of cognitive systems, particularly in the area
+of language and semantic memory, are often used to represent
+a latent mental structure that requires the assumption of
+some process to link the network to observable behavior.
+Adopting a network science approach naturally compels
+researchers to consider the interaction between structure
+and process, which has been especially useful in the three
+research domains discussed in Section 3 (lexical retrieval,
+creativity, and cognitive search). Finally, we briefly discuss the
+difficulties in dissociating structure and process, particularly
+as it relates to the modeling of behavioral outputs in retrieval
+tasks from semantic memory and suggest ways in which
+network science methods can enrich the investigation of such
+cognitive phenomena.
+(3) Network Science Provides a Framework to Model Structural
+Changes in Cognitive Systems at Multiple Timescales. In
+Section 4, we discussed how network science can be used to
+study the development of cognitive systems, enabling a better
+
+[PDF PAGE 17]
+Complexity 17
+understanding of cognition at both the early and late stages of
+human life, as well as structural changes that occur at more
+immediate timescales, as related to higher order cognitive
+processes such as creative insight and problem solving. Such
+cognitive systems can be modeled as a dynamic network
+representation that changes in response to the accumulation
+of experiences and linguistic input. The research discussed in
+this section demonstrates how network science approaches
+can be used to quantify structural changes and the dynamics
+of cognitive systems across different timescales.
+5.1. Future Directions. It is clear from this review that
+network science approaches have contributed much to the
+study of human cognition. Indeed, this is reflected in the
+recent growth in methodological and computational tools
+designed specifically for the cognitive scientist to model,
+analyze, and visualize cognitive and language networks (see
+Section 2.3: Methodological Tools and Resources for Cognitive
+Network Analysis, for a compilation of methodological tools
+commonly used in the field of cognitive network science
+and by many of the studies described in this review). But
+it is important to emphasize that cognitive network science
+is a relatively young field and many methodological and
+theoretical challenges remain to be addressed. For example, as
+previously discussed in Section 3.5, to what extent can specific
+aspects of the network structure and the processes operating
+in the network be disentangled? Below we briefly highlight
+three milestones that cognitive network science needs to
+achieve in order to become a mature research paradigm in the
+cognitive sciences and in the network science community.
+One critical milestone needed in cognitive network
+science is the development of inferential methodologies
+to analyze empirical networks—that is, networks that are
+inferred from behavioral data. Currently, statistical models
+that allow for hypothesis testing when comparing empirical
+networks remain a major challenge. This challenge is mainly
+due to difficulties in estimating or collecting a large sample
+of empirical networks and the lack of accessible statistical
+methods to test differences in observed networks [205].
+In these cases, bootstrapping methods over comparable
+networks might be a solution [206]. Similarly, issues in
+how to minimize spurious connections in psychological and
+cognitive networks are currently debated and require further
+methodological development [69].
+Another crucial milestone is the development of methods
+to represent psychological and cognitive networks at the
+individual level (see Section 4.3). Psychological and cognitive
+constructs vary across individuals and aggregating across
+participants in group-based cognitive network analysis may
+conceal nuanced differences across individuals. While there
+has been some attempts at representing individual semantic
+networks [24, 33, 121, 133, 204], developing a reliable and easy￾to-apply methodology to represent an individual’s semantic
+network will allow researchers to design studies that relate
+individual representations to other cognitive and neural
+measures.
+Finally, a third milestone is the development of new
+network science methodologies to quantitatively study spe￾cific theoretical issues across different cognitive domains.
+Two such examples were briefly discussed in the review:
+the application of multiplex network analysis to examine
+how different cognitive domains interact (e.g., [65, 66, 207])
+and the application of percolation theory to study cogni￾tive phenomena such as memory decline or flexibility of
+thought (e.g., [119, 201]). Cognitive network science could
+also benefit from adopting and contributing to state-of-the￾art network methodologies used to study neural systems and
+brain dynamics, such as network dynamic analysis [208] and
+network control theory [209–211]. Network dynamic analysis
+examines time varying community assignments over brain
+functional connectivity networks and has attributed state
+flexibility—variation of assignment of a brain region to a
+specific community across time—to capacities such as motor￾skill learning and language comprehension [208]. Network
+control theory quantifies the extent that different nodes in
+a network drive the dynamics over the network. Recent
+studies have applied network control theory to the analysis
+of white-matter connectivity networks to examine the roles
+of different brain regions in driving neural dynamics [209–
+211]. Importing such state-of-the-art methods to the cognitive
+domain could greatly advance the study of dynamics in
+cognitive networks.
+5.2. Cognitive Network Science: A New Frontier. The aim of
+this review was to highlight and emphasize the feasibility and
+significance of applying network science methodologies to
+study cognition. Such applications allow the quantification
+of theoretical cognitive constructs and direct examination
+of cognitive theories in domains such as language and
+memory. The cognitive network framework also provides a
+means to model and formalize theoretical and mathematical
+descriptions of dynamics operating in cognitive systems. The
+work conducted in this new field of cognitive network science
+has already provided many novel insights on cognitive issues
+such as lexical retrieval, language acquisition, memory search
+and retrieval, bilingualism, learning, creativity, personality
+traits, and clinical populations.
+In this review, we focused on lexical and semantic
+networks that capture various types of relationships between
+words. However, as alluded to where relevant research was
+available, the usefulness of network science in cognitive
+science is by no means limited to the domains of language
+and memory. Network science is a general-purpose toolbox
+that can be used to study many types of cognitive systems
+provided that it is indeed theoretically meaningful for these
+systems to be represented as a network. This further implies
+that the usefulness of network science depends on both
+the problem at hand and, of course, the researcher, who
+will make theoretically motivated decisions. These decisions
+include, specifically, (i) what aspects of the problem can
+and should be represented as a network, (ii) what tools and
+measures should be applied to analyze the network represen￾tation, and (iii) how to link network structure and process
+to offer meaningful insights into empirical and behavioral
+data. Network science is no panacea for the challenges
+faced by cognitive research, but when used appropriately,
+network science can produce important and novel insights
+for cognitive research, as demonstrated by the vast array
+
+[PDF PAGE 18]
+18 Complexity
+of research on cognitive network science covered in this
+review.
+Our understanding of any cognitive or language-related
+process is necessarily incomplete if we do not consider the
+structural properties of the cognitive system that the process
+is occurring in. Network science provides cognitive scientists
+with a well-studied and formal language to quantify and
+study the structure of these cognitive systems. On the other
+hand, the cognitive science community has developed a suite
+of experimental tasks that can provide crucial behavioral
+evidence that constrains and informs network models of cog￾nition. The judicious combination of these two approaches
+will lead to continued insights into a variety of behavioral and
+cognitive phenomena and strengthen psychological theories
+of lexical access, memory retrieval, cognitive search, language
+acquisition, cognitive decline, and creativity, as well as many
+other related domains of cognitive science that will benefit
+from the application of network science methods.
+Conflicts of Interest
+The authors declare that they have no conflicts of interest.
+Acknowledgments
+Cynthia S. Q. Siew is supported by the Overseas Postdoctoral
+Fellowship from the National University of Singapore.
+References
+[1] A.-L. Barab´asi, “Network science: Luck or reason,” Nature, vol.
+489, no. 7417, pp. 507-508, 2012.
+[2] A.-L. Barab´asi, Network Science, Cambridge University Press,
+Cambridge, UK, 2016.
+[3] O. Sporns, Networks of The Brain, M.I.T. Press, Cambridge, UK,
+2011.
+[4] A. Baronchelli, R. Ferrer-i-Cancho, R. Pastor-Satorras, N.
+Chater, and M. H. Christiansen, “Networks in Cognitive Sci￾ence,” Trends in Cognitive Sciences, vol. 17, no. 7, pp. 348–360,
+2013.
+[5] N. M. Beckage and E. Colunga, “Language networks as models
+of cognition: Understanding cognition through language,” in
+Towards a Theoretical Framework for Analyzing Complex Lin￾guistic Networks, A. Mehler, P. Blanchard, and B. Job, Eds., pp.
+3–28, Springer, 2015.
+[6] S. De Deyne, Y. N. Kenett, D. Anaki, M. Faust, and D. J. Navarro,
+“Large-scale network representations of semantics in the mental
+lexicon,” in Big Data in Cognitive Science: from Methods to
+Insights, N. M. Jones, Ed., pp. 174–202, Psychology Press: Taylor
+Francis, New York, NY, USA, 2016.
+[7] R. V. Sol´e, B. Corominas-Murtra, S. Valverde, and L. Steels,
+“Language networks: their structure, function, and evolution,”
+Complexity, vol. 15, no. 6, pp. 20–26, 2010.
+[8] D. U. Wulff, S. De Deyne, M. N. Jones, and R. Mata, “The Aging
+Lexicon Consortium. New perspectives on the aging lexicon,”
+Trends in Cognitive Science, 2019.
+[9] S. Boccaletti, V. Latora, Y. Moreno, M. Chavez, and D. W.
+Hwang, “Complex networks: Structure and dynamics,” Physics
+Reports, vol. 424, no. 4-5, pp. 175–308, 2006.
+[10] D. S. Bassett and O. Sporns, “Network neuroscience,” Nature
+Neuroscience, vol. 20, no. 3, pp. 353–364, 2017.
+[11] J. Borge-Holthoefer and A. Arenas, “Semantic networks: Struc￾ture and dynamics,” Entropy, vol. 12, no. 5, pp. 1264–1302, 2010.
+[12] M. N. Jones, J.Willits, and S. Dennis, “Models of semantic mem￾ory,” in Oxford Handbook of Mathematical and Computational
+Psychology, J. Busemeyer and J. Townsend, Eds., pp. 232–254,
+Oxford University Press, Oxford, UK, 2015.
+[13] J. Aitchison, Words in the Mind: An Introduction to The Mental
+Lexicon, John Wiley & Sons, 4th edition, 2012.
+[14] K. Forster, “Memory-addressing Mechanisms and Lexical
+Access,” Advances in Psychology, vol. 94, no. C, pp. 413–434,
+1992.
+[15] J. R. Anderson, “A Simple Theory of Complex Cognition,”
+American Psychologist, vol. 51, no. 4, pp. 355–365, 1996.
+[16] G. S. Dell, F. Chang, and Z. M. Griffin, “Connectionist models
+of language production: Lexical access and grammatical encod￾ing,” Cognitive Science, vol. 23, no. 4, pp. 517–542, 1999.
+[17] J. L. McClelland, B. L. McNaughton, and R. C. O’Reilly, “Why
+there are complementary learning systems in the hippocampus
+and neocortex: insights from the successes and failures of
+connectionist models of learning and memory,” Psychological
+Review, vol. 102, no. 3, pp. 419–457, 1995.
+[18] M. S. Seidenberg and J. L. McClelland, “A Distributed, Develop￾mental Model of Word Recognition and Naming,” Psychological
+Review, vol. 96, no. 4, pp. 523–568, 1989.
+[19] N. Chater and C. D. Manning, “Probabilistic models of language
+processing and acquisition,” Trends in Cognitive Sciences, vol. 10,
+no. 7, pp. 335–344, 2006.
+[20] T. L. Griffiths, N. Chater, C. Kemp, A. Perfors, and J. B. Ten￾enbaum, “Probabilistic models of cognition: exploring repre￾sentations and inductive biases,” Trends in Cognitive Sciences,
+vol. 14, no. 8, pp. 357–364, 2010.
+[21] B. M. Lake, T. D. Ullman, J. B. Tenenbaum, and S. J. Gershman,
+“Building machines that learn and think like people,” Behavioral
+and Brain Sciences, vol. 40, 2017.
+[22] B. Hart and T. R. Risley, “Meaningful differences in the everyday
+experience of young American children,” Paul H Brookes
+Publishing,1995.
+[23] M. Ramscar, P. Hendrix, C. Shaoul, P. Milin, and R. H. Baayen,
+“The myth of cognitive decline: Non-linear dynamics of lifelong
+learning,” Topics in Cognitive Science, vol. 6, no. 1, pp. 5–42, 2014.
+[24] D. U. Wulff, T. Hills, and R. Mata, “Structural differences in the
+semantic networks of younger and older adults,” PsyArXiv, 2018.
+[25] P. B. Baltes and U. Lindenberger, “Emergence of a powerful
+connection between sensory and cognitive functions across the
+adult life span: A new window to the study of cognitive aging?”
+Psychology and Aging, vol. 12, no. 1, pp. 12–21, 1997.
+[26] E. Yee and S. L. Thompson-Schill, “Putting concepts into
+context,” Psychonomic Bulletin & Review, vol. 23, no. 4, pp. 1015–
+1027, 2016.
+[27] A. M. Collins and E. F. Loftus, “A spreading-activation theory
+of semantic processing,” Psychological Review, vol. 82, no. 6, pp.
+407–428, 1975.
+[28] M. Steyvers and J. B. Tenenbaum, “The large-scale structure of
+semantic networks: statistical analyses and a model of semantic
+growth,” Cognitive Science, vol. 29, no. 1, pp. 41–78, 2005.
+[29] D. Lazer, A. S. Pentland, L. Adamic et al., “Life in the network:
+The coming age of computational social science,” Science, vol.
+323, no. 5915, pp. 721–723, 2009.
+
+[PDF PAGE 19]
+Complexity 19
+[30] K. Y. Chan and M. S. Vitevitch, “The influence of the phonolog￾ical neighborhood clustering coefficient on spoken word recog￾nition,” Journal of Experimental Psychology: Human Perception
+and Performance, vol. 35, no. 6, pp. 1934–1949, 2009.
+[31] D. L. Nelson, C. L. McEvoy, and T. A. Schreiber, “The University
+of South Florida free association, rhyme, and word fragment
+norms,” Behavior Research Methods, Instruments, and Comput￾ers, vol. 36, no. 3, pp. 402–407, 2004.
+[32] M. S. Vitevitch, “What can graph theory tell us about word
+learning and lexical retrieval?” Journal of Speech, Language, and
+Hearing Research, vol. 51, no. 2, pp. 408–422, 2008.
+[33] J. C. Zemla and J. L. Austerweil, “Estimating semantic networks
+of groups and individuals from fluency data,” Computational
+Brain Behavior, vol. 1, no. 1, pp. 36–58, 2018.
+[34] Y. N. Kenett, D. Anaki, and M. Faust, “Investigating the struc￾ture of semantic networks in low and high creative persons,”
+Frontiers in Human Neuroscience, vol. 8, pp. 1–16, 2014.
+[35] T. T. Hills, M. Maouene, J. Maouene, A. Sheya, and L. Smith,
+“Categorical structure among shared features in networks of
+early-learned nouns,” Cognition, vol. 112, no. 3, pp. 381–396,
+2009.
+[36] H. Dubossarsky, S. De Deyne, and T. T. Hills, “Quantifying
+the structure of free association networks across the lifespan,”
+Developmental Psychology, vol. 53, no. 8, pp. 1560–1570, 2017.
+[37] S. Pinker and R. Jackendoff, “The faculty of language: what’s
+special about it?” Cognition, vol. 95, no. 2, pp. 201–236, 2005.
+[38] A. B. Warriner, V. Kuperman, and M. Brysbaert, “Norms of
+valence, arousal, and dominance for 13,915 English lemmas,”
+Behavior Research Methods, vol. 45, no. 4, pp. 1191–1207, 2013.
+[39] S. De Deyne and G. Storms, “Word associations: Network and
+semantic properties,” Behavior Research Methods, vol. 40, no. 1,
+pp. 213–231, 2008.
+[40] Y. N. Kenett, D. Y. Kenett, E. Ben-Jacob, and M. Faust, “Global
+and local features of semantic networks: Evidence from the
+Hebrew mental lexicon,” PLoS ONE, vol. 6, no. 8, Article ID
+e23912, 2011.
+[41] T. L. Griffiths, M. Steyvers, and A. Firl, “Google and the mind:
+predicting fluency with PageRank,” Psychological Science, vol.
+18, no. 12, pp. 1069–1076, 2007.
+[42] K. McRae, G. S. Cree, M. S. Seidenberg, and C. McNorgan,
+“Semantic feature production norms for a large set of living and
+nonliving things,” Behavior Research Methods, vol. 37, no. 4, pp.
+547–559, 2005.
+[43] S. H. Solomon, J. D. Medaglia, and S. L. Thompson-Schill,
+“Implementing a concept network model,” Behavior Research
+Methods.
+[44] G. A. Miller, “WordNet: a lexical database for English,” Commu￾nications of the ACM, vol. 38, no. 11, pp. 39–41, 1995.
+[45] S. Arbesman, S. H. Strogatz, and M. S. Vitevitch, “The structure
+of phonological networks across multiple languages,” Interna￾tional Journal of Bifurcation and Chaos, vol. 20, no. 3, pp. 679–
+685, 2010.
+[46] C. S. Q. Siew, “Community structure in the phonological
+network,” Frontiers in Psychology, vol. 4, Article 553, 2013.
+[47] C. T. Kello and B. C. Beltz, “Scale-free networks in phono￾logical and orthographic wordform lexicons,” in Approaches to
+Phonological Complexity, I. Chitoran, C. Coupe, E. Marsico,
+and F. Pellegrino, Eds., pp. 171–190, Mouton de Gruyter, Berlin,
+Germany, 2009.
+[48] C. S. Siew, “The orthographic similarity structure of English
+words: Insights from network science,”Applied Network Science,
+vol. 3, no. 1, article 13, 2018.
+[49] J. Ke and Y. Yao, “Analysing language development from a
+network approach,” Journal of Quantitative Linguistics, vol. 15,
+no. 1, pp. 70–99, 2008.
+[50] R. F. I. Cancho and R. V. Sol´e, “The small world of human
+language,” Proceedings of the Royal Society B Biological Science,
+vol. 268, no. 1482, pp. 2261–2265, 2001.
+[51] O. Abramov and A. Mehler, “Automatic language classification
+by means of syntactic dependency networks,” Journal of Quan￾titative Linguistics, vol. 18, no. 4, pp. 291–336, 2011.
+[52] R. F. I. Cancho, R. R. V. Sol´e, and R. K¨ohler, “Patterns in
+syntactic dependency networks,” Physical Review E, vol. 69, no.
+5, Article ID 051915, 2004.
+[53] J. Cong and H. Liu, “Approaching human language with
+complex networks,” Physics of Life Reviews, vol. 11, no. 4, pp.
+598–618, 2014.
+[54] M. Choudhury, N. Ganguly, A. Maiti et al., “Modeling discrete
+combinatorial systems as alphabetic bipartite networks: Theory
+and applications,” Physical Review E: Statistical, Nonlinear, and
+Soft Matter Physics, vol. 81, no. 3, Article ID 036103, 2010.
+[55] A. Mukherjee, M. Choudhury, A. Basu, and N. Ganguly, “Mod￾eling the co-occurrence principles of the consonant inventories:
+A complex network approach,” International Journal of Modern
+Physics C, vol. 18, no. 2, pp. 281–295, 2007.
+[56] S. Majerus, M. Van der Linden, L. Mulder, T. Meulemans, and
+F. Peters, “Verbal short-term memory reflects the sublexical
+organization of the phonological language network: Evidence
+from an incidental phonotactic learning paradigm,” Journal of
+Memory and Language, vol. 51, no. 2, pp. 297–306, 2004.
+[57] H. Small, “Visualizing science by citation mapping,” Journal of
+the Association for Information Science and Technology, vol. 50,
+no. 9, pp. 799–813, 1999.
+[58] H. T. Liu, “Statistical properties of Chinese semantic networks,”
+Chinese Science Bulletin, vol. 54, no. 16, pp. 2781–2785, 2009.
+[59] H. Liu, “The complexity of Chinese syntactic dependency
+networks,” Physica A: Statistical Mechanics and its Applications,
+vol. 387, no. 12, pp. 3048–3058, 2008.
+[60] H. Liu, Y. Zhao, and W. Li, “Chinese syntactic and typological
+properties based on dependency syntactic treebanks,” Poznan
+Studies in Contemporary Linguistics, vol. 45, no. 4, pp. 495–509,
+2009.
+[61] H. Liu and W. Li, “Language clusters based on linguistic
+complex networks,” Chinese Science Bulletin, vol. 55, no. 30, pp.
+3458–3465, 2011.
+[62] H. Liu and J. Cong, “Language clustering with word co￾occurrence networks based on parallel texts,” Chinese Science
+Bulletin, vol. 58, no. 10, pp. 1139–1144, 2013.
+[63] H. Liu and C. Xu, “Can syntactic networks indicate morpholog￾ical complexity of a language?” Europhysics Letters, vol. 93, no.
+2, p. 28005, 2011.
+[64] S. Yu, H. Liu, and C. Xu, “Statistical properties of Chinese
+phonemic networks,” Physica A: Statistical Mechanics and its
+Applications, vol. 390, no. 7, pp. 1370–1380, 2011.
+[65] M. Stella, N. M. Beckage, and M. Brede, “Multiplex lexical
+networks reveal patterns in early word acquisition in children,”
+Scientific Reports, vol. 7, Article ID 46730, 2017.
+[66] M. Stella, N. M. Beckage, M. Brede, and M. De Domenico,
+“Multiplex model of mental lexicon reveals explosive learning
+in humans,” Scientific Reports, vol. 8, no. 1, Article ID 2259, 2018.
+[67] D. Borsboom and A. O. J. Cramer, “Network analysis: An
+integrative approach to the structure of psychopathology,”
+Annual Review of Clinical Psychology, vol. 9, pp. 91–121, 2013.
+
+[PDF PAGE 20]
+20 Complexity
+[68] E. I. Fried, C. D. van Borkulo, A. O. J. Cramer, L. Boschloo, R.
+A. Schoevers, and D. Borsboom, “Mental disorders as networks
+of problems: a review of recent insights,” Social Psychiatry and
+Psychiatric Epidemiology, vol. 52, no. 1, pp. 1–10, 2017.
+[69] A. P. Christensen, Y. N. Kenett, T. Aste, P. J. Silvia, and T.
+R. Kwapil, “Network structure of the wisconsin schizotypy
+scales–short forms: examining psychometric network filtering
+approaches,” Behavior Research Methods, vol. 50, no. 6, pp. 2531–
+2550, 2018.
+[70] K. T. Forbush, C. S. Q. Siew, and M. S. Vitevitch, “Application
+of network analysis to identify interactive systems of eating
+disorder psychopathology,” Psychological Medicine, vol. 46, no.
+12, pp. 2667–2677, 2016.
+[71] R. J. McNally, D. J. Robinaugh, G. W. Y. Wu, L. Wang, M.
+K. Deserno, and D. Borsboom, “Mental disorders as causal
+systems: A network approach to posttraumatic stress disorder,”
+Clinical Psychological Science, vol. 3, no. 6, pp. 836–849, 2015.
+[72] C. S. Q. Siew, K. M. Pelczarski, J. S. Yaruss, and M. S. Vitevitch,
+“Using the OASES-A to illustrate how network analysis can be
+applied to understand the experience of stuttering,” Journal of
+Communication Disorders, vol. 65, Supplement C, pp. 1–9, 2017.
+[73] S. Lev-Ari, “The influence of social network size on speech
+perception,” The Quarterly Journal of Experimental Psychology,
+vol. 71, no. 10, pp. 2249–2260, 2018.
+[74] S. Lev-Ari, “Social network size can influence linguistic mal￾leability and the propagation of linguistic change,” Cognition,
+vol. 176, pp. 31–39, 2018.
+[75] L. Steels, “Modeling the cultural evolution of language,” Physics
+of Life Reviews, vol. 8, no. 4, pp. 339–356, 2011.
+[76] I. T. Koponen and M. Nousiainen, “Concept networks in
+learning: Finding key concepts in learners’ representations of
+the interlinked structure of scientific knowledge,” Journal of
+Complex Networks, vol. 2, no. 2, pp. 187–202, 2014.
+[77] I. T. Koponen and M. Pehkonen, “Coherent knowledge struc￾tures of physics represented as concept networks in teacher
+education,” Science and Education, vol. 19, no. 3, pp. 259–282,
+2010.
+[78] C. S. Siew, “Using network science to analyze concept maps of
+psychology undergraduates,” Applied Cognitive Psychology, pp.
+1–7, 2018.
+[79] M. Kearns, S. Suri, and N. Montfort, “An experimental study of
+the coloring problem on human subject networks,” Science, vol.
+313, no. 5788, pp. 824–827, 2006.
+[80] W. Mason and D. J. Watts, “Collaborative learning in networks,”
+Proceedings of the National Acadamy of Sciences of the United
+States of America, vol. 109, no. 3, pp. 764–769, 2012.
+[81] E. A. Karuza, A. E. Kahn, S. L. Thompson-Schill, and D. S.
+Bassett, “Process reveals structure: How a network is traversed
+mediates expectations about its architecture,” Scientific Reports,
+vol. 7, no. 1, Article ID 12733, 2017.
+[82] E. A. Karuza, S. L. Thompson-Schill, and D. S. Bassett, “Local
+patterns to global architectures: influences of network topology
+on human learning,” Trends in Cognitive Sciences, vol. 20, no. 8,
+pp. 629–640, 2016.
+[83] C. T. Butts, “Revisiting the foundations of network analysis,”
+American Association for the Advancement of Science: Science,
+vol. 325, no. 5939, pp. 414–416, 2009.
+[84] L. Euler, “Solutio problematis ad geometriam situs pertinensis,”
+Comm. Acad. Sci. Imper. Petropol, vol. 8, pp. 128–140, 1736.
+[85] S. Boccaletti, G. Bianconi, and R. Criado, “The structure and
+dynamics of multilayer networks,” Physics Reports, vol. 544, no.
+1, pp. 1–122, 2014.
+[86] U. Brandes, S. P. Borgatti, and L. C. Freeman, “Maintaining
+the duality of closeness and betweenness centrality,” Social
+Networks, vol. 44, pp. 153–159, 2016.
+[87] D. Kosch¨utzki, K. A. Lehmann, L. Peeters et al., “Centrality
+indices,” in Network analysis: Methodological Foundations, U.
+Brandes and T. Erlebach, Eds., pp. 16–61, Springer, 2005.
+[88] D. Papo, J.M. Buld´u, S. Boccaletti, and E. T. Bullmore, “Complex
+network theory and the brain,” Philosophical Transactions of the
+Royal Society B: Biological Sciences, vol. 369, no. 1653, Article ID
+20130520, 2014.
+[89] P. A. Luce and D. B. Pisoni, “Recognizing spoken words: the
+neighborhood activation model,” Ear and Hearing, vol. 19, no.
+1, pp. 1–36, 1998.
+[90] M. Coltheart, E. Davelaar, T. Jonasson, and D. Besner, “Access
+to the internal lexicon,” in Attention and Performance VI, S.
+Dornic, Ed., Lawrence Erlbaum Associates, 1977.
+[91] D. J. Watts and S. H. Strogatz, “Collective dynamics of “small￾world” networks,” Nature, vol. 393, no. 6684, pp. 440–442, 1998.
+[92] M. Yates, “How the clustering of phonological neighbors affects
+visual word recognition,” Journal of Experimental Psychology:
+Learning, Memory, and Cognition, vol. 39, no. 5, pp. 1649–1656,
+2013.
+[93] K. Y. Chan and M. S. Vitevitch, “Network structure influences
+speech production,” Cognitive Science, vol. 34, no. 4, pp. 685–
+697, 2010.
+[94] R. Goldstein and M. S. Vitevitch, “The influence of clustering
+coefficient on word-learning: how groups of similar sounding
+words facilitate acquisition,” Frontiers in Psychology, vol. 5, no.
+1307, 2014.
+[95] M. S. Vitevitch, K. Y. Chan, and S. Roodenrys, “Complex net￾work structure influences processing in long-term and short￾term memory,” Journal of Memory and Language, vol. 67, no. 1,
+pp. 30–44, 2012.
+[96] M. A. Beauchamp, “An improved index of centrality,” Behav￾ioural Science, vol. 10, pp. 161–163, 1965.
+[97] R. Goldstein and M. S. Vitevitch, “The influence of closeness
+centrality on lexical processing,” Frontiers in Psychology, vol. 8,
+no. 1683, 2017.
+[98] N. Castro and M. Stella, The Multiplex Structure of The Mental
+Lexicon Influences Picture Naming in People with Aphasia, 2018,
+https://doi.org/10.31234/osf.io/eqvmg.
+[99] S. R. S. Iyengar, C. E. V. Madhavan, K. A. Zweig, and A.
+Natarajan, “Understanding human navigation using network
+analysis,” Topics in Cognitive Science, vol. 4, no. 1, pp. 121–134,
+2012.
+[100] S. Brin and L. Page, “The anatomy of a large-scale hypertextual
+Web search engine,” Computer Networks, vol. 30, no. 1, pp. 107–
+117, 1998.
+[101] M. S. Vitevitch, R. Goldstein, and E. Johnson, “Path-length and
+the misperception of speech: insights from network science
+and psycholinguistics,” in Towards a Theoretical Framework for
+Analyzing Complex Linguistic Networks, A. Mehler, A. L¨ucking,
+and S. Banisch, Eds., pp. 29–45, Springer, Berlin, Germany, 2016.
+[102] Y. N. Kenett, E. Levi, D. Anaki, and M. Faust, “The semantic
+distance task: Quantifying semantic distance with semantic
+network path length,” Journal of Experimental Psychology:
+Learning, Memory, and Cognition, vol. 43, no. 9, pp. 1470–1489,
+2017.
+[103] M. S. Vitevitch, K. Y. Chan, and R. Goldstein, “Insights into
+failed lexical retrieval from network science,” Cognitive Psychol￾ogy, vol. 68, no. 1, pp. 1–32, 2014.
+
+[PDF PAGE 21]
+Complexity 21
+[104] S. P. Borgatti, “Identifying sets of key players in a social net￾work,” Computational and Mathematical Organization Theory,
+vol. 12, no. 1, pp. 21–34, 2006.
+[105] M. S. Vitevitch and R. Goldstein, “Keywords in the mental
+lexicon,” Journal of Memory and Language, vol. 73, no. 1, pp. 131–
+147, 2014.
+[106] C. S. Q. Siew and M. S. Vitevitch, “Spoken word recognition and
+serial recall of words from components in the phonological net￾work,” Journal of Experimental Psychology: Learning, Memory,
+and Cognition, vol. 42, no. 3, pp. 394–410, 2016.
+[107] M. S. Vitevitch and N. Castro, “Using network science in the
+language sciences and clinic,” International Journal of Speech￾Language Pathology, vol. 17, no. 1, pp. 13–25, 2015.
+[108] C. S. Q. Siew, “The influence of 2-hop network density on
+spoken word recognition,” Psychonomic Bulletin & Review, vol.
+24, no. 2, pp. 496–502, 2017.
+[109] M. S. Vitevitch, R. Goldstein, C. S. Siew, and N. Castro, “Using
+complex networks to understand the mental lexicon,” in In
+Yearbook of the Poznan Linguistic Meeting, vol. 1, pp. 119–138,
+De Gruyter Open, 2014.
+[110] S. P. Borgatti, “Centrality and network flow,” Social Networks,
+vol. 27, no. 1, pp. 55–71, 2005.
+[111] M. E. J. Newman, “Modularity and community structure in
+networks,” Proceedings of the National Acadamy of Sciences of the
+United States of America, vol. 103, no. 23, pp. 8577–8582, 2006.
+[112] S. Fortunato, “Community detection in graphs,” Physics Reports,
+vol. 486, no. 3–5, pp. 75–174, 2010.
+[113] E. Bullmore and O. Sporns, “The economy of brain network
+organization,” Nature Reviews Neuroscience, vol. 13, no. 5, pp.
+336–349, 2012.
+[114] C. C. Hilgetag and M.-T. H¨utt, “Hierarchical modular brain
+connectivity is a stretch for criticality,” Trends in Cognitive
+Sciences, vol. 18, no. 3, pp. 114-115, 2014.
+[115] D. Meunier, R. Lambiotte, and E. T. Bullmore, “Modular
+and hierarchically modular organization of brain networks,”
+Frontiers in Neuroscience, vol. 4, no. 200, 2010.
+[116] C. J. Stam, “Modern network science of neurological disorders,”
+Nature Reviews Neuroscience, vol. 15, no. 10, pp. 683–695, 2014.
+[117] E. C. W. van Straaten and C. J. Stam, “Structure out of
+chaos: Functional brain network analysis with EEG, MEG, and
+functional MRI,” European Neuropsychopharmacology, vol. 23,
+no. 1, pp. 7–18, 2013.
+[118] Y. N. Kenett, R. Gold, and M. Faust, “The Hyper-Modular
+Associative Mind: A Computational Analysis of Associative
+Responses of Persons with Asperger Syndrome,” Language and
+Speech, vol. 59, no. 3, pp. 297–317, 2016.
+[119] Y. N. Kenett, O. Levy, D. Y. Kenett, H. E. Stanley, M. Faust, and
+S. Havlin, “Flexibility of thought in high creative individuals
+represented by percolation analysis,” Proceedings of the National
+Acadamy of Sciences of the United States of America, vol. 115, no.
+5, pp. 867–872, 2018.
+[120] S. Shai, D. Y. Kenett, Y. N. Kenett et al., “Critical tipping point
+distinguishing two types of transitions in modular network
+structures,” Physical Review E, vol. 92, no. 6, Article ID 062805,
+2015.
+[121] M. Benedek, Y. N. Kenett, K. Umdasch, D. Anaki, M. Faust,
+and A. C. Neubauer, “How semantic memory structure and
+intelligence contribute to creative thought: a network science
+approach,” Thinking and Reasoning, vol. 23, no. 2, pp. 158–183,
+2017.
+[122] R. V. Sole and M. Montoya, “Complexity and fragility in
+ecological networks,” in Proceedings of the Royal Society of
+London B: Biological Sciences, vol. 268, pp. 2039–2045, 2001.
+[123] M. P. van den Heuvel and O. Sporns, “Network hubs in the
+human brain,” Trends in Cognitive Sciences, vol. 17, no. 12, pp.
+683–696, 2013.
+[124] K. Lewis, J. Kaufman, M. Gonzalez, A. Wimmer, and N.
+Christakis, “Tastes, ties, and time: A new social network dataset
+using Facebook.com,” Social Networks, vol. 30, no. 4, pp. 330–
+342, 2008.
+[125] R. Albert, H. Jeong, and A.-L. Barab´asi, “Internet: diameter of
+the World-Wide Web,” Nature, vol. 401, no. 6749, pp. 130-131,
+1999.
+[126] V. Latora and M. Marchiori, “Efficient behavior of small-world
+networks,” Physical Review Letters, vol. 87, no. 19, pp. 198701–
+198701-4, 2001.
+[127] G. K. Zipf, Human Behavior and The Principle of Least Effort:
+An Introduction to Human Ecology, Addison-Wesley Press,
+Cambridge, MA, 1949.
+[128] J. Go˜ni, G. Arrondo, J. Sepulcre et al., “The semantic organi￾zation of the animal category: Evidence from semantic verbal
+fluency and network theory,” Cognitive Processing, vol. 12, no. 2,
+pp. 183–196, 2011.
+[129] A. Clauset, C. R. Shalizi, and M. E. . Newman, “Power-law
+distributions in empirical data,” SIAM Review, vol. 51, no. 4, pp.
+661–703, 2009.
+[130] M. E. J. Newman, “Power laws, Pareto distributions and Zipf ’s
+law,” Contemporary Physiscs, vol. 46, no. 5, pp. 323–351, 2005.
+[131] R. Cohen, K. Erez, D. Ben-Avraham, and S. Havlin, “Resilience
+of the Internet to random breakdowns,” Physical Review Letters,
+vol. 85, no. 21, pp. 4626–4628, 2000.
+[132] C. T. Kello, G. D. A. Brown, R. Ferrer-i-Cancho et al., “Scaling
+laws in cognitive sciences,” Trends in Cognitive Sciences, vol. 14,
+no. 5, pp. 223–232, 2010.
+[133] A. S. Morais, H. Olsson, and L. J. Schooler, “Mapping the
+Structure of Semantic Memory,” Cognitive Science, vol. 37, no.
+1, pp. 125–145, 2013.
+[134] A.-L. Barab´asi and R. Albert, “Emergence of scaling in random
+networks,” Science, vol. 286, no. 5439, pp. 509–512, 1999.
+[135] A. P. Christensen, “NetworkToolbox: Methods and measures for
+brain, cognitive, and psychometric network analysis in R,” The
+R Journal, vol. 10, pp. 422–439, 2018.
+[136] A. P. Christensen, “SemNetCleaner: An automated cleaning tool
+for semantic and linguistic data,” package version 1.0.0, 2019,
+https://github.com/AlexChristensen/SemNetCleaner.
+[137] C. S. Q. Siew, “Spreadr, A R package to simulate spreading
+activation in a network,” Behavior Research Methods, pp. 1–20,
+2019.
+[138] M. Rubinov and O. Sporns, “Complex network measures of
+brain connectivity: Uses and interpretations,” NeuroImage, vol.
+52, no. 3, pp. 1059–1069, 2010.
+[139] S. Epskamp, D. Borsboom, and E. I. Fried, “Estimating psycho￾logical networks and their accuracy: A tutorial paper,” Behavior
+Research Methods, vol. 50, no. 1, pp. 195–212, 2018.
+[140] M. R. Quillian, “Word concepts: a theory and simulation of
+some basic semantic capabilities.,” Behavioural Science, vol. 12,
+no. 5, pp. 410–430, 1967.
+[141] M. R. Quillian, “The teachable language comprehender: A
+simulation program and theory of language,” Communications
+of the ACM, vol. 12, no. 8, pp. 459–476, 1969.
+
+[PDF PAGE 22]
+22 Complexity
+[142] A. M. Collins and M. R. Quillian, “Retrieval time from semantic
+memory,” Journal of Verbal Learning and Verbal Behavior, vol. 8,
+no. 2, pp. 240–247, 1969.
+[143] J. R. Anderson, “A spreading activation theory of memory,”
+Journal of Verbal Learning and Verbal Behavior, vol. 22, no. 3,
+pp. 261–295, 1983.
+[144] G. S. Dell, “A Spreading-Activation Theory of Retrieval in
+Sentence Production,” Psychological Review, vol. 93, no. 3, pp.
+283–321, 1986.
+[145] D. A. Balota and R. F. Lorch Jr., “Depth of automatic spreading
+activation: Mediated priming effects in pronunciation but not in
+lexical decision,” Journal of Experimental Psychology: Learning,
+Memory, and Cognition, vol. 12, no. 3, pp. 336–345, 1986.
+[146] N. A. Christakis and J. H. Fowler, “The spread of obesity in a
+large social network over 32 years,” The New England Journal of
+Medicine, vol. 357, no. 4, pp. 370–379, 2007.
+[147] T. W. Valente, L. A. Palinkas, S. Czaja, K. H. Chu, and C. H.
+Brown, “Social network analysis for program implementation,”
+PloS ONE, vol. 10, no. 6, Article ID e0131712, 2015.
+[148] J. T. Abbott, J. L. Austerweil, and T. L. Griffiths, “Random
+walks on semantic networks can resemble optimal foraging,”
+Psychological Review, vol. 122, no. 3, pp. 558–569, 2015.
+[149] D. D. Bourgin, J. T. Abbott, T. L. Griffiths, K. A. Smith, and
+E. Vul, “Empirical evidence for markov chain monte carlo in
+memory search,” in Proceedings of the In Proceedings of the 36th
+Annual Meeting of the Cognitive Science Society, pp. 224–229,
+Boston, MA, USA, 2014.
+[150] M. I. Fathan, E. K. Renfro, J. L. Austerweil, and N. M. Beckage,
+“Do Humans Navigate via Random Walks? Modeling Naviga￾tion in a Semantic Word Game. Cognitive Science Conference,”
+in Proceedings of the 40th Annual Meeting of the Cognitive
+Science Society, T. T. Rogers, M. Rau, X. Zhu, and C. W. Kalish,
+Eds., pp. 366–371, Austin, TX, USA, 2018.
+[151] K. A. Smith, D. E. Huber, and E. Vul, “Multiply-constrained
+semantic search in the Remote Associates Test,” Cognition, vol.
+128, no. 1, pp. 64–75, 2013.
+[152] M. S. Vitevitch, G. Ercal, and B. Adagarla, “Simulating retrieval
+from a highly clustered network: Implications for spoken word
+recognition,” Frontiers in Psychology, vol. 2, Article ID 369, 2011.
+[153] Y. N. Kenett and M. Faust, “A semantic network cartography of
+the creative mind,” Trends in Cognitive Sciences, vol. 23, no. 4,
+pp. 274–276, 2019.
+[154] S. Mednick, “The associative basis of the creative process,”
+Psychological Review, vol. 69, no. 3, pp. 220–232, 1962.
+[155] E. Volle, “Associative and controlled cognition in divergent
+thinking: Theoretical, experimental, neuroimaging evidence,
+and new directions,” in The Cambridge Handbook of the Neuro￾science of Creativity, R. E. Jung and O. Vartanian, Eds., pp. 333–
+360, Cambridge University Press, New York, NY, USA, 2018.
+[156] Y. N. Kenett and J. L. Austerweil, “Examining search processes
+in low and high creative individuals with random walks,” in
+Proceedings of the 38th Annual Meeting of the Cognitive Science
+Society, A. Papafragou D and J. C. Trueswell, Eds., pp. 313–318,
+Cognitive Science Society, Austin, TX, USA, 2016.
+[157] K. Gray, S. Anderson, E. Chen et al., “Forward flow: A
+new measure to quantify free thought and predict creativity,”
+American Psychologist, 2019.
+[158] Y. N. Kenett, “Investigating creativity from a semantic network
+perspective,” in Exploring Transdisciplinarity in Art and Science,
+Z. Kapoula, E. Volle, J. Renoult, and M. Andreatta, Eds., pp. 49–
+75, Springer, 2018.
+[159] T. T. Hills, P. M. Todd, and R. L. Goldstone, “Search in external
+and internal spaces: Evidence for generalized cognitive search
+processes,” Psychological Science, vol. 19, no. 8, pp. 802–808,
+2008.
+[160] T. T. Hills, M. N. Jones, and P. M. Todd, “Optimal foraging in
+semantic memory,” Psychological Review, vol. 119, no. 2, pp. 431–
+440, 2012.
+[161] D. U. Wulff, T. T. Hills, and R. Hertwig, “Worm holes in mem￾ory: Is memory one representation or many?” in Proceedings of
+the 35th Annual Conference of the Cognitive Science Society, pp.
+3817–3822, Cognitive Science Society, 2013.
+[162] T. T. Hills, “Animal foraging and the evolution of goal-directed
+cognition,” Cognitive Science, vol. 30, no. 1, pp. 3–41, 2006.
+[163] N. Beckage, M. Steyvers, and C. Butts, “Route choice in
+individualssemantic network navigation,” in Proceedings of the
+34th Annual Conference of the Cognitive Science Society, N.
+Miyake, D. Peebles, and R. Cooper, Eds., pp. 108–113, Cognitive
+Science Society, Austin, TX, USA, 2012.
+[164] J. M. Kleinberg, “Navigation in a small world,” Nature, vol. 406,
+no. 6798, p. 845, 2000.
+[165] R. West and J. Leskovec, “Human wayfinding in information
+networks,” in Proceedings of the 21st Annual Conference on World
+Wide Web, WWW’12, pp. 619–628, ACM, April 2012.
+[166] R. West, J. Pineau, and D. Precup, “Wikispeedia: An online
+game for inferring semantic distances between concepts,” in
+Proceedings of the 21st International Joint Conference on Artificial
+Intelligence, IJCAI-09, pp. 1598–1603, USA, July 2009.
+[167] W. A. Bousfield and C. H. W. Sedgewick, “An analysis of
+sequences of restricted associative responses,” The Journal of
+General Psychology, vol. 30, no. 2, pp. 149–165, 1944.
+[168] A. K. Romney, D. D. Brewer, and W. H. Batchelder, “Predicting
+clustering from semantic structure,” Psychological Science, vol.
+4, no. 1, pp. 28–34, 1993.
+[169] Y. N. Kenett, D. Wechsler-Kashi, D. Y. Kenett, R. G. Schwartz,
+E. Ben-Jacob, and M. Faust, “Semantic organization in children
+with cochlear implants: Computational analysis of verbal flu￾ency,” Frontiers in Psychology, vol. 4, Article ID 543, pp. 1–11,
+2013.
+[170] D. U. Wulff, T. T. Hills, M. Lachman, and R. Mata, “The aging
+lexicon: Differences in the semantic networks of younger and
+older adults,” in Proceedings of the 38th Annual Meeting of the
+Cognitive Science Society, A. Papafragou D and J. C. Trueswell,
+Eds., pp. 313–318, Austin, TX, USA, 2016.
+[171] Y. N. Kenett, R. E. Beaty, P. J. Silvia, D. Anaki, and M. Faust,
+“Structure and flexibility: Investigating the relation between the
+structure of the mental lexicon, fluid intelligence, and creative
+achievement,” Psychology of Aesthetics, Creativity, and the Arts,
+vol. 10, no. 4, pp. 377–388, 2016.
+[172] K. Borodkin, Y. N. Kenett, M. Faust, and N. Mashal, “When
+pumpkin is closer to onion than to squash: The structure of the
+second language lexicon,” Cognition, vol. 156, pp. 60–70, 2016.
+[173] A. P. Christensen, Y. N. Kenett, K. N. Cotter, R. E. Beaty,
+and P. J. Silvia, “Remotely Close Associations: Openness to
+Experience and Semantic Memory Structure,”European Journal
+of Personality, vol. 32, no. 4, pp. 480–492, 2018.
+[174] A. K. Troyer, M. Moscovitch, and G. Winocur, “Clustering and
+switching as two components of verbal fluency: evidence from
+younger and older healthy adults,” Neuropsychology, vol. 11, no.
+1, pp. 138–146, 1997.
+[175] T. Hills, R. Mata, A. Wilke, and G. Samanez-Larkin, “Explo￾ration and exploitation in memory search across the lifespan,”
+
+[PDF PAGE 23]
+Complexity 23
+in Proceedings of the Annual Meeting of the Cognitive Science
+Society, vol. 33, 2011.
+[176] T. T. Hills and T. Pachur, “Dynamic search and working memory
+in social recall,” Journal of Experimental Psychology: Learning,
+Memory, and Cognition, vol. 38, no. 1, pp. 218–228, 2012.
+[177] J. E. Avery and M. N. Jones, “Comparing models of semantic
+fluency: Do humans forage optimally or walk randomly?” in
+Proceedings of the 40th Annual Meeting of the Cognitive Science
+Society, T. T. Rogers, M. Rau, X. Zhu, and C. W. Kalish, Eds., pp.
+118–123, Austin, TX, USA, 2018.
+[178] N. Unsworth, “Examining the dynamics of strategic search from
+long-term memory,” Journal of Memory and Language, vol. 93,
+pp. 135–153, 2017.
+[179] T. T. Hills, P. M. Todd, and M. N. Jones, “Foraging in Semantic
+Fields: How We Search Through Memory,” Topics in Cognitive
+Science, vol. 7, no. 3, pp. 513–534, 2015.
+[180] M. N. Jones, T. T. Hills, and P. M. Todd, “Hidden processes in
+structural representations: A reply to Abbott, Austerweil, and
+Griffiths (2015),” Psychological Review, vol. 122, no. 3, pp. 570–
+574, 2015.
+[181] A. Nematzadeh, F. Miscevic, and S. Stevenson, “Simple search
+algorithms on semantic networks learned from language use,
+2016,” https://arxiv.org/abs/1602.03265.
+[182] M. N. Jones and D. J. K. Mewhort, “Representing word meaning
+and order information in a composite holographic lexicon,”
+Psychological Review, vol. 114, no. 1, pp. 1–37, 2007.
+[183] Y. N. Kenett and S. L. Thompson-Schill, “Dynamic effects
+of conceptual combination on semantic network structure,”
+in Proceedings of the 39th Annual Meeting of the Cognitive
+Science Society, G. Gunzeimann, A. Howes, T. Tenbrinck, and
+E. Davelaar, Eds., pp. 657–662, Austin, TX, USA, 2017.
+[184] L. Barcel´o-Coblijn, B. Corominas-Murtra, and A. Gomila, “Syn￾tactic trees and small-world networks: Syntactic development
+as a dynamical process,” Adaptive Behavior, vol. 20, no. 6, pp.
+427–442, 2012.
+[185] H. Chen, X. Chen, and H. Liu, “How does language change as
+a lexical network? An investigation based on written Chinese
+word co-occurrence networks,” PLoS ONE, vol. 13, no. 2, Article
+ID e0192545, 2018.
+[186] T. T. Hills, M. Maouene, J. Maouene, A. Sheya, and L. Smith,
+“Longitudinal analysis of early semantic networks: Preferential
+attachment or preferential acquisition?” Psychological Science,
+vol. 20, no. 6, pp. 729–739, 2009.
+[187] L. Fenson, E. Bates, and P. S. Dale, Macarthur-Bates Com￾municative Development Inventories, H. Paul, Ed., Brookes
+Publishing Company, 2007.
+[188] N. Beckage, L. Smith, and T. Hills, “Small worlds and semantic
+network growth in typical and late talkers,” PLoS ONE, vol. 6,
+no. 5, Article ID e19348, 2011.
+[189] N. M. Beckage, A. Aguilar, and E. Colunga, “Modeling lexical
+acquisition through networks,” in Proceedings of the 37th Annual
+Conference of the Cognitive Science Society, Cognitive Science
+Society, Austin, TX, USA, 2015.
+[190] N. M. Beckage and E. Colunga, “Using the words toddlers know
+now to predict the words they will learn next,” in Proceedings
+of the 35th Annual Conference of the Cognitive Science Society,
+Cognitive Science Society, Austin, TX, USA, 2013.
+[191] T. T. Hills, J. Maouene, B. Riordan, and L. B. Smith, “The
+associative structure of language: Contextual diversity in early
+word learning,” Journal of Memory and Language, vol. 63, no. 3,
+pp. 259–273, 2010.
+[192] T. T. Hills and C. S. Q. Siew, “Filling gaps in early word learning,”
+Nature Human Behavior, vol. 2, pp. 662-663, 2018.
+[193] M. T. Carlson, M. Sonderegger, and M. Bane, “How children
+explore the phonological network in child-directed speech: A
+survival analysis of children’s first word productions,” Journal of
+Memory and Language, vol. 75, pp. 159–180, 2014.
+[194] H. L. Storkel, “Developmental differences in the effects of
+phonological, lexical and semantic variables on word learning
+by infants,” Journal of Child Language, vol. 36, no. 2, pp. 291–
+321, 2009.
+[195] T. Engelthaler and T. T. Hills, “Feature Biases in Early Word
+Learning: Network Distinctiveness Predicts Age of Acquisi￾tion,” Cognitive Science, vol. 41, pp. 120–140, 2017.
+[196] A. E. Sizemore, E. A. Karuza, C. Giusti, and D. S. Bassett,
+“Knowledge gaps in the early growth of semantic networks,”
+Nature Human Behaviour, vol. 2, no. 9, pp. 682–692, 2018.
+[197] M. Zortea, B. Menegola, A. Villavicencio, and J. F. D. Salles,
+“Graph analysis of semantic word association among children,
+adults, and the elderly,” Psicologia: Reflexao e Critica, vol. 27, no.
+1, pp. 90–99, 2014.
+[198] M. Karl Healey and M. J. Kahana, “A four-component model of
+age-related memory change,” Psychological Review, vol. 123, no.
+1, pp. 23–69, 2016.
+[199] T. A. Salthouse, “Selective review of cognitive aging,” Journal of
+the International Neuropsychological Society, vol. 16, no. 5, pp.
+754–760, 2010.
+[200] M. Ramscar, C. C. Sun, P. Hendrix, and R. H. Baayen, “The Mis￾measurement of Mind: Life-Span Changes in Paired-Associate￾Learning Scores Reflect the “Cost” of Learning, Not Cognitive
+Decline,” Psychological Science, vol. 28, no. 8, pp. 1171–1179, 2017.
+[201] J. Borge-Holthoefer, Y. Moreno, and A. Arenas, “Modeling
+abnormal priming in Alzheimers patients with a free associa￾tion network,” PloS ONE, vol. 6, no. 8, Article ID e22651, 2011.
+[202] M. Laisney, B. Giffard, S. Belliard, V. de la Sayette, B. Desgranges,
+and F. Eustache, “When the zebra loses its stripes: Semantic
+priming in early Alzheimer’s disease and semantic dementia,”
+Cortex, vol. 47, no. 1, pp. 35–46, 2011.
+[203] M. A. Schilling, “A “small-world” network model of cognitive
+insight,” Creativity Research Journal, vol. 17, no. 2-3, pp. 131–154,
+2005.
+[204] J. C. Zemla, Y. N. Kenett, K.-S. Jun, and J. L. Austerweil,
+“U-INVITE: Estimating individual semantic networks from
+fluency data,” in Proceedings of the 38th Annual Meeting of the
+Cognitive Science Society, A. Papafragou D and J. C. Trueswell,
+Eds., pp. 1907–1912, Austin, TX, USA, 2016.
+[205] S. Moreno and J. Neville, “Network hypothesis testing using
+mixed kronecker product graph models,” in Proceedings of the
+13th IEEE International Conference on Data Mining, ICDM 2013,
+pp. 1163–1168, USA, December 2013.
+[206] G. J. Baxter, S. N. Dorogovtsev, A. V. Goltsev, and J. F. F. Mendes,
+“Bootstrap percolation on complex networks,” Physical Review
+E, vol. 82, no. 1, Article ID 011103, 2010.
+[207] C. S. Q. Siew and M. S. Vitevitch, “The phonographic language
+network: Using network science to investigate the phonological
+and orthographic similarity structure of language,” Journal of
+Experimental Psychology: General, pp. 1–25, 2019.
+[208] J. O. Garcia, A. Ashourvan, S. Muldoon, J. M. Vettel, and D.
+S. Bassett, “Applications of community detection techniques to
+brain graphs: algorithmic considerations and implications for
+neural function,” Proceedings of the IEEE, vol. 106, no. 5, pp.
+846–867, 2018.
+
+[PDF PAGE 24]
+24 Complexity
+[209] Y. N. Kenett, J. D. Medaglia, R. E. Beaty et al., “Driving the brain
+towards creativity and intelligence: A network control theory
+analysis,” Neuropsychologia, vol. 118, pp. 79–90, 2018.
+[210] J. D. Medaglia, “Clarifying cognitive control and the control￾lable connectome,” Wiley Interdisciplinary Reviews: Cognitive
+Science, vol. 10, no. 1, Article ID e1471, 2019.
+[211] E. Tang and D. S. Bassett, “Colloquium: Control of dynamics in
+brain networks,” Reviews of Modern Physics, vol. 90, no. 3, 2018.
+
+[PDF PAGE 25]
+Hindawi
+www.hindawi.com Volume 2018
+Mathematics
+Journal of
+Hindawi
+www.hindawi.com Volume 2018
+Mathematical Problems 
+in Engineering
+Applied Mathematics
+Journal of
+Hindawi
+www.hindawi.com Volume 2018
+Probability and Statistics
+Hindawi
+www.hindawi.com Volume 2018
+Journal of
+Hindawi
+www.hindawi.com Volume 2018
+Mathematical Physics
+Advances in
+Complex Analysis
+Journal of
+Hindawi
+www.hindawi.com Volume 2018
+Optimization
+Journal of
+Hindawi
+www.hindawi.com Volume 2018
+Hindawi
+www.hindawi.com Volume 2018
+Engineering 
+Mathematics
+International Journal of
+Hindawi
+www.hindawi.com Volume 2018
+Operations Research
+Advances in
+Journal of
+Hindawi
+www.hindawi.com Volume 2018
+Function Spaces
+Abstract and 
+Applied Analysis
+Hindawi
+www.hindawi.com Volume 2018
+International 
+Journal of 
+Mathematics and 
+Mathematical 
+Sciences
+Hindawi
+www.hindawi.com Volume 2018
+Hindawi Publishing Corporation 
+http://www.hindawi.com Volume 2013
+Hindawi
+www.hindawi.com
+The Scientific
+World JournalVolume 2018
+Hindawi
+www.hindawi.com Volume 2018
+Numerical Analysis
+Advances in Discrete Dynamics in 
+Nature and Society
+Hindawi
+www.hindawi.com Volume 2018
+Hindawi
+www.hindawi.com
+Dierential Equations
+International Journal of
+Volume 2018
+Hindawi
+www.hindawi.com Volume 2018
+Decision Sciences
+Advances in
+Hindawi
+www.hindawi.com Volume 2018
+Analysis
+International Journal of
+Hindawi
+www.hindawi.com Volume 2018
+Stochastic Analysis
+International Journal of
+Submit your manuscripts at
+www.hindawi.com

@@ -1,0 +1,1167 @@
+[PDF PAGE 1]
+RESEARCH ARTICLE
+Lexical Development in Bilingual Adolescents:
+A Study of Chinese –English Word Association
+Networks
+Ping Zhang and Xin Wang
+School of Foreign Languages, Soochow University, China
+Corresponding author: Xin Wang; Email: wxdanodano@hotmail.com
+(Received 20 August 2025; revised 08 March 2026; accepted 20 April 2026)
+Abstract
+This study examined the development of bilingual lexical networks in adolescence through
+word association task and network analysis. Participants were Chinese–English bilinguals in
+Grade 8 (middle school; aged 13 –14 years) and Grade 11 (high school; aged 16 –17 years).
+Networks were constructed based on word association responses separately for each grade
+and language, and structural properties of networks were computed. Results showed that
+from Grade 8 to Grade 11, the Chinese networks displayed increased within-group
+convergence while maintaining overall structural stability and small-world features. In
+contrast, the English networks expanded in size, with longer average shortest paths, higher
+local clustering, and greater modularity (Q), reflecting rapid growth and restructuring, while
+also exhibiting small-world features. Across grades, L1 networks remained larger and more
+structured than L2 networks, though the gap decreased over time, indicating increasing
+cross-language similarity. These findings provide new insights into bilingual lexical devel-
+opment during the adolescent years.
+Keywords: lexical development; bilingual adolescent; word association; network analysis
+摘要
+本研究通过词汇联想任务与网络分析，考察初二及高二学生双语词汇网络的发
+展。结果显示，随年级增长，汉语网络结构保持稳定，组内趋同性增强；英语网
+络规模扩张，聚类及模块化程度显著提升，反映了二语词汇系统的快速增长与重
+组。两语种网络差距随年级增长缩小，跨语言相似性提高。研究为青少年双语发
+展提供了新视角。
+关键词: 词汇发展; 双语青少年; 词汇联想; 网络分析
+© The Author(s), 2026. Published by Cambridge University Press. This is an Open Access article, distributed under the terms
+of the Creative Commons Attribution licence ( http://creativecommons.org/licenses/by/4.0), which permits unrestricted
+re-use, distribution and reproduction, provided the original article is properly cited.
+Journal of Child Language (2026), 1–25
+doi:10.1017/S0305000926100695
+Cambridge Core terms of use, available at https://www.cambridge.org/core/terms. https://doi.org/10.1017/S0305000926100695
+Downloaded from https://www.cambridge.org/core. Soochow University (Jiangsu Province), on 03 Jun 2026 at 15:30:57, subject to the
+
+[PDF PAGE 2]
+1. Introduction
+Lexical development during adolescence plays a crucial role in shaping not only language
+development but also in contributing to broader academic success (Nippold, 2002).
+Previous discussions and research on adolescents ’ lexicon have focused on aspects of
+its quantity and quality (Berman, 2007), or specific types of lexical knowledge (Shen &
+Crosson, 2023), demonstrating that lexical development is a continuous and dynamic
+process, and that the lexicon undergoes reorganization throughout the adolescent years.
+This period is characterized by the development of more sophisticated and nuanced
+vocabulary, laying a foundation for the complex academic demands encountered in later
+educational stages (Nagy et al., 2012).
+Lexical development during adolescence extends beyond simply acquiring a larger and
+more complex vocabulary; it also involves integrating these words into a highly inter-
+connected lexical system. This developmental process can be effectively explored through
+a network perspective (Meara, 2009). A well-developed lexical network is reflected by a
+larger network size and more connections between word nodes. These networks are
+dense, show stronger clustering of related items, and form distinct subgroups (Steyvers &
+Tenenbaum, 2005). A commonly used method for constructing lexical networks is the
+word association task. By constructing associative networks and employing network
+analysis, researchers compute structural properties of networks that have practical
+implications on lexical access and language production. While distinct developmental
+patterns in word association networks have been identified in first-language populations
+and adult second language learners (Borodkin et al., 2016; De Deyne et al., 2017), the
+potential of this approach to reveal the structural properties of adolescents’ mental lexical
+networks remains underexplored.
+Previous research on lexical development in bilingual adolescent populations also
+remains limited, as studies during the school years have primarily focused on first-
+language speakers (Ricketts et al., 2020; Sun & Nippold, 2012). However, in today ’s
+globalized world, bilingualism is increasingly prevalent in many countries. For example,
+in China, most students begin learning English during their primary school years, leading
+to the intertwined development of their Chinese and English lexicons. This raises
+important questions about potential similarities and differences in the mental lexicon
+network structures across their two languages. Building upon these gaps, the present
+study aims to employ word association tasks and network analysis to investigate the
+developmental trajectories and cross-language differences in the mental lexicon of
+Chinese–English bilingual adolescents.
+1.1. Lexical development in bilingual adolescents
+Lexical development during adolescence, especially in middle and high school, involves
+considerable growth and refinement that builds on the basic vocabulary established in
+early childhood. This period is characterized by expansion in vocabulary breadth,
+reflected in increases in the overall size of the lexicon, as well as development in
+vocabulary depth, reflected in richer and more elaborated knowledge of individual words.
+These changes are largely driven by increased exposure to academic language through
+education and reading activities (Nippold, 2018). Nonetheless, the paths of development
+for first language (L1) and second language (L2) lexicons tend to differ.
+Word association research on L1 speakers has demonstrated different aspects of lexical
+development with increasing age in children and adolescents. For example, Shapiro
+2 Ping Zhang and Xin Wang
+Core terms of use, available at https://www.cambridge.org/core/terms. https://doi.org/10.1017/S0305000926100695
+Downloaded from https://www.cambridge.org/core. Soochow University (Jiangsu Province), on 03 Jun 2026 at 15:30:57, subject to the Cambridge
+
+[PDF PAGE 3]
+(1964) found that school-aged children in Grades 4, 6, and 8 (approximately 9 –14 years)
+produced more responses as they grew older. More recently, Henriksen (2008) reported a
+decline in invalid or unrelated responses among Danish adolescents from Grade 7 to
+Grade 13, suggesting larger vocabulary and greater lexical quality during this stage.
+Previous studies have also identified clear patterns in semantic organization. For example,
+Entwisle et al. ( 1964) documented a syntactic-paradigmatic shift in English-speaking
+children aged 5 to 11 years, with younger participants giving more heterogeneous
+responses (often syntactic, based on sentence sequences) and older ones favouring
+homogeneous responses (paradigmatic, such as synonyms or category coordinates). This
+transition points to increasingly structured semantic networks. Comparable shifts have
+been observed in other groups, including children in Grades 1 through 4 (Palermo, 1971)
+and Persian-speaking children and adolescents from Grade 0 to Grade 12 (approximately
+6–22 years; Namei, 2004). Patterns of semantic convergence – measured as response
+commonality within groups or against adult norms – produced inconsistent findings.
+Zortea and De Salles ( 2012) compared Brazilian Portuguese-speaking children (aged 7 –
+11 years) and adults, noting that children ’s responses exhibited higher forward strength
+(stronger direct links) and lower diversity, implying reliance on a narrower set of
+associations compared to adults ’ more varied lexicons. Henriksen ( 2008) observed
+increasing convergence toward adult norms from Grade 7 to Grade 10 among Danish
+adolescents, followed by a slight decrease by Grade 13, reflecting the complex develop-
+ment of commonality and individuality of the lexicon. In contrast, Cremer et al. ( 2011)
+used Gini ’s concentration index, a measure of the degree to which responses are
+concentrated in a limited number of categories, with higher values indicating greater
+concentration and lower dispersion (Wickens, 1989), to assess Dutch primary school
+children (aged 9 –12 years) and adults, finding higher dispersion in children ’s responses
+across categories while adults concentrated on meaning-related types, contrasting with
+Zortea and De Salles ’s( 2012) observations. Overall, the findings indicate consistent
+trends in L1 lexical development in aspects of vocabulary size and semantic organization,
+but results on convergence are mixed: some evidence points to more shared structures in
+older adolescents, while other studies highlight increased diversity. Moreover, most
+evidence comes from comparisons between children and adults, with limited focus on
+adolescents, leaving the development during this phase underexplored.
+Research on L2 learners ’ word associations has identified certain developmental
+patterns across grade levels and proficiency stages, though inconsistencies also exist.
+For example, contrary to the robust syntagmatic-paradigmatic shift observed in L1
+acquisition, Orita ( 2002) found no evidence of such a shift among Japanese learners of
+English in middle and high school (approximately 13 –17 years), although the overall
+number of responses increased, suggesting growth in L2 vocabulary size. Similarly, Namei
+(2004), in a study of Persian –Swedish bilingual children and adolescents, reported no
+clear developmental shift in L2 Swedish. Instead, with increasing age, phonological
+responses declined, while both syntagmatic and paradigmatic responses increased. Other
+studies have provided evidence of more systematic changes. Li et al. (2022), examining Yi
+students learning Chinese as an L2 (Grade 4, Mean age = 10.45 years; Grade 10, Mean
+age = 17.18 years), found that associations were predominantly meaning-based, followed
+by form-based ones. Importantly, syntagmatic associations developed at a faster pace
+than paradigmatic or encyclopaedic associations from primary to high school, suggesting
+a progression in the organization of the L2 lexicon. Differences in associative convergence
+across age groups have also been documented. Cremer et al. ( 2011) showed that L2
+children in primary school (aged 9 –12 years) generated more dispersed associative
+Journal of Child Language 3
+Core terms of use, available at https://www.cambridge.org/core/terms. https://doi.org/10.1017/S0305000926100695
+Downloaded from https://www.cambridge.org/core. Soochow University (Jiangsu Province), on 03 Jun 2026 at 15:30:57, subject to the Cambridge
+
+[PDF PAGE 4]
+responses compared to L2 adults, a finding consistent with the observation by Zareva
+(2007) that more proficient adult learners tend to produce convergent responses. Related
+insights have been provided by lexical availability tasks, which elicit words within specific
+semantic categories. Jiménez Catalán and Fitzpatrick (2014) reported that Grade 8 Span-
+ish learners of English (aged 13 –14 years) not only produced more words than Grade
+6 (aged 11 –12 years) students but also displayed greater lexical diversity, reflecting
+development in both vocabulary size and range. In a later study, Jiménez-Catalán
+(2023) further showed that Grade 12 learners (Mean age = 17.6 years) with larger
+vocabularies also produced a higher type –token ratio than their peers with smaller
+lexicons. Taken together, research in L2 word association suggests two broad trends.
+First, while the syntagmatic-paradigmatic shift observed in L1 development is not
+consistently replicated in L2 contexts, learners nevertheless show a growing tendency
+towards meaning-based associations over time. Second, the L2 lexicon becomes progres-
+sively more convergent and structured as adolescents advance through grade levels,
+reflecting both growth in vocabulary size and refinement in semantic organization.
+Research on bilingual lexical development has not only examined the trajectories of L1
+and L2 separately but also highlighted cross-language differences in the development.
+Early evidence comes from Verhallen and Schoonen ( 1998), who used an extended word
+definition task with Grade 3 and Grade 5 Turkish –Dutch bilingual children
+(approximately 9 –11 years). They found that children produced more meanings in L2
+than in L1, and that Grade 5 pupils gave more meanings than Grade 3 pupils. Moreover,
+older children provided more taxonomical responses, suggesting a shift towards adult-
+like semantic organization. Namei (2004) offered further evidence from Persian–Swedish
+bilingual children and adolescents spanning Grade 0 to Grade 12 (aged 6 –22 years). The
+study showed that from Grade 6 to Grade 12, cross-language differences in meaning-
+based associations (both paradigmatic and syntagmatic) increased. Importantly, this
+difference favoured the L2 rather than the L1, a pattern also observed by Sheng et al.
+(2006), who reported that Chinese–English bilingual children (aged 5–8 years) produced
+more paradigmatic associations in English than in Chinese. This contrasts with findings
+in bilingual adults: Fitzpatrick and Izura ( 2011) demonstrated that Spanish –English
+bilingual adults produced more meaning- and collocation-based associations in their
+L1 than in their L2, suggesting an L1 advantage in adulthood. Beyond semantic organ-
+ization, studies have also investigated the convergence of associations across languages.
+For example, Henriksen’s( 2008) study revealed a decline in cross-language differences in
+the proportion of canonical associations across grades among Dutch –English bilingual
+adolescents, suggesting that L1 and L2 lexicon converge toward adult-like lexicon and
+gradually resemble each other. Nevertheless, the proportion of canonical associations
+remained higher in L1, indicating that L1 showed stronger convergence, whereas L2
+responses remained more divergent. Thus, it appears that the L1 and L2 lexicons of
+bilingual adolescents develop to be better organized and convergent, but the relative
+advantage of L1 or L2 in these aspects is inconclusive.
+1.2. Bilingual lexical development and word association networks
+Much of the existing research on bilingual lexical development has examined the number,
+types, and convergence of word associations, as well as cross-language differences.
+However, fewer studies have approached the mental lexicons from a holistic perspective,
+treating them as integrated systems and investigating their overall structure (Meara &
+Wolter, 2004). The structural organization of the lexicon is of particular importance, as it
+4 Ping Zhang and Xin Wang
+Core terms of use, available at https://www.cambridge.org/core/terms. https://doi.org/10.1017/S0305000926100695
+Downloaded from https://www.cambridge.org/core. Soochow University (Jiangsu Province), on 03 Jun 2026 at 15:30:57, subject to the Cambridge
+
+[PDF PAGE 5]
+influences lexical retrieval, semantic access, and language production. The network
+perspective, based on graph theory (Kiss, 1968), views words as nodes and associations
+as edges, and offers a means to capture these structural properties of the mental lexicon
+network. Such networks can be constructed using a variety of tasks, including semantic
+fluency, similarity judgments, and word association. From such networks, key structural
+measures can be derived (Steyvers & Tenenbaum, 2005), which allow researchers to
+examine the structural organization of the mental lexicon and its functional consequences,
+as network configuration influences how lexical information is accessed, integrated, and
+produced, providing an important perspective for understanding developmental changes in
+L2 lexical systems.
+The number of nodes (n) and edges (m) provides an estimate of network size, reflecting
+the diversity of lexical knowledge and the overall extent of associative links. Average
+degree (k) reflects how many direct connections each word has on average. In develop-
+mental terms, a higher k suggests that individual words are linked to a larger number of
+other words. This can indicate that vocabulary items are connected through multiple
+associations, which may support more flexible word use and easier retrieval (Wulff et al.,
+2022). Network density (D), in contrast, reflects how many of all possible connections in
+the network are actually present. It captures how tightly connected the vocabulary system
+is overall, rather than how well individual words are connected. Developmentally,
+changes in D may show whether vocabulary growth leads to a more tightly organized
+system or to greater differentiation as new words are added. Average shortest path length
+(ASPL) reflects the average number of steps required to move from one word to another in
+the network. When ASPL is shorter, words can be reached through fewer intermediary
+links, meaning that different parts of the vocabulary are more closely connected overall.
+This has been interpreted as reflecting more efficient global organization of the lexicon
+(Cosgrove et al., 2023; Kenett et al.,2014). Clustering coefficient (CC) reflects the extent to
+which words connected to a given word are also connected to each other. Higher CC
+values indicate that related words tend to form tightly connected groups. Such local
+clustering has been linked to the strengthening of structured semantic groupings within
+the lexicon (Siew, 2019). Increases in CC may indicate that related words are increasingly
+organized into clearer thematic or categorical clusters, supporting more stable associ-
+ations within specific areas of vocabulary. Modularity ( Q) measures the extent to which
+the network can be partitioned into relatively distinct communities or subnetworks.
+Higher Q reflects a stronger division into specialized semantic domains, suggesting
+increasing differentiation and organization of lexical knowledge. Also, highly modular
+networks may reflect greater compartmentalization of knowledge and reduced flexibility
+in cross-domain activation, and these features have been linked to creative performance
+in language use (Campidelli et al., 2026). Finally, the small-world index (S) quantifies the
+balance between local clustering and global efficiency (Humphries & Gurney, 2008).
+Small-world structures combine strong local interconnectedness with relatively short
+global path lengths and are generally considered to reflect efficient and flexible semantic
+systems (Steyvers & Tenenbaum, 2005). Together, these measures allow for a systematic
+assessment of the overall structure and functional efficiency of the mental lexicon and
+provide insights into how lexical organization may develop during adolescence.
+Large-scale lifespan studies of L1 associative networks provide important insights into
+adolescent development. Dubossarsky et al. (2017), analysing word association networks
+from more than 8,000 Dutch participants aged 10 –84, reported that between ages 14 and
+18, network entropy decreased while average degree increased, accompanied by decreases
+in ASPL and CC. Entropy here reflects the dispersion of responses across alternatives,
+Journal of Child Language 5
+Core terms of use, available at https://www.cambridge.org/core/terms. https://doi.org/10.1017/S0305000926100695
+Downloaded from https://www.cambridge.org/core. Soochow University (Jiangsu Province), on 03 Jun 2026 at 15:30:57, subject to the Cambridge
+
+[PDF PAGE 6]
+with lower values indicating more convergent associations. These findings suggest that
+adolescence is not merely a transitional stage between childhood and adulthood but a
+distinct developmental phase characterized by unique structural changes in the lexicon.
+In contrast, L2 lexical network research has focused predominantly on adult learners
+(Borodkin et al., 2016; Li et al., 2021; Zhang & Ma, 2024). Li et al. ( 2021), for example,
+examined English word association networks of Chinese university students and found
+that as vocabulary size increased, CC decreased, average degree increased, and ASPL
+decreased, indicating that network expansion was accompanied by more efficient con-
+nectivity. Similarly, Feng and Liu ( 2023), using semantic fluency tasks with undergradu-
+ate and postgraduate learners of English, observed that more proficient learners’ networks
+had higher average degree and clustering, suggesting denser and better connected lexical
+structures. These findings underscore the influence of vocabulary size and proficiency on
+L2 network properties. However, no comparable studies have examined adolescent L2
+learners, leaving unclear how network structures develop during this period. More
+recently, research has begun to investigate bilingual lexical networks, though with a
+primary focus on cross-language differences rather than developmental patterns. Bor-
+odkin et al. (2016) constructed group-based semantic networks from aggregated semantic
+fluency responses of English –Hebrew adult bilinguals and found that L1 networks
+exhibited longer average shortest paths and higher Q, whereas L2 networks were more
+locally clustered. Both networks, however, displayed small-world properties, reflecting
+structural efficiency. Similarly, Agustín-Llach and Palapanidi (2024) analysed group-level
+networks derived from aggregated responses of Greek –Spanish adult bilinguals and
+reported that L1 networks contained more nodes, edges, and higher average degree,
+while L2 networks showed longer average shortest paths and greater clustering. Although
+these findings confirm structural differences between L1 and L2 networks, they remain
+inconsistent regarding the direction and nature of these differences. Moreover, develop-
+mental evidence for adolescent bilinguals is lacking.
+In summary, the network perspective has yielded valuable insights into understanding L1
+and L2 lexicons among bilinguals as well as cross-language differences in lexical structure.
+Yet, the developmental trajectory of bilingual adolescents’ lexical networks remains unex-
+plored. The present study addresses this gap by focusing on the following questions:
+1. What developmental changes occur in the structural properties of L1 Chinese word
+association networks between Grade 8 students (aged 13 –14 years) and Grade
+11 students (aged 16 –17 years)?
+2. What developmental changes occur in the structural properties of L2 English word
+association networks between Grade 8 students (aged 13 –14 years) and Grade
+11 students (aged 16 –17 years)?
+3. What differences exist in the structural properties of word association networks
+between L1 Chinese and L2 English across Grade 8 students (aged 13–14 years) and
+Grade 11 students (aged 16 –17 years)?
+2. Method
+2.1. Participants
+Initially, 45 middle school students and 50 high school students were recruited from a
+public school in Wuxi, Jiangsu Province, eastern China. One middle school student was
+excluded due to repeated production of identical associative response words during
+testing, and one high school student was excluded for the same reason. Additionally,
+6 Ping Zhang and Xin Wang
+Core terms of use, available at https://www.cambridge.org/core/terms. https://doi.org/10.1017/S0305000926100695
+Downloaded from https://www.cambridge.org/core. Soochow University (Jiangsu Province), on 03 Jun 2026 at 15:30:57, subject to the Cambridge
+
+[PDF PAGE 7]
+five high school students were excluded because more than half of their responses were
+blank. This resulted in a final sample of 88 participants.
+The final sample consisted of two groups: 44 middle school students (Grade 8; aged
+13–14 years, M = 13.21) and 44 high school students (Grade 11; aged 16 –17 years,
+M = 16.18). Recruiting participants from the same school minimized potential confounds
+related to school-level differences. All participants were native speakers of Mandarin
+Chinese and had been learning English as L2 since Grade 3 of primary school.
+To evaluate sample adequacy, a post hoc statistical power analysis was conducted
+based on a medium effect size (0.5), a significance level of .05, and a total sample size of
+88 participants. The analysis yielded an achieved power of 0.913, indicating that the
+sample size was sufficient to detect effects of moderate magnitude in the present analyses.
+2.2. Materials
+The experimental materials consisted of 30 high-frequency English words selected from
+Nation’s( 1990) first 1,000 and 2,000 word lists, along with their corresponding Chinese
+translation equivalents (see Appendix A). High-frequency words were chosen to ensure
+familiarity for both middle school and high school students, facilitating effective production
+of response words in the word association task. Prior research indicates that L2 learners
+exhibit lower completion rates for low-frequency words in such tasks (Higginbotham,
+2010), and high-frequency stimuli are commonly used in bilingual word association studies
+with adolescents (Henriksen, 2008).
+The selected words were controlled for part of speech (nouns, verbs, adjectives), concrete-
+ness (concrete versus abstract), and word length to minimize confounding effects. A t-test
+confirmed a significant difference in concret eness between concrete and abstract words,
+t = 39.55, p < .001. However, an analysis of variance (ANOVA) revealed no significant
+differences in concreteness across parts of speech,F(2, 27) = 0.03, p = .971. Word length did
+not differ significantly between concrete and abstract words,U =9 7 . 5 0 ,z = /C00.63, p = .526,
+nor across parts of speech,H(2) = 1.06, p = .590, as verified by non-parametric tests.
+2.3. Procedure
+The study was conducted at the end of the spring semester in 2025, before the students ’
+summer holiday. The experimental tasks consisted of two word association tasks: one in
+Chinese and one in English. The tasks were administered in collaboration with the English
+teachers of the two classes to ensure smooth implementation. Participants completed the
+tasks using paper-based test booklets distributed in their regular classrooms. Instructions
+were provided by the teachers, who explained that for each cue word, participants should
+write down the first three words that came to mind immediately. They were explicitly
+instructed not to consult dictionaries or revise their responses to ensure spontaneous
+associations. To minimize the potential priming effect of L1 on L2, the English task was
+administered first, followed by the Chinese word association task two weeks later.
+2.4. Analysis
+A total of 88 participants produced 15,840 response words across the 30 cue words in both
+languages. After excluding blank responses, the valid response counts per grade and
+language were as follows: 3,954 Chinese responses and 3,925 English responses for the
+Grade 8 group; 3,948 Chinese responses and 3,957 English responses for the Grade
+Journal of Child Language 7
+Core terms of use, available at https://www.cambridge.org/core/terms. https://doi.org/10.1017/S0305000926100695
+Downloaded from https://www.cambridge.org/core. Soochow University (Jiangsu Province), on 03 Jun 2026 at 15:30:57, subject to the Cambridge
+
+[PDF PAGE 8]
+11 group. To further describe response completeness, the mean number of responses per
+participant was calculated for each group and language. Grade 8 participants produced an
+average of 89.86 responses in Chinese ( SD = 0.51) and 89.21 responses in English
+(SD = 4.45). Grade 11 participants produced an average of 89.73 responses in Chinese
+(SD = 1.33) and 89.96 responses in English ( SD = 0.21). These values indicate that
+participants generally completed nearly all response slots, with only limited variation
+across individuals.
+Response words were then subjected to preliminary cleaning to ensure consistency and
+accuracy. For Chinese responses, processing involved correcting obvious typographical
+errors and standardizing adjectival forms. In Chinese, adjectives frequently include the
+particle de (的) at the end, but forms with and withoutde convey equivalent meanings and
+functions (e.g., yǒuyòng de [有用的, useful] and yǒuyòng [有用, useful] were standard-
+ized to yǒuyòng). For English responses, processing included: (a) correcting evident
+misspellings (e.g., sucess to success), (b) standardizing to American English spelling
+(e.g., recognise to recognize), and (c) converting plural nouns to their singular forms
+(e.g., cats to cat). A total of 654 Chinese responses (8.28% of the 7,902 valid Chinese
+responses) and 330 English responses (4.1 9% of the 7,882 valid English responses)
+underwent such treatment.
+Following preprocessing, group-level networks were constructed separately for each
+grade (Grade 8 and Grade 10) and language (Chinese and English). Word association
+networks can be constructed in three ways: stimulus –response (S-R), stimulus –stimulus
+(S-S), and response –response (R-R). S-R networks require extensive stimulus and
+response word data, making them suitable for large-scale, snowball-style word association
+studies (Li et al., 2021). S-S networks, which connect stimuli based on shared responses,
+face challenges in capturing the full complexity of semantic relationships due to the
+typically limited number of stimuli used. Studies employing this approach, such as De
+Deyne and Storms ( 2008), are relatively scarce, particularly in adolescent populations,
+making direct comparisons with our findings difficult. In this study, we adopted the R-R
+network approach, where response words are connected if they share a common stimulus.
+This method captures co-occurrence patterns in associations, highlighting shared seman-
+tic pathways. For example, when the stimulus river elicits responses water and fish, and
+drink elicits water and juice, then water serves as a mediator linking fish and juice, with
+drink acting as a hub in this graph. R-R networks thus reflect the co-occurrence features of
+associations, offering a robust framework for analysing semantic structures (seeAppendix B
+for a worked example). The construction procedures follow established methodologies in
+semantic network research (Coronges et al., 2007; Zortea et al., 2014).
+To construct R-R networks, duplicate res ponse words under each stimulus were
+removed, retaining unique types and discard ing redundant tokens. Responses produced
+by only one participant – typically considered idiosyncratic – were excluded, ensuring
+the networks reflect collective semantic pa tterns. The networks were built as undirected
+graphs, with response words as nodes and edges weighted by the frequency of
+co-occurrence across stimuli. Table 1 summarizes the definitions and practical inter-
+pretations of structur al properties according to De Deyne and Storms ( 2008)a n d
+Newman ( 2006). These properties were computed using Python ’s NetworkX library
+(Hagberg et al., 2008).
+To assess small-world characteristics, each original network was compared to 100 ran-
+domly generated graphs of equivalent size and density, constructed using an Erdős–Rényi
+model (Erdos & Rényi, 1984), following the approach outlined by Borodkin et al. ( 2016)
+8 Ping Zhang and Xin Wang
+Core terms of use, available at https://www.cambridge.org/core/terms. https://doi.org/10.1017/S0305000926100695
+Downloaded from https://www.cambridge.org/core. Soochow University (Jiangsu Province), on 03 Jun 2026 at 15:30:57, subject to the Cambridge
+
+[PDF PAGE 9]
+and Steyvers and Tenenbaum ( 2005 ). S was calculated using the method proposed
+by Humphries and Gurney ( 2008), which quantifies the balance between clustering
+and path length relative to random netwo rks. Specifically, the CC, ASPL, and S of
+the original networks were compared to tho se of the random graphs using independent
+t-tests to determine significant differences , ensuring robust evalu ation of small-world
+properties.
+To enable statistical comparisons between networks across grades (Grade 8 versus
+Grade 11) and languages (Chinese versus English), we generated 100 connected sub-
+graphs from each original network. Because each group-level lexical network represents a
+single large structure, direct inferential statistical comparisons across networks are not
+feasible. Subgraph sampling allows multiple comparable units to be derived from each
+network, enabling statistical testing while reducing biases associated with differences in
+overall network size. Each subgraph contained 200 nodes and was generated using a
+breadth-first search (BFS) procedure, following bootstrapping approaches used in pre-
+vious lexical network studies (e.g., Borodkin et al.,2016). Prior network sampling research
+has shown that BFS subgraphs containing approximately 10 –30% of the original nodes
+preserve key topological properties (Leskovec & Faloutsos, 2006; Maiya & Berger-Wolf,
+2011), whereas sampling approximately 50% of nodes has been recommended to increase
+representativeness (Cosgrove et al., 2021). Given that the networks in the present study
+contained approximately 350–500 nodes, a fixed subgraph size of 200 nodes was selected
+to fall within recommended sampling ranges and to ensure identical subgraph sizes across
+networks.
+Table 1. Definitions and implication of word association network properties
+Property Definition Implication
+number of nodes ( n) total unique response words
+in the network.
+represents the vocabulary size or diversity of
+associations.
+number of edges ( m) total connections between
+nodes.
+reflects the overall network connectivity.
+average degree ( k) mean number of edges per
+node.
+indicates centrality; higher averages point to
+hubs (e.g., core words) that facilitate
+navigation through the network.
+density (D) proportion of possible edges
+that are present.
+measures compactness; denser networks
+imply tightly interconnected concepts.
+average shortest
+path length ( ASPL)
+mean geodesic distance
+between all pairs of nodes.
+assesses efficiency; shorter paths suggest
+faster semantic retrieval.
+clustering coefficient
+(CC)
+average proportion of a
+node’s neighbours that are
+also connected.
+captures local cohesiveness; high values
+indicate clustered concepts (e.g., thematic
+groups).
+modularity (Q) measure of community
+structure strength.
+highlights partitioned modules (e.g., semantic
+domains); higher modularity suggests
+distinct subnetworks.
+small-world index ( S) ratio of normalized clustering
+to normalized path length.
+small-world networks balance accessibility
+and specialization, reflecting efficient
+semantic systems.
+Journal of Child Language 9
+Core terms of use, available at https://www.cambridge.org/core/terms. https://doi.org/10.1017/S0305000926100695
+Downloaded from https://www.cambridge.org/core. Soochow University (Jiangsu Province), on 03 Jun 2026 at 15:30:57, subject to the Cambridge
+
+[PDF PAGE 10]
+3. Results
+3.1. Research question 1: What developmental changes occur in the structural
+properties of L1 Chinese word association networks between Grade 8 and Grade
+11 students?
+Table 2 presents the structural properties of the Chinese word association networks
+together with the corresponding mean values of equivalent random networks. S is not
+reported for the random networks because it is defined as a ratio comparing the observed
+network to its random baseline and therefore is not applicable to the baseline networks
+themselves. Clearly, the Grade 11 network consisted of fewer nodes (n = 470) compared to
+the Grade 8 network ( n = 480). This reduction in node count suggests that Grade
+11 students produced a smaller variety of unique word types, indicating a higher degree
+of associative commonality. In contrast, Grade 8 students demonstrated more diverse
+associations, leading to a larger number of unique words in their network. Despite having
+fewer nodes, the Grade 11 network had a slightly higher average degree ( k = 22.213) than
+the Grade 8 network ( k = 21.833). This suggests that while Grade 11 students produced
+fewer unique associations overall, the associations they did make were more intercon-
+nected and central within their network.
+To evaluate small-world characteristics, the CC and ASPL of each original network
+were compared to those of 100 randomly generated Erdős–Rényi graphs of equivalent size
+and density. One-sample t-tests were conducted for these comparisons, followed by
+computation of the S as a confirmatory measure. For the Grade 8 network, the original
+ASPL (M = 2.842) was significantly longer than the mean ASPL of random networks
+(M = 2.307, SD = 0.01), t(99) = 548.05, p < .001. The original CC (M = 0.928) was also
+significantly higher than the mean CC of random networks ( M = 0.046, SD = 0.001),
+t(99) = 7225.54, p < .001. These results, combined with an S value of 16.54, indicate small-
+world properties. Similarly, for the Grade 11 network, the original ASPL (M = 2.892)
+exceeded the mean ASPL of random networks ( M = 2.287, SD = 0.01), t(99) = 603.37,
+p < .001. The original CC (M = 0.917) was greater than the mean CC of random networks
+(M = 0.047, SD = 0.001), t(99) = 8009.67, p < .001. With an S value of 15.33, the Grade
+11 network also demonstrated small-world features, though the S value was lower than
+the Grade 8 network.
+Table 2. Structural properties of Chinese word association networks and corresponding random
+networks
+Network property Grade 8 Grade 11
+Random networks
+(Grade 8)
+Random networks
+(Grade 11)
+n 480 470 480 470
+m 5,240 5,220 5,241 5,210
+k 21.833 22.213 21.840 22.173
+D 0.046 0.047 0.046 0.047
+ASPL 2.842 2.892 2.307 2.287
+CC 0.928 0.917 0.046 0.047
+Q 0.750 0.731 0.174 0.172
+S 16.540 15.330 N/A N/A
+10 Ping Zhang and Xin Wang
+Core terms of use, available at https://www.cambridge.org/core/terms. https://doi.org/10.1017/S0305000926100695
+Downloaded from https://www.cambridge.org/core. Soochow University (Jiangsu Province), on 03 Jun 2026 at 15:30:57, subject to the Cambridge
+
+[PDF PAGE 11]
+Independent samples t-tests were performed on 100 connected subgraphs (200 nodes
+each) extracted from each network to compare properties ( D, ASPL, CC, Q) between
+grades. The t-test for D showed a significant difference, t(198) = /C03.60, p < .001, with
+Grade 11 subgraphs exhibiting higher D than Grade 8. No significant difference was
+found for ASPL, t(198) = /C00.47, p = .642, with similar means for Grade 8 and Grade 11.
+For CC, a significant difference emerged, t(198) = 2.40, p = .017, indicating higher CC in
+Grade 8 than Grade 11. Q also differed significantly, t(198) = 2.41, p = .017, with higher
+values in Grade 8 than Grade 11.
+Figures 1 and 2 present the labelled visualizations of the Grade 8 and Grade 11 Chinese
+networks, respectively. In these figures, node size reflects degree, allowing identification of
+central lexical hubs. The Grade 8 network displays two prominent hubs, shuǐ (水, water)
+and rén (人, person), and contains a community that is connected to the main network via
+a single bridging node, indicating a relatively fragile connection between semantic
+domains. In contrast, the Grade 11 network shows rén (人, person) as the dominant
+Figure 1. Visualization of Grade 8 Chinese word association network, including node labels.
+Journal of Child Language 11
+Core terms of use, available at https://www.cambridge.org/core/terms. https://doi.org/10.1017/S0305000926100695
+Downloaded from https://www.cambridge.org/core. Soochow University (Jiangsu Province), on 03 Jun 2026 at 15:30:57, subject to the Cambridge
+
+[PDF PAGE 12]
+central hub, with all communities connected through multiple bridging nodes, suggesting
+increased integration across semantic domains. Both networks contain secondary hubs
+consisting of frequently produced lexical items; however, these hubs differ qualitatively
+across developmental stages. The Grade 8 network includes words such as ji/C22anchí (坚持,
+persistence), nǔlì (努力, effort), wēnnuǎn (温暖, warmth), péngyou (朋友, friend), and
+shēngmìng (生命, life), whereas the Grade 11 network includesshuǐ (水, water), chénggōng
+(成功, success), mùbi/C22ao (目标,g o a l ) ,wùpǐn (物品,i t e m ) ,a n dshíwù (食物,f o o d ) .T h e s e
+patterns suggest developmental shifts in lexical organization and semantic mediation
+during adolescence.
+3.2. Research question 2: What developmental changes occur in the structural
+properties of L2 English word association networks between Grade 8 and Grade
+11 students?
+Table 3 presents the structural properties of the English networks together with the
+corresponding random network benchmarks. The Grade 11 network exhibited a larger
+Figure 2. Visualization of Grade 11 Chinese word association network, including node labels.
+12 Ping Zhang and Xin Wang
+Core terms of use, available at https://www.cambridge.org/core/terms. https://doi.org/10.1017/S0305000926100695
+Downloaded from https://www.cambridge.org/core. Soochow University (Jiangsu Province), on 03 Jun 2026 at 15:30:57, subject to the Cambridge
+
+[PDF PAGE 13]
+number of nodes and edges compared to the Grade 8 network. However, k and D were
+lower in Grade 11, while ASPL, CC, and Q were higher, indicating differences in network
+structure between the two grade levels.
+CC and ASPL of each English network were compared to those of 100 graphs to
+investigate small-world features. For the Grade 8 network, the original ASPL (M = 2.331)
+was significantly longer than the mean ASPL of random networks (M = 2.131, SD = 0.01),
+t(99) = 213.08, p < .001. The original CC (M = 0.868) was significantly higher than the
+mean CC of random networks ( M = 0.065, SD = 0.002), t(99) = 4633.12, p < .001. These
+findings, along with an S value of 12.16, confirm small-world properties, marked by
+elevated local clustering and moderate global path lengths. Likewise, for the Grade
+11 network, the original ASPL (M = 2.656) surpassed the meanASPL of random networks
+(M = 2.240, SD = 0.01), t(99) = 371.35, p < .001. The original CC (M = 0.906) exceeded the
+mean CC of random networks ( M = 0.053, SD = 0.001), t(99) = 5983.05. An S value of
+14.61 further substantiates small-world features. Likewise, independent samples t-tests
+were conducted on 100 connected English subgraphs. A significant difference was observed
+for D, t(198) = 13.64,p < .001, with Grade 8 subgraphs showing higherD than Grade 11. For
+ASPL, a significant difference emerged,t(198) = /C016.89, p < .001, indicating shorter paths
+in Grade 8 compared to Grade 11. The test for CC revealed a significant difference,
+t(198) = /C043.06, p < .001, with lower CC in Grade 8 than Grade 11. Q also differed
+significantly, t(198) = /C034.50, p < .001, showing lower values in Grade 8 than Grade 11.
+Again, network visualizations were generated using the same procedures and layout
+parameters described for the Chinese networks. Nodes represent words, edges represent
+associative links, and node size reflects degree. Figures 3 and 4 present the English word
+association networks for Grade 8 and Grade 11 students, respectively. The Grade
+8 network demonstrates high connectivity with two primary hubs, identified as good
+and nice, alongside several secondary hubs forming localized clusters. The Grade 11 net-
+work also shows high connectivity but displays a more distributed hub structure, with
+good, dream, and people emerging as central nodes. The persistence of good as a central
+hub across grades suggests its stable mediating role in the developing L2 lexicon.
+Although both networks contain central and secondary hubs composed largely of high-
+frequency words, their lexical composition differs across grades. The Grade 8 network
+Table 3. Structural properties of English word association networks and corresponding random
+networks
+Network property Grade 8 Grade 11
+Random networks
+(Grade 8)
+Random networks
+(Grade 11)
+n 368 429 368 429
+m 4,401 4,809 4,406 4,813
+k 23.918 22.420 23.951 22.441
+D 0.065 0.052 0.065 0.052
+ASPL 2.331 2.656 2.131 2.240
+CC 0.868 0.906 0.065 0.053
+Q 0.545 0.693 0.162 0.170
+S 12.160 14.610 N/A N/A
+Journal of Child Language 13
+Core terms of use, available at https://www.cambridge.org/core/terms. https://doi.org/10.1017/S0305000926100695
+Downloaded from https://www.cambridge.org/core. Soochow University (Jiangsu Province), on 03 Jun 2026 at 15:30:57, subject to the Cambridge
+
+[PDF PAGE 14]
+Figure 3. Visualization of Grade 8 English word association network, including node labels.
+Figure 4. Visualization of Grade 11 English word association network, including node labels.
+14 Ping Zhang and Xin Wang
+Core terms of use, available at https://www.cambridge.org/core/terms. https://doi.org/10.1017/S0305000926100695
+Downloaded from https://www.cambridge.org/core. Soochow University (Jiangsu Province), on 03 Jun 2026 at 15:30:57, subject to the Cambridge
+
+[PDF PAGE 15]
+prominently features love, dream, people, water, and special, whereas the Grade 11 net-
+work includes thing, important, love, water, and food. These patterns indicate develop-
+mental shifts in associative organization within the L2 English lexicon.
+3.3. Research question 3: What differences exist in the structural properties of word
+association networks between L1 Chinese and L2 English across Grade 8 and Grade
+11 students?
+To analyse the effects of grade and language on subgraph properties ( D, ASPL, CC, Q),
+two-way nonparametric Scheirer –Ray–Hare tests were conducted in Python. These
+measures were selected as they represent key structural dimensions of lexical networks,
+including connectivity, global efficiency, local clustering, and community structure, and
+have been widely employed in previous lexical network studies (Agustín-Llach & Palapa-
+nidi, 2024; Borodkin et al.,2016; Cosgrove et al.,2021; Fernández-Fontecha & Kenett,2022;
+Li et al., 2021;Z o r t e ae ta l . ,2014). Post hoc comparisons were conducted to investigate
+cross-language differences in each grade.Table 4 presents the descriptive statistics for each
+property by grade and language.
+For D, the Scheirer –Ray–Hare test revealed significant main effects of grade, H
+(1) = 1226.98, p < .001, η2 = 3.08, and language, H(1) = 1281.19, p < .001, η2 = 3.21, with
+no significant interaction, H(1) = /C01120.40, p > .05. The post hoc comparisons showed a
+significant difference in Grade 8, with English higher than Chinese, U = 9705, p < .001,
+r = 0.81, but no significant difference in Grade 11, U = 5086, p = .835, r = 0.02. For ASPL,
+significant main effects were found for grade, H(1) = 1253.34, p < .001, η2 = 3.14, and
+language, H(1) = 1266.28, p < .001, η2 = 3.17, with no significant interaction, H
+(1) = /C01141.54, p > .05. Within-grade comparisons showed a significant difference in
+Grade 8, with Chinese subgraph paths longer than English, U = 249, p < .001, r = 0.82, but
+no significant difference was shown in Grade 11, U = 4540, p = .262, r = 0.08. For CC,
+significant main effects emerged for grade, H(1) = 1220.04, p < .001, η2 = 3.06, and
+language, H(1) = 1444.57, p < .001, η2 = 3.62, with no significant interaction, H
+(1) = /C01165.98, p > .05. Within-grade comparisons confirmed significant differences
+in both grades: in Grade 8, Chinese subgraphs exceeded English, U =0 , p < .001, r = 0.86;
+in Grade 11, Chinese subgraphs were also more clustered than English ones, U = 896,
+p < .001, r = 0.71. Finally, for Q, significant main effects were observed for grade, H
+(1) = 1223.66, p < .001, η2 = 3.07, and language,H(1) = 1398.62, p < .001, η2 = 3.51, with no
+significant interaction, H(1) = /C01151.27, p > .05. Post hoc comparisons confirmed
+significant differences: in Grade 8, Chinese subgraphs were more modular than English
+Table 4. Descriptive statistics for subgraph properties by grade and language ( M and SD)
+Network property
+Grade 8 Grade 11
+Chinese English Chinese English
+D 0.105 (0.004) 0.116 (0.004) 0.107 (0.004) 0.107 (0.005)
+ASPL 2.308 (0.122) 2.063 (0.092) 2.317 (0.157) 2.297 (0.104)
+CC 0.925 (0.013) 0.849 (0.010) 0.921 (0.008) 0.906 (0.009)
+Q 0.692 (0.021) 0.517 (0.027) 0.685 (0.023) 0.654 (0.029)
+Note: Due to the small values of the subgraph properties, values are reported to three decimal places.
+Journal of Child Language 15
+Core terms of use, available at https://www.cambridge.org/core/terms. https://doi.org/10.1017/S0305000926100695
+Downloaded from https://www.cambridge.org/core. Soochow University (Jiangsu Province), on 03 Jun 2026 at 15:30:57, subject to the Cambridge
+
+[PDF PAGE 16]
+subgraphs, U =0 , p < .001, r = 0.86; in Grade 11, Chinese subgraphs also showed higher Q
+than English ones, U = 2124, p < .001, r = 0.50.
+4. Discussion
+The present study examined developmental changes in the structural properties of word
+association networks in L1 Chinese and L2 English among Grade 8 and Grade 11 ado-
+lescents, as well as differences between the two languages across these grades. The findings
+revealed that in L1 Chinese, networks became less modular and less locally clustered from
+Grade 8 to Grade 11. In contrast, L2 English networks showed increased Q and clustering
+over the same period. Cross-language comparisons indicated more clustered, modular
+associative structures and longer paths in Chinese than in English, with such discrepan-
+cies more pronounced in Grade 8 than in Grade 11. These differences suggest that the L1
+lexicon shows a more stabilized and differentiated associative structure, whereas the L2
+lexicon reflects a system that is still developing and undergoing structural reorganization
+during adolescence.
+Our results reveal distinct developmental patterns in the structure of L1 Chinese
+lexical networks from middle to high school, marked by increased degree and decreased Q
+and clustering from Grade 8 to Grade 11. These changes are consistent with prior network
+analyses of monolingual associative structures. For example, Dubossarsky et al. ( 2017)i n
+their lifespan development study of L1 Dutch networks, found that in-degree and out-
+degree increased between ages 14 and 18, aligning with our observation of rising average
+degree in Grade 11. This suggests that during adolescence, not only are new words and
+concepts acquired, but existing ones also form additional connections (Uccelli & Rowe,
+2022), reflecting parallel growth in vocabulary quantity and quality. Dubossarsky et al.
+(2017) also reported declining entropy during this developmental period, which they
+interpreted as reflecting increasing convergence in associative responses. Although
+entropy was not directly examined in the present study, a comparable pattern was
+observed in the distribution of response typ es. Grade 11 participants produced fewer
+unique response types (2,131 versus 2,254 in Grade 8) despite equivalent total numbers
+of responses. For example, to the cue word ji/C22anchí (坚持, persistence), Grade 11 pro-
+duced 15 instances of rúguǒ (如果, if) compared to 10 in Grade 8; for xìnyǎng (信仰,
+faith), 19 instances of ji/C22andìng (坚定, firm) versus 11; and for wēixiào (微笑,s m i l e ) ,
+22 instances of k/C22aixīn (开心, happy) versus 14. These examples suggest that associations
+produced by Grade 11 participants were m ore convergent than those produced by
+Grade 8 participants.
+Similarly, Jeong and Hills ( 2024), analysing English, Dutch, and Spanish associative
+networks, reported declining CC and rising ASPL between ages 16 and 20, with degree
+increasing in English and Spanish–patterns broadly consistent with our findings. Notably,
+while Dubossarsky et al. ( 2017) used S-S networks and Jeong and Hills ( 2024) employed
+S-R networks, both yielded results similar to our R-R approach, suggesting universal
+regularities in adolescent L1 network development: rising average degree and falling
+CC. Our study extends this by documenting a decline in Q from Grade 8 to Grade 11, an
+indicator typically examined in ageing populations, where higher Q reflects diversified,
+individualized structures (Cosgrove et al., 2023). The observed decrease suggests reduced
+semantic partitioning during adolescence, potentially stemming from schooling ’s
+emphasis on shared conceptual frameworks. Literacy activities and classroom instruction
+often prioritize collective knowledge, such as standardized definitions and categorical
+16 Ping Zhang and Xin Wang
+Core terms of use, available at https://www.cambridge.org/core/terms. https://doi.org/10.1017/S0305000926100695
+Downloaded from https://www.cambridge.org/core. Soochow University (Jiangsu Province), on 03 Jun 2026 at 15:30:57, subject to the Cambridge
+
+[PDF PAGE 17]
+hierarchies, which may consolidate associations around common themes while still
+allowing for individual variation in interpretation. This process fosters a balance: students
+acquire more communal understandings that enhance communicative efficiency, yet
+retain linguistic individualism (Nippold, 2007).
+However, our findings diverge from some L1 associative network studies. For instance,
+Zortea et al. ( 2014) compared Portuguese networks in children (ages 8 –12), adults (ages
+17–45), and elders (ages 60–87), finding declining ASPL and rising degree and clustering
+from childhood to adulthood – opposite to our patterns. This discrepancy may arise from
+differing age groups; Zortea et al. (2014) skipped the 12–17 range we examined, and their
+adult network’s larger size (620 nodes, 19,306 edges) versus children ’s (411 nodes, 7,738
+edges) likely biased results toward greater connectivity. Nonetheless, our study revealed
+that both Grade 8 and Grade 11 networks exhibited small-world properties, consistent
+with Zortea et al. ’s( 2014) findings and other research (Morais et al., 2013; Zhang & Ma,
+2024), indicating that human mental lexicons maintain this efficient structure across
+lifespan stages. Our work supplements child-adult comparisons by focusing on adoles-
+cence, a period often overlooked in favour of child –adult–elder contrasts, yet critical for
+qualitative shifts beyond mere vocabulary growth (Berman, 2007).
+From a theoretical perspective, these patterns offer new insights into Tolchinsky and
+Berman’s( 2023) developmental trajectories, which describe ages 13 –19 as transitioning
+from nonconformist to autonomous and sometimes creative language use, characterized
+by divergence from norms and innovative associations. Contrary to expectations, our
+Grade 11 networks had fewer nodes and edges than Grade 8, with lower Q, suggesting
+more common responses and reduced semantic partitioning. This may indicate that
+Grade 11 adolescents remain in a “becoming conventional ” stage, where associations
+stabilize around frequent, shared concepts rather than fully embracing autonomy. This
+evidence extends Tolchinsky and Berman ’s( 2023) developmental trajectories by high-
+lighting blurred boundaries between phases. While they outline distinct shifts – from
+conventionality (ages 6 –12) to autonomy (ages 13 –19) – our data suggest overlap, with
+Grade 11 networks retaining conventional traits amid integration.
+Broader adolescent L1 development research corroborates this convergence. Nippold
+(1988) noted high school students increasingly define words via superordinate relations
+rather than functions, reflecting schooling ’s role in conventionalizing semantics. Super-
+ordinates, learned through education, foster shared knowledge over individual experi-
+ences. Ricketts et al. ( 2020) tracked British students ’ oral vocabulary from Grades 6 –7t o
+8–9, finding reduced within-group variance during this period, indicating convergence.
+However, written and oral development diverge in adolescence, with writing showing
+stronger individualization via divergent thinking and perspective-taking (Berman, 2017).
+Word association tasks, capturing rapid retrieval rather than reflection, may not fully
+reflect this; thus, our results complement rather than contradict, emphasizing the need for
+multifaceted approaches in future adolescent lexical development studies.
+The findings for L2 English reveal an expansion in network size from Grade 8 to Grade
+11, with increases in nodes and edges. This growth indicates that as language exposure
+accumulates, the L2 lexicon enlarges, incorporating more unique associations. Concur-
+rently, the CC rose significantly (from 0.87 to 0.91), and the S increased (from 12.16 to
+14.61), suggesting stronger local connectivity and enhanced overall network efficiency. Q
+also improved (from 0.54 to 0.69), implying greater differentiation into communities
+where intra-community links are denser than inter-community ones. Community detec-
+tion analysis further showed that the Grade 8 network was partitioned into 12 clusters,
+whereas the Grade 11 network formed 11 clusters. Although the later network contains
+Journal of Child Language 17
+Core terms of use, available at https://www.cambridge.org/core/terms. https://doi.org/10.1017/S0305000926100695
+Downloaded from https://www.cambridge.org/core. Soochow University (Jiangsu Province), on 03 Jun 2026 at 15:30:57, subject to the Cambridge
+
+[PDF PAGE 18]
+slightly fewer clusters, the higher Q suggests that words within each cluster are more
+closely connected and less randomly linked to words outside the cluster. In practical
+terms, this may mean that learners at the later stage tend to group related words together
+more consistently. This type of organization may help learners access related vocabulary
+more easily and use words more accurately when understanding or producing language.
+Stronger connections among related words may also help reduce confusion caused by
+loosely related associations and support smoother word access during communication.
+These developments align with Meara and Wolter’s( 2004) framework of vocabulary size
+and organization, which posits that L2 lexicon expansion and structural refinement occur
+synergistically: as vocabulary size grows, the network reorganizes to support more robust
+semantic relations, facilitating lexical processing and retrieval.
+Although investigations of adolescent L2 semantic network development are scarce,
+comparisons with studies contrasting proficiency levels yield largely consistent patterns
+with our findings. For instance, Borodkin et al. ( 2016) used a semantic fluency task to
+construct networks for English –Hebrew bilinguals, distinguishing low- and high-
+proficiency Hebrew learners. They observed higher clustering and longer ASPL in
+advanced learners, mirroring our results where clustering and ASPL increased. The
+extended ASPL likely results from network expansion, as more nodes introduce add-
+itional pathways, potentially increasing retrieval complexity but also enabling richer
+conceptual integration (Steyvers & Tenenbaum, 2005). However, Borodkin et al.
+(2016) did not conduct statistical tests between groups, leaving the significance of these
+differences unconfirmed. Similarly, Feng and Liu ( 2023) compared semantic networks
+from undergraduate and graduate Chinese –English learners via semantic fluency task,
+finding higher clustering in graduates, consistent with our Grade 11 increase. They also
+reported greater average degree in graduates, contrasting our decline (from 23.92 to
+22.42). Average degree reflects the typical number of connections per node, signifying
+associative breadth; a decrease may indicate more focused, selective links rather than
+diffuse ones. This discrepancy may partly reflect differences in node numbers. In
+naturally occurring word association data, networks derived from different participant
+groups often vary in size, and such variation can influence structural metrics including
+average degree and density. Therefore, cross-study comparisons should be interpreted as
+descriptive and explanatory rather than inferential. In the present study, statistical
+inferences were based on size-controlled comparisons, and thus the cross-study obser-
+vations reported here are intended only to provide possible contextual explanations
+rather than to substitute for the inferential results.
+The substantial increase in Q from Grade 8 to Grade 11 highlights enhanced semantic
+compartmentalization, where words form tighter thematic groups. Higher Q supports
+lexical processing by allowing parallel activation within modules, aiding disambiguation
+and context-specific retrieval (Cosgrove et al., 2023). In L2 usage, this may translate to
+improved fluency, as learners navigate specialized domains (e.g., academic versus every-
+day vocabulary) more adeptly. Overall, despite size growth, Grade 11 networks main-
+tained elevated clustering and Q, substantiating the development and optimization of size
+and organization in L2 mental lexicon during adolescent years.
+Comparisons with L1 Chinese networks reveal more pronounced changes in the L2
+English networks. From Grade 8 to Grade 11, Chinese nodes decreased by 10 and edges by
+20, with average degree rising 0.38, ASPL by 0.05, CC falling 0.01, and Q by 0.02. In
+English, nodes rose by 61 and edges by 408, with average degree dropping 1.5, ASPL rising
+0.33, CC increasing 0.04, and Q by 0.15 – nearly every metric showed larger shifts in L2.
+This suggests that L1 networks approach maturity in middle school, entering a plateau
+18 Ping Zhang and Xin Wang
+Core terms of use, available at https://www.cambridge.org/core/terms. https://doi.org/10.1017/S0305000926100695
+Downloaded from https://www.cambridge.org/core. Soochow University (Jiangsu Province), on 03 Jun 2026 at 15:30:57, subject to the Cambridge
+
+[PDF PAGE 19]
+where school-based learning yields incremental refinements rather than substantial
+growth, shifting focus to output proficiency and personalization. Conversely, L2 remains
+in a rapid expansion phase; high school adolescents encounter novel, complex English
+vocabulary through formal instruction and digital exposure to new language materials on
+a daily basis, fostering significant development and reorganization (Laufer & Vaisman,
+2023). This asymmetry highlights the discrepancy in L1 and L2 lexical development
+among bilingual adolescents, especially when L2 input and usage are limited to the
+classroom environment.
+Cross-language analyses revealed persistent yet diminishing differences between L1
+Chinese and L2 English networks across Grade 8 and Grade 11, consistent with the
+patterns revealed in lexical development among younger Chinese –English children
+(Sheng et al., 2011). In both grades, Chinese networks were larger and more structured
+than English ones, though discrepancies were more evident in Grade 8. Specifically, in
+Grade 8, the Chinese network had 112 more nodes and 839 more edges than English, with
+significantly lower density but higher ASPL, CC, and Q. By Grade 11, differences
+narrowed: Chinese had 41 more nodes and 411 more edges, with higher CC and Q, but
+no significant differences in density or ASPL. These patterns suggest that while L1
+networks maintain advantages in size and organization, L2 networks undergo accelerated
+maturation during adolescence, progressively aligning with L1 structures. This narrowing
+gap is also consistent with previous research which found that cross-language differences
+in the production of meaning-based associations as well as canonical associations dwindle
+as adolescents progress towards higher grade levels (Henriksen, 2008; Namei, 2004),
+which substantiate the generalizability of this development feature.
+These findings offer two key insights. First, at each grade level, L1 networks
+outperform L2 in both size and structural pro perties, consistent with prior research
+on bilingual lexical networks. For example, Borodkin et al. ( 2016) found Hebrew L2
+networks less clustered and more dispersed than English L1 networks. Similarly,
+Martinez and Vitevitch ( 2024) reported denser and more structurally diverse networks
+in monolingual English speakers than in Kaqc hikel learners. In their interpretation,
+“creative” language use refers to the ability to pro duce a wider and less predictable range
+of associations, including responses that extend beyond direct or utilitarian relation-
+ships between words. For example, nativ e speakers were more likely to generate
+compound expressions or connect concepts that were not obviously related, whereas
+learners tended to produce more straightfor ward and functionally direct associations.
+These differences suggest that richer l exical networks may support more flexible
+associative behaviour. Supporting this inter pretation, Fernánde z-Fontecha and Kenett
+(2022) argue that semantic networks with stro nger and more varied interconnections
+allow speakers to move more easily between concepts and increase the likelihood of
+producing diverse or less conventional as sociations. From this perspective, more
+structurally interconnected networks ma y enable speakers to access a broader range
+of lexical relationships during language u se. Our results extend these by showing L1
+superiority persists in adolescence, even a s L2 advances. However, some studies report
+L 2s u r p a s s i n gL 1i nc e r t a i np r o p e r t i e s ,s u c ha sl a r g e rs i z eo rh i g h e rC C( A g u s t í n - L l a c h&
+Palapanidi, 2024). Such discrepancies may arise from adult samples with mature L2
+proficiency or methodological variations, like smaller networks from fewer cue words in
+semantic fluency tasks (under 100 nodes) versus our larger word association networks
+(over 300 nodes) in the present study.
+Second, L1 –L2 differences decreased with grade level, evident in narrowing gaps:
+nodes from 112 to 41, edges from 839 to 411, ASPL from 0.51 to 0.23, CC from 0.06 to
+Journal of Child Language 19
+Core terms of use, available at https://www.cambridge.org/core/terms. https://doi.org/10.1017/S0305000926100695
+Downloaded from https://www.cambridge.org/core. Soochow University (Jiangsu Province), on 03 Jun 2026 at 15:30:57, subject to the Cambridge
+
+[PDF PAGE 20]
+0.01, and Q from 0.21 to 0.04. This convergence, achieved despite uniform preprocessing
+– where responses were pooled for cleaning then regrouped – indicates L1 development
+slows in middle to high school, entering a plateau of incremental refinement, while L2
+enters a rapid growth phase fuelled by formal instruction. Adult bilingual studies often
+show enduring L1–L2 gaps, possibly because L2 input during school years is intensive in
+many developed regions of China, with English as a core subject. This differs from
+university-level L2 learners, whose L2 input and practice diminish in quantity. This
+disparity highlights how environmental factors modulate bilingual trajectories, with
+adolescent L2 benefiting from structured learning to bridge initial gaps.
+5. Conclusion
+Adopting word association network analysis, the present study revealed distinct devel-
+opmental patterns in the structure of mental lexicon among Chinese –English bilingual
+adolescents. In L1 Chinese, networks showed reduced clustering and Q from middle to
+high school level, reflecting increased associative convergence. In L2 English, networks
+expanded in size, with higher clustering and Q, indicating structural maturation. Cross-
+language differences narrowed over grade levels, with L1 maintaining advantages in size
+and structure, though L2 showed accelerated growth during this period. Furthermore, in
+both L1 and L2 and in both grade levels, adolescents’ lexical networks all exhibited a clear
+small-world feature.
+Despite these insights, limitations exist. The study did not analyse word association
+response types or convergence, and thus it remains open whether different aspects of
+word association develop simultaneously or not. Additionally, the present study
+adopted an R-R network construction approa ch, which captures associative patterns
+b a s e do nc o - o c c u r r e n c ea c r o s sc u e s .W h i l et h i sm e t h o dp r o v i d e sv a l u a b l ei n s i g h t si n t o
+the productive organization of the lexicon, f uture research may benefit from comparing
+R-R, S-S, and S-R approaches, as these meth ods highlight different aspects of lexical
+structure. Such comparisons would contribute to a more comprehensive understanding
+of bilingual lexical development. Finally, future research could move beyond single-
+round, group-level analyses by employing multiple rounds of word association or
+semantic fluency tasks to construct indivi dual lexical networks. Such longitudinal
+designs would allow researchers to track how lexical networks change within individ-
+uals over time, providing insight into devel opmental trajectories that cannot be cap-
+tured by cross-sectional comparisons alo ne. Individual networks would also make it
+possible to examine variability in rates and p atterns of lexical reorganization, and to
+relate these changes to indivi dual differences in language ex perience, proficiency, and
+other learner-related factors.
+Acknowledgements. We would like to thank Mrs. Huang Xu for her valuable assistance during the initial
+data collection phase of this study.
+Competing interests. The authors declare no competing interests.
+Disclosure of use of AI tools. We declare that the AI tool, Grok3, was used solely for polishing text and
+correcting grammatical errors in the Introduction and Literature review sections of this manuscript. No AI
+tools were used for generating images, data, or original ideas within the manuscript. Grok3 was accessed via
+the platform (https://x.ai/grok) on August 10 –18, 2025. We have no competing interests or potential biases
+arising from the use of Grok3 to declare.
+20 Ping Zhang and Xin Wang
+Core terms of use, available at https://www.cambridge.org/core/terms. https://doi.org/10.1017/S0305000926100695
+Downloaded from https://www.cambridge.org/core. Soochow University (Jiangsu Province), on 03 Jun 2026 at 15:30:57, subject to the Cambridge
+
+[PDF PAGE 21]
+References
+Agustín-Llach, M. P. ,& Palapanidi, K. (2024). Apples, tomatoes, and health: Comparison of structural
+characteristics of the L1 and L2 mental lexicons. Applied PsychoLinguistics , 45(5), 1 –24. https://doi.
+org/10.1017/S0142716424000328
+Berman, R. A. (2007). Developing linguistic knowledge and language use across adolescence. In E. Hoff & M.
+Shatz (Eds.), Blackwell handbook of language development (pp. 347–367). Blackwell Publishing. https://
+doi.org/10.1002/9780470757833.ch17
+Berman, R. A.(2017). Language development and literacy. InEncyclopedia of adolescence(pp. 1–11). Springer.
+Borodkin, K. , Kenett, Y. N. , Faust, M. ,& Mashal, N. (2016). When pumpkin is closer to onion than to
+squash: The structure of the second language lexicon. Cognition, 156,6 0 –70. https://doi.org/10.1016/j.
+cognition.2016.07.014
+Campidelli, L., Domanti, U., Fusi, G., Kenett, Y. N.,& Agnoli, S. (2026). Creativity, the fountain of youth:
+Association between creativity and semantic memory networks across the lifespan. Cognition, 266,
+106318. https://doi.org/10.1016/j.cognition.2025.106318
+Coronges, K. A. , Stacy, A. W. ,& Valente, T. W. (2007). Structural comparison of cognitive associative
+networks in two populations. Journal of Applied Social Psychology , 37(9), 2097 –2129. https://doi.org/
+10.1111/j.1559-1816.2007.00253.x
+Cosgrove, A. L. , Beaty, R. E. , Diaz, M. T. ,& Kenett, Y. N. (2023). Age differences in semantic network
+structure: Acquiring knowledge shapes semantic memory. Psychology and Aging , 38(2), 87–102. https://
+doi.org/10.1037/pag0000721
+Cosgrove, A. L. , Kenett, Y. N. , Beaty, R. E. ,& Diaz, M. T. (2021). Quantifying flexibility in thought: The
+resiliency of semantic networks differs across the lifespan. Cognition, 211, 104631.
+Cremer, M. , Dingshoff, D. , de Beer, M. ,& Schoonen, R. (2011). Do word associations assess word
+knowledge? A comparison of L1 and L2, child and adult word associations. International Journal of
+Bilingualism, 15(2), 187–204. https://doi.org/10.1177/1367006910381189
+De Deyne, S. , Kenett, Y. N. , Anaki, D., Faust, M.,& Navarro, D. (2017). Large-scale network represen-
+tations of semantics in the mental lexicon. In M. N. Jones (Eds.),Big data in cognitive science(pp. 174–202).
+Psychology Press.
+De Deyne, S.,& Storms, G. (2008). Word associations: Network and semantic properties. Behavior Research
+Methods, 40(1), 213–231. https://doi.org/10.3758/BRM.40.1.213
+Dubossarsky, H., De Deyne, S.,& Hills, T. T. (2017). Quantifying the structure of free association networks
+across the life span. Developmental Psychology, 53(8), 1560–1570. https://doi.org/10.1037/dev0000347
+Entwisle, D. R. , Forsyth, D. F. ,& Muuss, R. (1964). The syntactic-paradigmatic shift in children ’s word
+associations. Journal of Verbal Learning and Verbal Behavior, 3(1), 19–29. https://doi.org/10.1016/S0022-
+5371(64)80055-4
+Erdos, P. L. ,& Rényi, A. (1984). On the evolution of random graphs. Transactions of the American
+Mathematical Society, 286, 257–257.
+Feng, X.,& Liu, J. (2023). The developmental trajectories of L2 lexical-semantic networks. Humanities and
+Social Sciences Communications , 10(1). https://doi.org/10.1057/s41599-023-01621-1.
+Fernández-Fontecha, A. ,& Kenett, Y. N. (2022). Examining the relations between semantic memory
+structure and creativity in second language. Thinking Skills and Creativity , 45, 101067. https://doi.org/
+10.1016/j.tsc.2022.101067
+Fitzpatrick, T.,& Izura, C. (2011). Word association in L1 and L2: An exploratory study of response types,
+response times, and interlingual mediation. Studies in Second Language Acquisition , 33(3), 373 –398.
+https://doi.org/10.1017/S0272263111000027
+Hagberg, A. A. , Schult, D. A. ,& Swart, P. J. (2008). Exploring network structure, dynamics, and function
+using NetworkX. In Proceedings of the Python in Science Conference. https://doi.org/10.25080/TCWV9851
+Henriksen, B. (2008). Declarative lexical knowledge. In D. Albrechtsen, K. Haastrup, & B. Henriksen (Eds.),
+Vocabulary and writing in a first and second language: Processes and development (pp. 22–66). Palgrave
+Macmillan. https://doi.org/10.1057/9780230593404
+Higginbotham, G. (2010). Individual learner profiles from word association tests: The effect of word
+frequency. System, 38(3), 379–390. https://doi.org/10.1016/j.system.2010.06.010
+Journal of Child Language 21
+Core terms of use, available at https://www.cambridge.org/core/terms. https://doi.org/10.1017/S0305000926100695
+Downloaded from https://www.cambridge.org/core. Soochow University (Jiangsu Province), on 03 Jun 2026 at 15:30:57, subject to the Cambridge
+
+[PDF PAGE 22]
+Humphries, M. D. ,& Gurney, K. (2008). Network ‘small-world-ness’: A quantitative method for deter-
+mining canonical network equivalence. PLoS One , 3(4), e0002051. https://doi.org/10.1371/journal.
+pone.0002051
+Jeong, D. ,& Hills, T. T. (2024). Age-related diversification and specialization in the mental lexicon:
+Comparing aggregate and individual-level network approaches. Cognitive Science, 48(11), e70008.
+Jiménez Catalán, R. M.,& Fitzpatrick, T. (2014). Frequency profiles of EFL learners ’ lexical availability. In
+R. M. J. Catalán (Eds.), Lexical availability in English and Spanish as a second language (pp. 83 –100).
+Springer. https://doi.org/10.1007/978-94-007-7158-1_6
+Jiménez-Catalán, R. M. (2023). Exploring the productive vocabulary of EFL learners through lexical
+availability. International Journal of TESOL Studies , 5(2), 49–63. https://doi.org/10.58304/ijts.20230205
+Kenett, Y. N. , Anaki, D.,& Faust, M. (2014). Investigating the structure of semantic networks in low and
+high creative persons. Frontiers in Human Neuroscience, 8,4 0 7 .https://doi.org/10.3389/fnhum.2014.00407
+Kiss, G. R. (1968). Words, associations, and networks [article]. Journal of Verbal Learning and Verbal
+Behavior, 7(4), 707–713. https://doi.org/10.1016/S0022-5371(68)80130-6
+Laufer, B. ,& Vaisman, E. E. (2023). Out-of-classroom L2 vocabulary acquisition: The effects of digital
+activities and school vocabulary. The Modern Language Journal, 107(4), 854–872. https://doi.org/10.1111/
+modl.12880
+Leskovec, J.,& Faloutsos, C. (2006). Sampling from large graphs. In Proceedings of the 12th ACM SIGKDD
+international conference on knowledge discovery and data mining, Philadelphia, PA, USA . https://doi.
+org/10.1145/1150402.1150479
+Li, J., Jiang, H., Shang, A.,& Chen, J. (2021). Research on associative learning mechanisms of L2 learners
+based on complex network theory. Computer Assisted Language Learning , 34(5–6), 637–662. https://doi.
+org/10.1080/09588221.2019.1633356
+Li, M., Zhang, L.,& Zhou, Q. (2022). A study on the developmental features of Yi students ’ Chinese mental
+lexicon. Frontiers in Psychology , 13,1 –15. https://doi.org/10.3389/fpsyg.2022.790215
+Maiya, A. S. ,& Berger-Wolf, T. Y. (2011). Benefits of bias: towards better characterization of network
+sampling. In Proceedings of the 17th ACM SIGKDD International conference on Knowledge discovery and
+data mining, San Diego, California, USA . https://doi.org/10.1145/2020408.2020431
+Martinez, A. E. ,& Vitevitch, M. S. (2024). A cognitive network analysis of semantic associates in
+monolingual English speakers and learners of Kaqchikel. Bilingualism: Language and Cognition , 27(5),
+1046–1052. https://doi.org/10.1017/S1366728924000762
+Meara, P. (2009). Connected words: Word associations and second language vocabulary acquisition . John
+Benjamins Publishing Company.
+Meara, P.,& Wolter, B. (2004). V_Links: Beyond vocabulary depth. Angles on the English Speaking World, 4,
+85–96.
+Morais, A. S. , Olsson, H.,& Schooler, L. J. (2013). Mapping the structure of semantic memory. Cognitive
+Science, 37(1), 125–145. https://doi.org/10.1111/cogs.12013
+Nagy, W., Townsend, D., Lesaux, N.,& Schmitt, N. (2012). Words as tools: Learning academic vocabulary
+as language acquisition. Reading Research Quarterly , 47(1), 91–108.
+Namei, S. (2004). Bilingual lexical development: A Persian –Swedish word association study. International
+Journal of Applied Linguistics , 14(3), 363–388. https://doi.org/10.1111/j.1473-4192.2004.00070.x
+Nation, I. S. P. (1990). Teaching and learning vocabulary . Newbury House.
+Newman, M. E. J. (2006). Modularity and community structure in networks. Proceedings of the National
+Academy of Sciences , 103(23), 8577–8582. https://doi.org/10.1073/pnas.0601602103
+Nippold, M. A. (1988). Later language development: Ages nine through nineteen. Little, Brown and Company.
+Nippold, M. A. (2002). Lexical learning in school-age children, adolescents, and adults: A process where
+language and literacy converge. Journal of Child Language , 29(2), 449–488.
+Nippold, M. A. (2007). Later language development: School-age children, adolescents, and young adults .
+PRO-ED.
+Nippold, M. A. (2018). The literate lexicon in adolescents: Monitoring the use and understanding of
+morphologically complex words. Perspectives of the ASHA Special Interest Groups , 3(1), 211 –221.
+https://doi.org/10.1044/persp3.SIG1.211
+Orita, M. (2002). Word associations of Japanese EFL learners and native speakers: Shifts in response type
+distribution and the associative development of individual words. Annual Review of English Language
+Education in Japan , 13, 111–120. https://doi.org/10.20581/arele.13.0_111
+22 Ping Zhang and Xin Wang
+Core terms of use, available at https://www.cambridge.org/core/terms. https://doi.org/10.1017/S0305000926100695
+Downloaded from https://www.cambridge.org/core. Soochow University (Jiangsu Province), on 03 Jun 2026 at 15:30:57, subject to the Cambridge
+
+[PDF PAGE 23]
+Palermo, D. S. (1971). Characteristics of word association responses obtained from children in grades one
+through four. Developmental Psychology, 5(1), 118–123. https://doi.org/10.1037/h0031075
+Ricketts, J. , Lervåg, A. , Dawson, N. , Taylor, L. A. ,& Hulme, C. (2020). Reading and oral vocabulary
+development in early adolescence. Scientific Studies of Reading , 24(5), 380–396.
+Shapiro, S. S. (1964). Word associations and meaningfulness values for grade-school-aged children.
+Psychological Reports, 15(2), 447–455. https://doi.org/10.2466/pr0.1964.15.2.447
+Shen, Y.,& Crosson, A. C. (2023). Chinese adolescents learning to read in English: How do different types of
+morphological awareness contribute to vocabulary knowledge and comprehension? Reading and Writing,
+36(1), 51–76.
+Sheng, L. , Lu, Y. ,& Kan, P. F. (2011). Lexical development in mandarin –English bilingual children.
+Bilingualism: Language and Cognition , 14(4), 579–587.
+Sheng, L. , McGregor, K. K. ,& Marian, V. (2006). Lexical-semantic organization in bilingual children:
+Evidence from a repeated word association task.Journal of Speech, Language, and Hearing Research, 49(3),
+572–587.
+Siew, C. S. Q.(2019). Spreadr: An R package to simulate spreading activation in a network.Behavior Research
+Methods, 51(2), 910–929. https://doi.org/10.3758/s13428-018-1186-5
+Steyvers, M.,& Tenenbaum, J. B. (2005). The large‐scale structure of semantic networks: Statistical analyses
+and a model of semantic growth.Cognitive Science, 29(1), 41–78. https://doi.org/10.1207/s15516709cog2901_3
+Sun, L.,& Nippold, M. (2012). Narrative writing in children and adolescents: Examining the literate lexicon.
+Language, Speech, and Hearing Services in Schools , 43(1), 2–13.
+Tolchinsky, L. ,& Berman, R. A. (2023). Growing into language: Developmental trajectories and neural
+underpinnings. Oxford University Press.
+Uccelli, P.,& Rowe, M. L. (2022). Semantic development: Learning the meanings of words. In J. B. Gleason &
+N. B. Ratner (Eds.), The development of language (pp. 95–132). Plural Publishing.
+Verhallen, M.,& Schoonen, R. (1998). Lexical knowledge in L1 and L2 of third and fifth graders. Applied
+Linguistics, 19(4), 452–470.
+Wickens, T. D. (1989). Multiway contingency tables analysis for the social sciences(1st ed.). Psychology Press.
+https://doi.org/10.4324/9781315807850
+Wulff, D., Hills, T.,& Mata, R. (2022). Structural differences in the semantic networks of younger and older
+adults. Scientific Reports, 12(1), 21459. https://doi.org/10.1038/s41598-022-11698-4
+Zareva, A. (2007). Structure of the second language mental lexicon: How does it compare to native speakers’
+lexical organization?Second Language Research, 23(2), 123–153. https://doi.org/10.1177/0267658307076543
+Zhang, P.,& Ma, Y. (2024). A diachronic comparison of the organizationa pattern and network structure of
+Chinese EFL learners’ word associations.Foreign Language Teaching Theory and Practice, 189(03), 10–18+19.
+Zortea, M.,& De Salles, J. F.(2012). Semantic word association: Comparative data for Brazilian children and
+adults. Psychology & Neuroscience , 5(1), 77–81. https://doi.org/10.3922/j.psns.2012.1.10
+Zortea, M. , Menegola, B. , Villavicencio, A. ,& de Salles, J. F. (2014). Graph analysis of semantic word
+association among children, adults, and the elderly.Psicologia-Reflexao E Critica, 27(1), 90–99. https://doi.
+org/10.1590/s0102-79722014000100011
+Appendix A. Chinese and English cue words used in word association task
+Concreteness/Abstract Word class Chinese cue words English cue words
+concrete noun 厨房 kitchen
+狗 dog
+河流 river
+树 tree
+计算机 computer
+verb 微笑 smile
+攀爬 climb
+喝 drink
+Journal of Child Language 23
+Core terms of use, available at https://www.cambridge.org/core/terms. https://doi.org/10.1017/S0305000926100695
+Downloaded from https://www.cambridge.org/core. Soochow University (Jiangsu Province), on 03 Jun 2026 at 15:30:57, subject to the Cambridge
+
+[PDF PAGE 24]
+Appendix B. Worked example of R-R network construction
+This appendix provides a simplified illustration of how R-R networks were constructed in the present study,
+following procedures described in Coronges et al. ( 2007) and Zortea et al. ( 2014).
+Step 1: Tabulating word association responses
+Assume that participants produce responses to three cue words as shown below:
+(Continued)
+Concreteness/Abstract Word class Chinese cue words English cue words
+扔 throw
+睡 sleep
+adjective 热的 hot
+柔软的 soft
+白色的 white
+老的 old
+干的 dry
+abstract noun 和平 peace
+价值 value
+信念 faith
+爱 love
+尝试 attempt
+verb 假设 suppose
+偏向 prefer
+暗指 imply
+吸引 attract
+实现 realize
+adjective 适当的 proper
+必需的 essential
+复杂的 complex
+特定的 specific
+心智的 mental
+Cue word Responses
+river water, fish, boat
+drink water, juice, cup
+cold water, ice, snow
+24 Ping Zhang and Xin Wang
+Core terms of use, available at https://www.cambridge.org/core/terms. https://doi.org/10.1017/S0305000926100695
+Downloaded from https://www.cambridge.org/core. Soochow University (Jiangsu Province), on 03 Jun 2026 at 15:30:57, subject to the Cambridge
+
+[PDF PAGE 25]
+Step 2: Removing duplicate tokens
+Within each cue, repeated responses are collapsed into unique response types. For example, if multiple
+participants produce water in response to river, it is counted once for network construction but contributes to
+edge weighting across cues.
+Step 3: Defining nodes
+Each unique response word becomes a node in the network. In this example, these nodes include water, fish,
+boat, juice, cup, ice, and snow.
+Step 4: Creating edges based on co-occurrence
+Two response words are connected if they appear under the same cue. For instance:
+ Under river, edges are created between water–fish, water–boat, and fish–boat.
+ Under drink, edges are created between water–juice, water–cup, and juice–cup.
+ Under cold, edges are created between water–ice, water–snow, and ice–snow.
+Step 5: Assigning edge weights
+Edge weight reflects the number of distinct cues under which two responses co-occur. If two responses appear
+together under multiple cues, their connection is strengthened accordingly. Edge weights therefore index
+contextual similarity across cues and indicate how consistently two concepts are co-activated.
+Step 6: Network construction
+The final network is represented as an undirected graph in which:
+ Nodes represent response words
+ Edges represent co-occurrence relationships
+ Edge weights represent co-occurrence frequency across cues
+Cite this article: Zhang, P., & Wang, X. (2026). Lexical Development in Bilingual Adolescents: A Study of
+Chinese–English Word Association Networks. Journal of Child Language 1–25, https://doi.org/10.1017/
+S0305000926100695
+Journal of Child Language 25
+Core terms of use, available at https://www.cambridge.org/core/terms. https://doi.org/10.1017/S0305000926100695
+Downloaded from https://www.cambridge.org/core. Soochow University (Jiangsu Province), on 03 Jun 2026 at 15:30:57, subject to the Cambridge

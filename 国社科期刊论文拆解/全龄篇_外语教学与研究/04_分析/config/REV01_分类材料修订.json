@@ -1,0 +1,14 @@
+{
+  "version": "R05A-20261125-v02",
+  "input_tokens": "03_数据/R05A_反应版本审计_20261125/配对主样本反应位置.csv",
+  "output_dir": "03_数据/R05A_人工分类包_20261125_v02",
+  "evidence_dir": "02_资料索引/REV01_20261125",
+  "b_fraction": 0.2,
+  "seed": 20261125,
+  "strata": ["language", "pair_id"],
+  "allocation": "nearest integer to total 20%, largest remainder proportional allocation over 60 language-cue strata, fixed hash tie-break; independent random sample without replacement within stratum",
+  "type_normalization": "NFKC, outer/internal whitespace formatting, explicit trailing POS annotation, terminal sentence punctuation, casefold; original variants always retained",
+  "no_merge": ["different_cue", "different_language", "inflection", "derivation", "different_spelling", "internal_hyphens", "phrase_content"],
+  "semantic_ambiguity": "If different original variants or contexts require distinct labels, mark needs-split; do not force one semantic interpretation",
+  "classification_basis": "Zhang Ping 2026 MMAF final table 3 and sections 4.1-4.3; do not use table 1 old framework or table 2 provisional 17-category stage"
+}

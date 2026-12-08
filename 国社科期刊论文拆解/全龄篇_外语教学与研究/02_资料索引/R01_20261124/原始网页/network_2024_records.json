@@ -1,0 +1,99 @@
+[
+  {
+    "path": "/fetch/data-v-b752fe54:0/dataList/0",
+    "resName": "分享"
+  },
+  {
+    "path": "/fetch/data-v-b752fe54:0/dataList/1",
+    "id": 1238,
+    "resName": "RSS",
+    "url": ""
+  },
+  {
+    "path": "/fetch/data-v-b752fe54:0/dataList/2",
+    "id": 1237,
+    "resName": "邮件订阅",
+    "url": ""
+  },
+  {
+    "path": "/fetch/data-v-b752fe54:0/dataList/3",
+    "resName": "批量引用"
+  },
+  {
+    "path": "/fetch/data-v-6100e061:0/menuData/1",
+    "id": 15447,
+    "name": "期刊介绍",
+    "fileName": "",
+    "linkType": "topic",
+    "linkValue": "19651"
+  },
+  {
+    "path": "/fetch/data-v-4c31c1c6:0/inforData",
+    "id": 67477737,
+    "resName": "中国学习者英语二语心理词汇网络结构研究",
+    "authors": [
+      "陈士法",
+      "周越",
+      "彭玉乐",
+      "刘洁",
+      "Brent Wolter"
+    ],
+    "publicationName": "外语教学与研究",
+    "year": 2024,
+    "volume": "56",
+    "firstPageNum": 239,
+    "lastPageNum": "250",
+    "doi": "",
+    "summary": "本研究基于中国英语学习者和英语母语者的词汇联想测试数据，利用网络科学技术，从宏观、中观和微观三个层面探索中国学习者英语二语心理词汇网络结构。研究发现有二。1）二语心理词汇网络的平均最短路径和聚集系数与其对应的随机网络参数相比，均存在显著差异。2）二语心理词汇网络与母语心理词汇网络在宏观层面无显著差异，在中观层面存在显著差异，在微观层面存在质的差异：二语心理词汇网络以语义为主，语义-非语义混合联结，母语心理词汇网络以语义联结为主；此外，二语水平只在微观层面影响二语心理词汇网络的内部联结：高水平学习者的语义联结占比高。据此，本文构建了英语二语心理词汇的复杂网络：节点聚集程度较高，结构优化，信息通达速度较快；随着二语水平提高，语义联结不断加强，网络结构会更优化，信息交流更有效。",
+    "contentUrl": "883494",
+    "fileName": null
+  },
+  {
+    "path": "/state/routerListNav/1",
+    "id": 15447,
+    "name": "期刊介绍",
+    "fileName": "",
+    "linkType": "topic",
+    "linkValue": "19651"
+  },
+  {
+    "path": "/state/routerListNav/3/children/0",
+    "id": 14801,
+    "name": "投稿指南",
+    "fileName": "",
+    "linkType": "item",
+    "linkValue": "10155"
+  },
+  {
+    "path": "/state/routerListNav/3/children/3",
+    "id": 14804,
+    "name": "在线投稿",
+    "fileName": "",
+    "linkType": "link",
+    "linkValue": "https://journals.hssonline.cn/"
+  },
+  {
+    "path": "/state/routerListNav2/1",
+    "id": 15447,
+    "name": "期刊介绍",
+    "fileName": "",
+    "linkType": "topic",
+    "linkValue": "19651"
+  },
+  {
+    "path": "/state/routerListNav2/3/children/0",
+    "id": 14801,
+    "name": "投稿指南",
+    "fileName": "",
+    "linkType": "item",
+    "linkValue": "10155"
+  },
+  {
+    "path": "/state/routerListNav2/3/children/3",
+    "id": 14804,
+    "name": "在线投稿",
+    "fileName": "",
+    "linkType": "link",
+    "linkValue": "https://journals.hssonline.cn/"
+  }
+]

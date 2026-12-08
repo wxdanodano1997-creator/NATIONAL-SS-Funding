@@ -1,0 +1,45 @@
+{
+  "version": "sample-provenance-v1-20261125",
+  "status": "sample_provenance_and_dispositions_ready_for_R05A; response_surfaces_not_locked",
+  "source_registry": "02_资料索引/来源清单.json",
+  "supplement_registry": "02_资料索引/R04B_20261125/补充来源登记.json",
+  "mapping": "03_数据/R04B_来源核定_20261125/来源核定映射_待异常处置.csv",
+  "eligibility": "03_数据/R04B_来源核定_20261125/记录纳入与隔离状态_已授权.csv",
+  "approved_restoration": "03_数据/R04B_来源核定_20261125/LS0001_英语原记录恢复_已授权.csv",
+  "complete_paired_people": 233,
+  "paired_slots": 41940,
+  "CN_single_language_records": 237,
+  "EN_single_language_records": 233,
+  "paired_CN_and_EN_each_slots": 20970,
+  "quarantined_EN_records": [
+    "LS0038",
+    "LS0059",
+    "LS0132",
+    "LS0137"
+  ],
+  "group_counts": {
+    "初二": 30,
+    "高二": 28,
+    "大一": 30,
+    "大三": 30,
+    "青年": 28,
+    "中青年": 30,
+    "中年": 30,
+    "老年": 27
+  },
+  "constraints": [
+    "do not use S018 normalized words as automatic MMAF source",
+    "R05A must audit raw surfaces/phrases and preserve context",
+    "extra CN records not automatically included in shared reference graph; R07 locks graph membership",
+    "collection year not requested or required per user instruction",
+    "no claim of independent replication for related publications without source identity evidence"
+  ],
+  "citation_policy": {
+    "user_correction": "Do not infer same teacher dataset or versions from similar counts; user denied that characterization",
+    "exclude_from_manuscript": [
+      "S042 Huang & Zhang",
+      "B07 Huang & Wu"
+    ],
+    "S040_Cognitive_Science": "research_background_only"
+  }
+}

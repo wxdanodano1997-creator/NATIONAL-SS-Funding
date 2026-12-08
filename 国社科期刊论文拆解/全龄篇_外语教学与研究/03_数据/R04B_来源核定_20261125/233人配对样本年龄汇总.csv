@@ -1,0 +1,9 @@
+﻿group,paired_n,age_min,age_max,age_mean,age_sd_sample,age_basis
+初二,30,12.0,15.0,13.2,0.6102571532587293,historical_source_fields; not recalculated from current year
+高二,28,15.0,18.0,16.25,0.7993052538854533,historical_source_fields; not recalculated from current year
+大一,30,17.0,21.0,18.733333333333334,0.8276819867946673,historical_source_fields; not recalculated from current year
+大三,30,20.0,22.0,20.466666666666665,0.6288102248298565,historical_source_fields; not recalculated from current year
+青年,28,30.0,39.0,36.07142857142857,2.2921536279159507,historical_source_fields; not recalculated from current year
+中青年,30,40.0,48.0,42.766666666666666,2.4023455970813385,historical_source_fields; not recalculated from current year
+中年,30,50.0,59.0,54.53333333333333,2.7003618318641127,historical_source_fields; not recalculated from current year
+老年,27,61.0,80.0,65.03703703703704,4.879166712284773,historical_source_fields; not recalculated from current year
