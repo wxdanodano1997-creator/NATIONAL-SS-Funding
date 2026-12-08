@@ -216,6 +216,7 @@ climb,户外,outdoors,攀爬,词典,outdoor|outdoors,0.354,1,
 climb,手,hand,攀爬,词典,hand,0.461,1,
 climb,挑战,challenge,攀爬,词典,challenge,0.406,1,
 climb,摇晃,rock,攀爬,词典,rock,0.215,0,语境中 rock 指岩石，摇晃为动词义
+climb,攀援,climbing,攀爬,词典,climbing,0.254,1,
 climb,攀爬架,fresh air,攀爬,向量最近邻,,0.363,0,
 climb,攀登,climbed,攀爬,词典,climb,0.375,1,
 climb,攀登,climber,攀爬,词典,climb,0.447,0,climber 指攀登者
@@ -229,6 +230,12 @@ climb,梯子,a ladder,攀爬,词典,ladder,0.483,1,
 climb,梯子,ladder,攀爬,词典,ladder,0.483,1,
 climb,游泳,swim,攀爬,词典,swim,0.521,1,
 climb,滑梯,slide,攀爬,词典,slide,0.33,1,
+climb,爬升,ascend,攀爬,词典,ascend,0.287,1,
+climb,爬升,climbed,攀爬,词典,climb,0.337,1,
+climb,爬升,climber,攀爬,词典,climb,0.238,0,climber=攀登者（施事名词）
+climb,爬升,climbing,攀爬,词典,climb,0.332,1,
+climb,爬升,go up,攀爬,词典,go up,0.18,1,
+climb,爬升,rise,攀爬,词典,rise,0.299,1,
 climb,爬架,an action of climbing,攀爬,向量最近邻,,0.453,0,
 climb,爬行,crawl,攀爬,词典,crawl,0.337,1,
 climb,爬行,creep,攀爬,词典,creep,0.107,1,
@@ -327,6 +334,7 @@ complex,环境,circumstances,复杂的,词典,circumstances,0.155,1,
 complex,环境,environment,复杂的,词典,environment,0.492,1,
 complex,社会,society,复杂的,词典,society,0.292,1,
 complex,简单,simple,复杂的,词典,simple,0.471,1,
+complex,繁杂,many,复杂的,词典,many,0.159,0,繁杂=繁多而杂乱，many 非通常译法
 complex,线,connect,复杂的,向量最近邻,,0.291,0,
 complex,解决,solve,复杂的,词典,solve,0.344,1,
 complex,计划,project,复杂的,词典,project,0.341,1,
@@ -468,7 +476,7 @@ dog,狼,wolf,狗,词典,wolf,0.518,1,
 dog,猪,pig,狗,词典,pig,0.503,1,
 dog,猫,cat,狗,词典,cat,0.494,1,
 dog,看门狗,watchdog,狗,词典,watchdog,0.17,1,
-dog,老家,home,狗,向量最近邻,,0.378,?,老家=hometown，home 是否为通常译词存疑
+dog,老家,home,狗,向量最近邻,,0.378,0,老家=hometown；用户裁定 12月8日
 dog,老鼠,mouse,狗,词典,mouse,0.44,1,
 dog,耗子,mouse,狗,词典,mouse,0.249,1,
 dog,虎,tiger,狗,词典,tiger,0.555,1,
@@ -687,6 +695,7 @@ faith,做,hold,信念,词典,hold,0.374,0,做≠hold
 faith,党,party,信念,词典,party,0.45,1,
 faith,共产主义,communism,信念,词典,communism,0.467,1,
 faith,军人,soldier,信念,词典,soldier,0.365,1,
+faith,决心,determination,信念,词典,determination,0.247,1,
 faith,力量,strength,信念,词典,strength,0.493,1,
 faith,勇敢,courage,信念,向量最近邻,,0.496,1,勇敢—courage，词类不同
 faith,勇气,courage,信念,词典,courage,0.427,1,
@@ -832,7 +841,7 @@ imply,含义,meaning,暗指,词典,meaning,0.396,1,
 imply,含意,meaning,暗指,词典,meaning,0.44,1,
 imply,含蓄,contain,暗指,词典,contain,0.168,0,含蓄≠contain
 imply,含蓄,implicit,暗指,词典,implicit,0.294,1,
-imply,含蓄,subtle,暗指,向量最近邻,,0.419,?,含蓄≈implicit／reserved，subtle 是否为通常译词存疑
+imply,含蓄,subtle,暗指,向量最近邻,,0.419,0,含蓄=implicit／reserved；用户裁定 12月8日
 imply,埋藏,hidden,暗指,词典,hidden,0.402,1,
 imply,婉转,indirect,暗指,词典,indirect,-0.022,1,
 imply,字里行间,implied meaning,暗指,词典,implied meaning,-0.099,1,
@@ -887,6 +896,9 @@ imply,猜测,guess,暗指,词典,guess,0.271,1,
 imply,用意,intention,暗指,词典,intention,0.422,1,
 imply,直白,open,暗指,词典,open,,0,直白=straightforward，非 open
 imply,眼神,wink,暗指,词典,wink,0.273,0,眼神≠wink
+imply,示意,hint,暗指,词典,hint,0.255,1,
+imply,示意,indicate,暗指,词典,indicate,0.241,1,
+imply,示意,sign,暗指,向量最近邻,,0.321,0,
 imply,秘密,secret,暗指,词典,secret,0.594,1,
 imply,背叛,betray,暗指,词典,betray,0.489,1,
 imply,背后,behind,暗指,词典,behind,0.263,1,
@@ -952,7 +964,7 @@ kitchen,整洁,tidy,厨房,词典,tidy,0.312,1,
 kitchen,水,water,厨房,词典,water,0.569,1,
 kitchen,汤,soup,厨房,词典,soup,0.377,1,
 kitchen,油,oil,厨房,词典,oil,0.517,1,
-kitchen,油烟,smoke,厨房,向量最近邻,,0.509,?,油烟=cooking fumes，smoke 是否为通常译词存疑
+kitchen,油烟,smoke,厨房,向量最近邻,,0.509,1,厨房语境中 smoke 即油烟；用户裁定 12月8日
 kitchen,洁净,clean,厨房,词典,clean,0.305,1,
 kitchen,洗澡,wash,厨房,向量最近邻,,0.457,0,
 kitchen,温暖,warmth,厨房,向量最近邻,,0.348,1,温暖—warmth
@@ -1265,6 +1277,7 @@ peace,冲突,conflict,和平,词典,conflict,0.422,1,
 peace,友善,friendly,和平,词典,friendly,0.493,1,
 peace,友好,friendly,和平,词典,friendly,0.447,1,
 peace,发展,development,和平,词典,development,0.442,1,
+peace,和乐,harmony,和平,向量最近邻,,0.398,0,
 peace,和好,good,和平,向量最近邻,,0.502,0,
 peace,和气,friendly,和平,词典,friendly,0.157,1,
 peace,和谐,harmony,和平,词典,harmony,0.318,1,
@@ -1488,6 +1501,7 @@ realize,可以了,make it,实现,向量最近邻,,0.471,0,
 realize,困难,difficult,实现,词典,difficult,0.378,1,
 realize,完成,accomplish,实现,词典,accomplish,0.347,1,
 realize,完成,complete,实现,词典,complete,0.467,1,
+realize,实行,implement,实现,词典,implement,0.252,1,
 realize,实践,practice,实现,词典,practice,0.219,1,
 realize,实际,practice,实现,词典,practice,0.136,0,实际=actual，非 practice
 realize,实际,real,实现,词典,real,0.248,1,
@@ -1618,7 +1632,7 @@ river,船,boat,河流,词典,boat,0.556,1,
 river,船,boating,河流,词典,boat,0.3,0,船≠boating
 river,船,ship,河流,词典,ship,0.491,1,
 river,船帆,sail,河流,词典,sail,,1,
-river,蜿蜒,wind,河流,词典,wind,0.15,?,"蜿蜒=wind（蜿蜒），但语境中 wind 也可能指""风"""
+river,蜿蜒,wind,河流,词典,wind,0.15,1,河流语境中 wind=蜿蜒；用户裁定 12月8日
 river,道路,road,河流,词典,road,0.516,1,
 river,长,long,河流,词典,long,0.453,1,
 river,风景,landscape,河流,词典,landscape,0.22,1,
@@ -1910,6 +1924,8 @@ soft,触摸,touch,柔软的,词典,touch,0.402,1,
 soft,语调,language,柔软的,向量最近邻,,0.234,0,
 soft,豆腐,cake,柔软的,向量最近邻,,0.473,0,
 soft,质地,character,柔软的,词典,character,0.039,0,质地=texture，非 character
+soft,软和,gentle,柔软的,词典,gentle,,0,软和=soft（柔软）
+soft,软和,soothing,柔软的,词典,soothing,,0,软和=soft（柔软）
 soft,软弱,weak,柔软的,词典,weak,0.288,1,
 soft,软绵绵,softness,柔软的,词典,soft,0.206,1,
 soft,软绵绵,weak,柔软的,词典,weak,0.183,0,语境（柔软）中软绵绵=soft，非 weak
@@ -1945,7 +1961,6 @@ specific,典型,typical,特定的,词典,typical,0.572,1,
 specific,准确,accurate,特定的,词典,accurate,0.412,1,
 specific,准确,exact,特定的,词典,exact,0.298,1,
 specific,准确,precise,特定的,词典,precise,0.397,1,
-specific,功能,purpose,特定的,向量最近邻,,0.352,0,
 specific,句子,sentence,特定的,词典,sentence,0.399,1,
 specific,名字,word,特定的,向量最近邻,,0.383,0,
 specific,含义,hint,特定的,词典,hint,0.24,0,含义≠hint
@@ -2014,6 +2029,7 @@ specific,话题,topic,特定的,词典,topic,0.282,1,
 specific,通用,specifical,特定的,向量最近邻,,0.347,0,
 specific,针对,targeted,特定的,词典,target,0.332,1,
 specific,限制,requirement,特定的,向量最近邻,,0.476,0,
+specific,需要,demanding,特定的,词典,demand,0.225,0,需要≠demanding
 suppose,不一定,maybe,假设,词典,maybe,0.214,0,不一定=not necessarily，非 maybe
 suppose,也许,maybe,假设,词典,maybe,0.303,1,
 suppose,似乎,that,假设,向量最近邻,,0.493,0,
@@ -2057,6 +2073,7 @@ suppose,想像,envision,假设,词典,envision,0.405,1,
 suppose,想像,imagine,假设,词典,imagine,0.474,1,
 suppose,想象,envision,假设,词典,envision,0.287,1,
 suppose,想象,imagine,假设,词典,imagine,0.375,1,
+suppose,捏造,supposedly,假设,向量最近邻,,0.413,0,
 suppose,推断,deduce,假设,词典,deduce,0.328,1,
 suppose,推断,predict,假设,词典,predict,0.242,0,推断=infer，非 predict
 suppose,推理,deduce,假设,词典,deduce,0.236,1,
@@ -2111,7 +2128,7 @@ throw,包袱,weight,扔,词典,weight,0.219,0,包袱=burden，非 weight
 throw,危险,risk,扔,向量最近邻,,0.351,0,
 throw,坏人,evil,扔,向量最近邻,,0.3,0,
 throw,垃圾,garbage,扔,词典,garbage,0.553,1,
-throw,垃圾,refuse,扔,词典,refuse,0.229,?,"语境（扔）中 refuse 可能为名词""垃圾""或动词""拒绝"""
+throw,垃圾,refuse,扔,词典,refuse,0.229,1,扔的语境中 refuse=垃圾（名词）；用户裁定 12月8日
 throw,垃圾,trash,扔,词典,trash,0.537,1,
 throw,垒球,sport,扔,向量最近邻,,0.317,0,
 throw,废弃,abandon,扔,词典,abandon,0.199,1,
@@ -2216,11 +2233,11 @@ tree,树苗,tree planting,树,向量最近邻,,0.552,0,
 tree,根,root,树,词典,root,0.281,1,
 tree,栽,a plant,树,词典,plant,0.32,0,栽（动词）≠a plant（名词）
 tree,栽,grow,树,词典,grow,0.361,1,
-tree,栽,plant,树,词典,plant,0.32,?,"栽=plant（动词），语境（树）中 plant 可能为名词""植物"""
-tree,桥,river,树,向量最近邻,,0.356,0,
+tree,栽,plant,树,词典,plant,0.32,1,plant a tree；用户裁定 12月8日
 tree,森林,forest,树,词典,forest,0.556,1,
 tree,植物,a plant,树,词典,plant,0.388,1,
 tree,植物,plant,树,词典,plant,0.388,1,
+tree,水,water,树,词典,water,0.569,1,
 tree,沙漠,jungle,树,向量最近邻,,0.372,0,
 tree,泥土,soil,树,词典,soil,0.447,1,
 tree,生命,life,树,词典,life,0.499,1,

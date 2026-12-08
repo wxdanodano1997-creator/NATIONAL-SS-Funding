@@ -170,7 +170,7 @@ river,流动,mobile,0,流动≠mobile
 river,流动性,flowing,0,流动性=mobility，非 flowing
 river,混浊,dirty,0,混浊=turbid，非 dirty
 river,船,boating,0,船≠boating
-river,蜿蜒,wind,?,"蜿蜒=wind（蜿蜒），但语境中 wind 也可能指""风"""
+river,蜿蜒,wind,1,河流语境中 wind=蜿蜒；用户裁定 12月8日
 river,鱼,fishing,0,鱼≠fishing
 sleep,床,bedding,0,床≠bedding
 sleep,梦想,dream,0,"语境（睡）中 dream 为""梦""，梦想为志向义"
@@ -213,7 +213,7 @@ suppose,虚拟,imagine,0,虚拟=virtual，非 imagine
 throw,丢,thrower,0,thrower=投掷者
 throw,书,write,0,书≠write
 throw,包袱,weight,0,包袱=burden，非 weight
-throw,垃圾,refuse,?,"语境（扔）中 refuse 可能为名词""垃圾""或动词""拒绝"""
+throw,垃圾,refuse,1,扔的语境中 refuse=垃圾（名词）；用户裁定 12月8日
 throw,投,thrower,0,thrower=投掷者
 throw,投掷,flip,0,投掷≠flip
 throw,投掷,thrower,0,thrower=投掷者
@@ -226,7 +226,7 @@ tree,多,how,0,多≠how
 tree,木,treed,0,木≠treed
 tree,树木,treed,0,树木≠treed
 tree,栽,a plant,0,栽（动词）≠a plant（名词）
-tree,栽,plant,?,"栽=plant（动词），语境（树）中 plant 可能为名词""植物"""
+tree,栽,plant,1,plant a tree；用户裁定 12月8日
 value,东西,person,0,东西≠person
 value,值钱,expensive,0,值钱=valuable，非 expensive
 value,有意义,important,0,有意义=meaningful，非 important
@@ -258,7 +258,7 @@ computer,科技,technology,1,科技—technology
 computer,计算,computation,1,计算—computation
 dog,朋友,man’s friends,1,朋友—man's friends，中心词 friend
 dog,犬,an animal dog,1,犬—dog
-dog,老家,home,?,老家=hometown，home 是否为通常译词存疑
+dog,老家,home,0,老家=hometown；用户裁定 12月8日
 drink,果汁,juice,1,果汁—juice
 drink,渴,thirst,1,渴—thirst
 drink,牛奶,milk,1,牛奶—milk
@@ -284,12 +284,12 @@ hot,夏天,summer season,1,夏天—summer season
 hot,大太阳,sun,1,大太阳—sun
 hot,岩浆,lava,1,岩浆—lava
 imply,不好,bad,1,不好—bad
-imply,含蓄,subtle,?,含蓄≈implicit／reserved，subtle 是否为通常译词存疑
+imply,含蓄,subtle,0,含蓄=implicit／reserved；用户裁定 12月8日
 imply,想法,idea,1,想法—idea
 imply,深层含义,deep meaning,1,深层含义—deep meaning
 imply,表达,expression,1,表达—expression
 imply,需要理解,need understanding,1,需要理解—need understanding
-kitchen,油烟,smoke,?,油烟=cooking fumes，smoke 是否为通常译词存疑
+kitchen,油烟,smoke,1,厨房语境中 smoke 即油烟；用户裁定 12月8日
 kitchen,温暖,warmth,1,温暖—warmth
 kitchen,炊具,utensil,1,炊具—utensil（厨房语境）
 kitchen,炒菜,stir fried dish,1,炒菜—stir fried dish
@@ -381,3 +381,8 @@ white,无色,colourless,1,无色—colourless
 white,浴巾,towel,1,浴巾—towel
 white,空白,blank,1,空白—blank
 white,色彩,a color,1,色彩—a color
+climb,爬升,climber,0,climber=攀登者（施事名词）
+complex,繁杂,many,0,繁杂=繁多而杂乱，many 非通常译法
+soft,软和,gentle,0,软和=soft（柔软）
+soft,软和,soothing,0,软和=soft（柔软）
+specific,需要,demanding,0,需要≠demanding

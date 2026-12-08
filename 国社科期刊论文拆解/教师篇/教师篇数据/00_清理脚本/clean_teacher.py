@@ -17,7 +17,9 @@ RAW = os.path.join(ROOT, '国社科结项报告核心数据', '01_原始与预�
 SHEETS = ['30-40', '41-50', '51-60', '61-70']
 GROUP = {'30-40': '青年', '41-50': '中青年', '51-60': '中年', '61-70': '老年'}
 GROUP_FIX = {'P23': '中青年', 'P31': '青年'}          # 结项预处理（07）按年龄段调整的两人
-EXCLUDE = {'P12': '英语反应与P17完全相同（重复录入），汉英数据一并剔除'}
+# 汉、英答卷按行号对应，但经核查并非同一人（见 教师篇分析/09_汉英配对核查.py），剔除只针对出问题的那份答卷
+EXCLUDE = {'P12': '英语反应与P17完全相同（重复录入），剔除英语答卷；汉语答卷保留'}
+EXCLUDE_LANG = {'P12': '英语'}
 VOICE = {'P69', 'P72', 'P91', 'P107'}                # 汉语反应大量以“。”结尾，疑似语音输入
 CUE_PAIRS = [('计算机','computer','n.'),('睡','sleep','v.'),('特定的','specific','adj.'),('爱','love','n.'),('老的','old','adj.'),
     ('暗指','imply','v.'),('厨房','kitchen','n.'),('吸引','attract','v.'),('适当的','proper','adj.'),('树','tree','n.'),('干的','dry','adj.'),
@@ -75,7 +77,7 @@ for s, df in en_f:
                    '开始学英语阶段': df.iat[i, 7], '留学经历': '是' if ab.startswith('是') else '否'})
 bg = pd.DataFrame(bg)
 bg.insert(2, '组别', bg['原始表组别'].map(GROUP)); bg['组别'] = [GROUP_FIX.get(p, g) for p, g in zip(bg['被试编号'], bg['组别'])]
-bg['纳入分析'] = ['否' if p in EXCLUDE else '是' for p in bg['被试编号']]
+bg['纳入分析'] = [('仅' + ('汉语' if EXCLUDE_LANG[p] == '英语' else '英语')) if p in EXCLUDE_LANG else ('否' if p in EXCLUDE else '是') for p in bg['被试编号']]
 bg['备注'] = [EXCLUDE.get(p, '') + ('；' if p in EXCLUDE and p in VOICE else '') + ('汉语疑似语音输入' if p in VOICE else '') for p in bg['被试编号']]
 
 # ---------- 校对表 ----------
@@ -164,7 +166,8 @@ k = cl[cl['反应状态'] == '有效'].groupby(['被试编号', '语言', '刺�
 dup = k.transform(lambda s: s.duplicated(keep='first'))
 cl['同题重复'] = '否'; cl.loc[dup[dup].index, '同题重复'] = '是'
 cl['疑似语音输入被试'] = ['是' if (p in VOICE and l == '汉语') else '否' for p, l in zip(cl['被试编号'], cl['语言'])]
-analysis = cl[~cl['被试编号'].isin(EXCLUDE)].copy()
+drop = [(p in EXCLUDE and (p not in EXCLUDE_LANG or EXCLUDE_LANG[p] == l)) for p, l in zip(cl['被试编号'], cl['语言'])]
+analysis = cl[~pd.Series(drop, index=cl.index)].copy()
 order = ['被试编号', '组别', '年龄', '语言', '刺激词_汉', '刺激词_英', '反应位置', '原始反应', '清理后反应', '反应状态', '短语型反应', '同题重复', '所用规则', '待人工判定', '疑似语音输入被试']
 analysis = analysis[order].sort_values(['语言', '被试编号', '刺激词_英', '反应位置'], key=lambda c: c.str.extract(r'(\d+)')[0].astype(float) if c.name == '被试编号' else c).reset_index(drop=True)
 

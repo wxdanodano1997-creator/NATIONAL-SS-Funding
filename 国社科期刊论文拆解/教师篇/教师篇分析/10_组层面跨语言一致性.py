@@ -33,10 +33,12 @@ def sheet_group(pid):
 
 def prepare():
     d, vec = load_data()
+    # 两种语言各自的被试（汉语 117 人、英语 116 人：英语 P12 为重复录入已剔除）；不在该语言中的被试组别记为 -1
     persons = sorted(d['被试编号'].unique(), key=lambda s: int(s[1:])); P = len(persons); pix = {p: i for i, p in enumerate(persons)}
-    gz = np.array([GROUPS.index(sheet_group(p)) for p in persons])
+    zset = set(d.loc[d['语言'] == '汉语', '被试编号'])
+    gz = np.array([GROUPS.index(sheet_group(p)) if p in zset else -1 for p in persons])
     ge_map = d[d['语言'] == '英语'].drop_duplicates('被试编号').set_index('被试编号')['组别']
-    ge = np.array([GROUPS.index(ge_map[p]) for p in persons])
+    ge = np.array([GROUPS.index(ge_map[p]) if p in ge_map.index else -1 for p in persons])
     tab = pd.read_csv(os.path.join(HERE, '资源', '译词判定表.csv'), dtype=str)
     tab = tab[tab['判定'] == '1']
     pos = pd.read_csv(os.path.join(HERE, '..', '教师篇数据', '02_刺激词对照表.csv')).set_index('刺激词_英')['词性'].map(POS)
@@ -61,6 +63,10 @@ def prepare():
             if ('英语', w) in vec: Ve[pix[p]] += vec[('英语', w)]; Ne[pix[p]] += 1
         data.append(dict(cue=c, Cz=Cz, Ce=Ce, Mz=Mz, Me=Me, M=M, Vz=Vz, Nz=Nz, Ve=Ve, Ne=Ne))
     return persons, gz, ge, cues, np.array([pos[c] for c in cues]), data
+
+def shuffle(labels, rng):
+    """只在该语言的被试之间打乱组别标签（保持各组人数）。"""
+    out = labels.copy(); m = labels >= 0; out[m] = rng.permutation(labels[m]); return out
 
 def draw_members(labels, rng, n_draw):
     """每次抽样：每组随机抽 SUB 人。返回 (n_draw, 4, P) 的 0/1 矩阵。"""
@@ -115,7 +121,7 @@ def pooled_sd(v, pos, ks):
 def main():
     t0 = time.time(); rng = np.random.default_rng(SEED)
     persons, gz, ge, cues, pos, data = prepare()
-    print('各组人数 汉语', np.bincount(gz).tolist(), '英语', np.bincount(ge).tolist())
+    print('各组人数 汉语', np.bincount(gz[gz >= 0]).tolist(), '英语', np.bincount(ge[ge >= 0]).tolist())
     obs = compute(gz, ge, data, rng, K)
     # 指标表
     rows = []
@@ -130,7 +136,7 @@ def main():
     # 置换：组别标签（每种语言内各自打乱，保持各组人数）
     null_age = {n: np.zeros((N_PERM, 3)) for n in obs}
     for b in range(N_PERM):
-        res = compute(rng.permutation(gz), rng.permutation(ge), data, rng, K)
+        res = compute(shuffle(gz, rng), shuffle(ge, rng), data, rng, K)
         for n in obs: null_age[n][b] = age_stats(res[n][2])
         if (b + 1) % 1000 == 0: print(f'  组别置换 {b + 1}/{N_PERM}，{time.time() - t0:.0f} 秒', flush=True)
     # 置换：词类标签

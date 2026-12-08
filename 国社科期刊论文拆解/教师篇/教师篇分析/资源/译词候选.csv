@@ -216,6 +216,7 @@ climb,攀爬,户外,outdoors,词典,outdoor|outdoors,0.354
 climb,攀爬,手,hand,词典,hand,0.461
 climb,攀爬,挑战,challenge,词典,challenge,0.406
 climb,攀爬,摇晃,rock,词典,rock,0.215
+climb,攀爬,攀援,climbing,词典,climbing,0.254
 climb,攀爬,攀爬架,fresh air,向量最近邻,,0.363
 climb,攀爬,攀登,climbed,词典,climb,0.375
 climb,攀爬,攀登,climber,词典,climb,0.447
@@ -229,6 +230,12 @@ climb,攀爬,梯子,a ladder,词典,ladder,0.483
 climb,攀爬,梯子,ladder,词典,ladder,0.483
 climb,攀爬,游泳,swim,词典,swim,0.521
 climb,攀爬,滑梯,slide,词典,slide,0.33
+climb,攀爬,爬升,ascend,词典,ascend,0.287
+climb,攀爬,爬升,climbed,词典,climb,0.337
+climb,攀爬,爬升,climber,词典,climb,0.238
+climb,攀爬,爬升,climbing,词典,climb,0.332
+climb,攀爬,爬升,go up,词典,go up,0.18
+climb,攀爬,爬升,rise,词典,rise,0.299
 climb,攀爬,爬架,an action of climbing,向量最近邻,,0.453
 climb,攀爬,爬行,crawl,词典,crawl,0.337
 climb,攀爬,爬行,creep,词典,creep,0.107
@@ -327,6 +334,7 @@ complex,复杂的,环境,circumstances,词典,circumstances,0.155
 complex,复杂的,环境,environment,词典,environment,0.492
 complex,复杂的,社会,society,词典,society,0.292
 complex,复杂的,简单,simple,词典,simple,0.471
+complex,复杂的,繁杂,many,词典,many,0.159
 complex,复杂的,线,connect,向量最近邻,,0.291
 complex,复杂的,解决,solve,词典,solve,0.344
 complex,复杂的,计划,project,词典,project,0.341
@@ -687,6 +695,7 @@ faith,信念,做,hold,词典,hold,0.374
 faith,信念,党,party,词典,party,0.45
 faith,信念,共产主义,communism,词典,communism,0.467
 faith,信念,军人,soldier,词典,soldier,0.365
+faith,信念,决心,determination,词典,determination,0.247
 faith,信念,力量,strength,词典,strength,0.493
 faith,信念,勇敢,courage,向量最近邻,,0.496
 faith,信念,勇气,courage,词典,courage,0.427
@@ -887,6 +896,9 @@ imply,暗指,猜测,guess,词典,guess,0.271
 imply,暗指,用意,intention,词典,intention,0.422
 imply,暗指,直白,open,词典,open,
 imply,暗指,眼神,wink,词典,wink,0.273
+imply,暗指,示意,hint,词典,hint,0.255
+imply,暗指,示意,indicate,词典,indicate,0.241
+imply,暗指,示意,sign,向量最近邻,,0.321
 imply,暗指,秘密,secret,词典,secret,0.594
 imply,暗指,背叛,betray,词典,betray,0.489
 imply,暗指,背后,behind,词典,behind,0.263
@@ -1265,6 +1277,7 @@ peace,和平,冲突,conflict,词典,conflict,0.422
 peace,和平,友善,friendly,词典,friendly,0.493
 peace,和平,友好,friendly,词典,friendly,0.447
 peace,和平,发展,development,词典,development,0.442
+peace,和平,和乐,harmony,向量最近邻,,0.398
 peace,和平,和好,good,向量最近邻,,0.502
 peace,和平,和气,friendly,词典,friendly,0.157
 peace,和平,和谐,harmony,词典,harmony,0.318
@@ -1488,6 +1501,7 @@ realize,实现,可以了,make it,向量最近邻,,0.471
 realize,实现,困难,difficult,词典,difficult,0.378
 realize,实现,完成,accomplish,词典,accomplish,0.347
 realize,实现,完成,complete,词典,complete,0.467
+realize,实现,实行,implement,词典,implement,0.252
 realize,实现,实践,practice,词典,practice,0.219
 realize,实现,实际,practice,词典,practice,0.136
 realize,实现,实际,real,词典,real,0.248
@@ -1910,6 +1924,8 @@ soft,柔软的,触摸,touch,词典,touch,0.402
 soft,柔软的,语调,language,向量最近邻,,0.234
 soft,柔软的,豆腐,cake,向量最近邻,,0.473
 soft,柔软的,质地,character,词典,character,0.039
+soft,柔软的,软和,gentle,词典,gentle,
+soft,柔软的,软和,soothing,词典,soothing,
 soft,柔软的,软弱,weak,词典,weak,0.288
 soft,柔软的,软绵绵,softness,词典,soft,0.206
 soft,柔软的,软绵绵,weak,词典,weak,0.183
@@ -1945,7 +1961,6 @@ specific,特定的,典型,typical,词典,typical,0.572
 specific,特定的,准确,accurate,词典,accurate,0.412
 specific,特定的,准确,exact,词典,exact,0.298
 specific,特定的,准确,precise,词典,precise,0.397
-specific,特定的,功能,purpose,向量最近邻,,0.352
 specific,特定的,句子,sentence,词典,sentence,0.399
 specific,特定的,名字,word,向量最近邻,,0.383
 specific,特定的,含义,hint,词典,hint,0.24
@@ -2014,6 +2029,7 @@ specific,特定的,话题,topic,词典,topic,0.282
 specific,特定的,通用,specifical,向量最近邻,,0.347
 specific,特定的,针对,targeted,词典,target,0.332
 specific,特定的,限制,requirement,向量最近邻,,0.476
+specific,特定的,需要,demanding,词典,demand,0.225
 suppose,假设,不一定,maybe,词典,maybe,0.214
 suppose,假设,也许,maybe,词典,maybe,0.303
 suppose,假设,似乎,that,向量最近邻,,0.493
@@ -2057,6 +2073,7 @@ suppose,假设,想像,envision,词典,envision,0.405
 suppose,假设,想像,imagine,词典,imagine,0.474
 suppose,假设,想象,envision,词典,envision,0.287
 suppose,假设,想象,imagine,词典,imagine,0.375
+suppose,假设,捏造,supposedly,向量最近邻,,0.413
 suppose,假设,推断,deduce,词典,deduce,0.328
 suppose,假设,推断,predict,词典,predict,0.242
 suppose,假设,推理,deduce,词典,deduce,0.236
@@ -2217,10 +2234,10 @@ tree,树,根,root,词典,root,0.281
 tree,树,栽,a plant,词典,plant,0.32
 tree,树,栽,grow,词典,grow,0.361
 tree,树,栽,plant,词典,plant,0.32
-tree,树,桥,river,向量最近邻,,0.356
 tree,树,森林,forest,词典,forest,0.556
 tree,树,植物,a plant,词典,plant,0.388
 tree,树,植物,plant,词典,plant,0.388
+tree,树,水,water,词典,water,0.569
 tree,树,沙漠,jungle,向量最近邻,,0.372
 tree,树,泥土,soil,词典,soil,0.447
 tree,树,生命,life,词典,life,0.499
