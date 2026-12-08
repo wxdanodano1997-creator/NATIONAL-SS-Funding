@@ -1,0 +1,453 @@
+{
+  "version": "R04-20261125-v1",
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "openpyxl": "3.1.5",
+  "canonical_counts": {
+    "CN": 237,
+    "EN": 237
+  },
+  "source_sha256": {
+    "S001": {
+      "matches_registered": true,
+      "actual": "19924542605b02abf98b482ddd93bb249d249bfdbfaa7a66b4fb9707e5ccfa1c"
+    },
+    "S002": {
+      "matches_registered": true,
+      "actual": "543f44d7a95a66091dec98e8623644470eee30859a5604db4759811a8e48d021"
+    },
+    "S003": {
+      "matches_registered": true,
+      "actual": "76c4356adf2fbd04f5728bfa86b732781b620ad501bf9a5326ed0c636ff29dba"
+    },
+    "S004": {
+      "matches_registered": true,
+      "actual": "4fe93d6f48c119811c17ccef551abf3a173501a8011e3c09ffeaea4722b32746"
+    },
+    "S005": {
+      "matches_registered": true,
+      "actual": "aa0623f1ea7736b3ebd0952dad2f64a4a83d08ad38524643f265182b3873ebe2"
+    },
+    "S006": {
+      "matches_registered": true,
+      "actual": "90cabecf713b8577d657385eba95aab8f00769eaac8401e0dbbde4570ed7da71"
+    },
+    "S007": {
+      "matches_registered": true,
+      "actual": "b6d97287e19cf8c848eb703e9d88f485aad8cf4beb4b23858f185296fe68efd3"
+    },
+    "S008": {
+      "matches_registered": true,
+      "actual": "10fe15187a7fea4b37c81e9fcc5bebcf528ff9089b368dc00006a497d92fab8c"
+    },
+    "S009": {
+      "matches_registered": true,
+      "actual": "7d1f3394697771ca2952e19d782ca46e374ef30c8a4d8c7d318341b5bc90bb99"
+    },
+    "S010": {
+      "matches_registered": true,
+      "actual": "56f32c38ae3e2f47803aec765f03d539a1d3bc9c2d766ae68e22a994be59711c"
+    },
+    "S011": {
+      "matches_registered": true,
+      "actual": "edb39c4255aeb9d38005b72a61ca6dc390f44bdec3395013d6c14c40b2933a72"
+    },
+    "S012": {
+      "matches_registered": true,
+      "actual": "22bb5a37516518625df828960f7a998c4885bc4caccfa073d4b637e116452eb4"
+    },
+    "S013": {
+      "matches_registered": true,
+      "actual": "017d26dd00c3339944b68f7effed4543a2a749d92cce861c307eef24d5f5c277"
+    },
+    "S014": {
+      "matches_registered": true,
+      "actual": "932061df94f8f73e73de5de1749bdcb5081d5afda5304e1aa44689ffe67648ea"
+    },
+    "S015": {
+      "matches_registered": true,
+      "actual": "d7d74346a238f41f005985c080306a96edfde4714dd5906fd40350dc8d62541f"
+    },
+    "S016": {
+      "matches_registered": true,
+      "actual": "dc499768f0198fd8618d8e5ae18479cdda26e3ae5d1a471cc8d94a9a8c5bf430"
+    },
+    "S017": {
+      "matches_registered": true,
+      "actual": "d824cff91fad03d2a493bcda7ea0690c737b79ca17d49f7123e08d7f5932c5da"
+    },
+    "S018": {
+      "matches_registered": true,
+      "actual": "d76191d8772cdf110afcb1e1c5d80fa39122b8ea5b135209d3474db13d6ecc7b"
+    },
+    "S019": {
+      "matches_registered": true,
+      "actual": "87d0c7cf984b8770b50f6c949ab541b9df97c3cbb9ac29383e350a5ce2590be2"
+    },
+    "S020": {
+      "matches_registered": true,
+      "actual": "7ba702dc20251ec9f60e2a735c2229482f85b2bf7b0167398772fa52f400e6fd"
+    },
+    "S021": {
+      "matches_registered": true,
+      "actual": "cc6d3415dabe41c9223ba1c22f4e987718d81bae4ee89b3418921c647cdb05f6"
+    },
+    "S022": {
+      "matches_registered": true,
+      "actual": "77da3f5b5d72f79b68af12905e3ecb182f3c0430424eafe77deb22eccad352e3"
+    },
+    "S023": {
+      "matches_registered": true,
+      "actual": "56d4e38cb014761c57d87683c702021651025813334a80ae771fd1f21c5c3ed0"
+    },
+    "S024": {
+      "matches_registered": true,
+      "actual": "6558122dea10177a6a4de2a512dc9c4f1ec4fc3500b9d25be35d4e3a60b35aa1"
+    },
+    "S025": {
+      "matches_registered": true,
+      "actual": "c82525052509c70d2c8bd4356b35beec86d7015a3a73a7e375e5b9b08ed2182e"
+    },
+    "S026": {
+      "matches_registered": true,
+      "actual": "a97a3b08d77f89aded7249109393fe8edc360630e99ca1dd988dc6824b97b7d8"
+    },
+    "S027": {
+      "matches_registered": true,
+      "actual": "8d3149555914c2761b30734b3273b2bf30babe74aed09ed342261d2a2d41254e"
+    },
+    "S028": {
+      "matches_registered": true,
+      "actual": "f230f1ec9ac9e37f8c8d7ea0f1bc93e721edd231292dec1d4683712c40df928e"
+    },
+    "S029": {
+      "matches_registered": true,
+      "actual": "7d3181a0e4f271de6908a37fe3770338338e26e983cf360af65fdc95ec5c9ea7"
+    },
+    "S030": {
+      "matches_registered": true,
+      "actual": "69c509b5641ee2982abfeb80e8042fd6b4d5fb027afbab9178a9000ebb0095f2"
+    },
+    "S031": {
+      "matches_registered": true,
+      "actual": "cbbcf5e9965228fb92e80980ee0ffa298b95515e4599b4a89785d0370d1d105e"
+    },
+    "S032": {
+      "matches_registered": true,
+      "actual": "474d9a9e64992c05a25c706793fb7fa6f3ef8060c7b2e55ed278ec4df1866928"
+    },
+    "S033": {
+      "matches_registered": true,
+      "actual": "bf49def207831a5024ecf4d1c31a2b97f816ecbbbb8e0068e6394c8980161a50"
+    },
+    "S034": {
+      "matches_registered": true,
+      "actual": "75111dc6e86e93453dc333d285429a3d8b81a80e8dd2ac3567251df947521e18"
+    },
+    "S035": {
+      "matches_registered": true,
+      "actual": "92dda727f7987bac6c40e3df06d615c62a78fab81cea422335f10ae1ab7395e9"
+    },
+    "S036": {
+      "matches_registered": true,
+      "actual": "c2a48c7a3f34de83b5fd9e38827d8384556e66ce8794f5ac1bbcd11a59b52041"
+    },
+    "S037": {
+      "matches_registered": true,
+      "actual": "1eb7ccda0a246b3dd604d3267ea453f31e3f6ac0ef0bd234a1698a29be5c6978"
+    },
+    "S038": {
+      "matches_registered": true,
+      "actual": "b8dcffb00ee3f6b97eea107a7eeaa423c4e0bdb25250fde67f79e0a6653da76b"
+    },
+    "S039": {
+      "matches_registered": true,
+      "actual": "eb7c10aad3269936dc0bf5a5f35314b067859e8a0d67d327000d4da98e6737c7"
+    },
+    "S040": {
+      "matches_registered": true,
+      "actual": "3c5393aff4134219c2b7b0752b5d446a3d8e01a3689ad8c18ccf4f7fbcfe2c00"
+    },
+    "S041": {
+      "matches_registered": true,
+      "actual": "cf624c7001c48d35a7aa1b040baaa96b3a2a95105a4a947db96031a785c3a215"
+    },
+    "S042": {
+      "matches_registered": true,
+      "actual": "9e1410119e5e714419df643d3c88f844912936a4aa947dd7dd4762cedbe350a2"
+    },
+    "S043": {
+      "matches_registered": true,
+      "actual": "cb8ba5a4d2aaacbc3cdfc4a476ae7d7a070576fd148c6506fa021cf899a1cb16"
+    }
+  },
+  "failures": [],
+  "pair_id_sets_equal": true,
+  "metadata_mismatches": [],
+  "duplicate_profiles": {
+    "CN": [],
+    "EN": [
+      [
+        "LS0038",
+        "LS0059"
+      ],
+      [
+        "LS0132",
+        "LS0137"
+      ]
+    ]
+  },
+  "profile_link_summary": {
+    "final_to_S018": {
+      "n": 474,
+      "status": {
+        "exact_normalized_profile": 466,
+        "unique_high_agreement_profile_not_independent_identity": 4,
+        "ambiguous_identical_profile": 4
+      },
+      "min_nonmissing_matches": 80,
+      "min_gap": 0
+    },
+    "S018_to_prior_merge_or_Wuxi": {
+      "n": 474,
+      "status": {
+        "unique_high_agreement_profile_not_independent_identity": 408,
+        "exact_normalized_profile": 54,
+        "unresolved": 12
+      },
+      "min_nonmissing_matches": 10,
+      "min_gap": 0
+    },
+    "S017_adolescent_to_raw": {
+      "n": 176,
+      "status": {
+        "exact_normalized_profile": 166,
+        "unique_high_agreement_profile_not_independent_identity": 9,
+        "unresolved": 1
+      },
+      "min_nonmissing_matches": 61,
+      "min_gap": 61
+    },
+    "S017_college_to_raw_wave": {
+      "n": 78,
+      "status": {
+        "exact_normalized_profile": 39,
+        "unique_high_agreement_profile_not_independent_identity": 39
+      },
+      "min_nonmissing_matches": 77,
+      "min_gap": 53
+    },
+    "S017_teacher_to_raw": {
+      "n": 234,
+      "status": {
+        "unique_high_agreement_profile_not_independent_identity": 167,
+        "exact_normalized_profile": 42,
+        "unresolved": 24,
+        "ambiguous_identical_profile": 1
+      },
+      "min_nonmissing_matches": 8,
+      "min_gap": 0
+    },
+    "college_to_S013_screen": {
+      "n": 60,
+      "status": {
+        "unresolved": 60
+      },
+      "min_nonmissing_matches": 4,
+      "min_gap": 0
+    }
+  },
+  "participant_raw_pair_checks": {
+    "MISMATCH": 12,
+    "same_name": 116,
+    "same_sheet_and_local_ID": 109
+  },
+  "final_mapping_one_to_one": {
+    "CN": true,
+    "EN": false
+  },
+  "age_anomaly_counts": {
+    "raw_age_outside_raw_sheet_label": 12,
+    "merged_age_outside_raw_sheet_label": 12
+  },
+  "raw_age_outside_group_count": 13,
+  "raw_age_outside_group_by_group": {
+    "41-50": 7,
+    "51-60": 3,
+    "61-70": 3
+  },
+  "sample_counts": [
+    {
+      "group": "初二",
+      "batch": "adolescent",
+      "n": 30
+    },
+    {
+      "group": "高二",
+      "batch": "adolescent",
+      "n": 30
+    },
+    {
+      "group": "大一",
+      "batch": "Hunan_repeated_test",
+      "n": 20
+    },
+    {
+      "group": "大一",
+      "batch": "Wuxi_2025_reported",
+      "n": 10
+    },
+    {
+      "group": "大三",
+      "batch": "Hunan_repeated_test",
+      "n": 19
+    },
+    {
+      "group": "大三",
+      "batch": "Wuxi_2025_reported",
+      "n": 11
+    },
+    {
+      "group": "青年",
+      "batch": "teacher",
+      "n": 30
+    },
+    {
+      "group": "中青年",
+      "batch": "teacher",
+      "n": 30
+    },
+    {
+      "group": "中年",
+      "batch": "teacher",
+      "n": 30
+    },
+    {
+      "group": "老年",
+      "batch": "teacher",
+      "n": 27
+    }
+  ],
+  "college_raw_wave_counts": {
+    "0719-第一次汉语测试": 39,
+    "0712-第一次英语测试": 39
+  },
+  "raw_name_mismatches": [],
+  "suda_best_max": 17,
+  "old_merge_duplicate_profiles": {
+    "CN": [
+      [
+        "S017|初二高二汉语-88人|row=33",
+        "S017|初二高二汉语-88人|row=35"
+      ]
+    ],
+    "EN": [
+      [
+        "S017|中老年英语-117人|row=13",
+        "S017|中老年英语-117人|row=18"
+      ]
+    ]
+  },
+  "canonical_ids_are_unique": {
+    "CN": true,
+    "EN": true
+  },
+  "canonical_age_group_counts": {
+    "初二": 30,
+    "高二": 30,
+    "大一": 30,
+    "大三": 30,
+    "青年": 30,
+    "中青年": 30,
+    "中年": 30,
+    "老年": 27
+  },
+  "source_profile_column_counts": {
+    "S018:汉语": [
+      90
+    ],
+    "S018:英语": [
+      90
+    ],
+    "S019:None": [
+      90
+    ],
+    "S020:None": [
+      90
+    ],
+    "S017:初二高二汉语-88人": [
+      90
+    ],
+    "S017:大一大三汉语-39人": [
+      90
+    ],
+    "S017:中老年汉语-117人": [
+      90
+    ],
+    "S017:初二高二英语-88人": [
+      90
+    ],
+    "S017:大一大三英语-39人": [
+      90
+    ],
+    "S017:中老年英语-117人": [
+      90
+    ],
+    "S010:汉语转置": [
+      90
+    ],
+    "S010:英语转置": [
+      90
+    ],
+    "S012:初二汉语": [
+      0
+    ],
+    "S012:高二汉语": [
+      0
+    ],
+    "S014:0719-第一次汉语测试": [
+      90
+    ],
+    "S014:0802-第二次汉语测试": [
+      90
+    ],
+    "S015:30-40": [
+      90
+    ],
+    "S015:41-50": [
+      90
+    ],
+    "S015:51-60": [
+      90
+    ],
+    "S015:61-70": [
+      90
+    ],
+    "S012:初二英语": [
+      0
+    ],
+    "S012:高二英语": [
+      0
+    ],
+    "S014:0712-第一次英语测试": [
+      90
+    ],
+    "S014:0726-第二次英语测试": [
+      90
+    ],
+    "S016:30-40": [
+      90
+    ],
+    "S016:41-50": [
+      90
+    ],
+    "S016:51-60": [
+      90
+    ],
+    "S016:61-70": [
+      90
+    ],
+    "S013:None": [
+      90
+    ]
+  }
+}

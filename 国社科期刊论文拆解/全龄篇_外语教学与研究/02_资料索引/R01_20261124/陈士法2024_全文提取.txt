@@ -1,0 +1,486 @@
+[PDF PAGE 1]
+2024 年 3 月
+第 56 卷 第 2 期
+外语教学与研究（外国语文双月刊）
+Foreign Language Teaching and Research (bimonthly)
+Mar. 2024
+Vol. 56 No. 2
+·239·
+中国学习者英语二语心理词汇
+网络结构研究*
+中国海洋大学 陈士法  周  越  彭玉乐  刘  洁  Brent Wolter
+提要：本研究基于中国英语学习者和英语母语者的词汇联想测试数据，利用网络科
+学技术，从宏观、中观和微观三个层面探索中国学习者英语二语心理词汇网络结构。研
+究发现有二。1）二语心理词汇网络的平均最短路径和聚集系数与其对应的随机网络参
+数相比，均存在显著差异。2）二语心理词汇网络与母语心理词汇网络在宏观层面无显
+著差异，在中观层面存在显著差异，在微观层面存在质的差异：二语心理词汇网络以语义
+为主，语义 - 非语义混合联结，母语心理词汇网络以语义联结为主；此外，二语水平只在
+微观层面影响二语心理词汇网络的内部联结：高水平学习者的语义联结占比高。据此，
+本文构建了英语二语心理词汇的复杂网络：节点聚集程度较高，结构优化，信息通达速度
+较快；随着二语水平提高，语义联结不断加强，网络结构会更优化，信息交流更有效。
+关键词：二语心理词汇网络、复杂网络、二语水平、词汇联想、网络科学
+[ 中图分类号 ] H313 [ 文献标识码 ] A [ 文章编号 ] 1000-0429（2024）02-0239-12
+1. 引言
+心理词汇指个体对单词及其意义关联的心理存储（Richards & Schmidt 
+2002：327）。二语学习者习得二语后，在大脑中自动形成了二语心理词汇网络
+（以下简称为“词网”）。传统研究主要通过对词汇联想类型的分类来探索心理
+词汇内部结构，认为二语心理词汇的内部联结受二语水平影响：低水平二语词
+网以语音联结为主；随着二语水平的提高，逐渐发展为以语义联结为主（谢谜
+* 本文为国家社科基金项目“英汉心理词汇表征及计算模型研究”（21BYY114）和彭玉乐主持的国家资
+助博士后研究人员计划（GZB20230695）的阶段性成果。彭玉乐为本文通讯作者。中国海洋大学外国语学院硕
+士研究生尚振科、王奕然和包佳慧同学帮助整理了数据，谨表谢意。感谢《外语教学与研究》编辑部和匿名审稿
+专家提出的宝贵修改意见。
+
+[PDF PAGE 2]
+·240·
+2024 年 外语教学与研究 第 2 期
+2009；张萍 2013 等）。基于网络科学的心理词汇研究从不同维度探索了二语词
+网的特征。Wilks & Meara（2002）构建了基于词汇联想数据的心理词汇网络，
+比较了法语母语和二语词网节点的相对密度，发现母语者的词网密度显著高于
+二语者。Borodkin et al.（2016）基于语义流畅任务数据构建了英语 - 希伯来语
+双语词网，发现双语词网的结构不如母语的优化，易受到个人二语习得经历等因
+素影响。Feng & Liu（2021）通过语义流畅任务建立了二语词网，发现网络中心
+词具有习得早和频率高的特点，语义特征对中心词在词汇网络中的定位十分重
+要。冯学芳、刘洁（2023）构建了中国初、高中英语学习者的词网，发现随着学习
+时间的增加，二语词汇语义网络在宏观上直径增加，小世界特征增强，但网络密
+度和中心性下降，在中观层面网络模块度增强，在微观层面网络中心词相对稳
+定，但多数单词在网络中的具体位置变动较大。
+虽然前人研究了二语词网结构，但仍存在不足。首先，在研究内容方面，尚
+未有研究关注高水平中国学习者英语二语词网的结构以及二语水平对其的影
+响。其次，在数据分析方面，目前基于词汇联想测试的二语心理词汇研究的量化
+方式不够精细，难以清晰描述二语词网结构。网络科学技术则能够以数据的形
+式展现词网在宏观、中观和微观层面的特征，进一步探究二语词网内部结构。宏
+观参数主要包括小世界属性、平均节点数、平均边数、平均最短路径长度、平均聚
+集系数等，中观参数主要指模块化属性，微观结构通过可视化图展示（Vitevitch 
+2008；Borodkin et al. 2016；Siew et al. 2019）。虽有研究利用网络科学技术
+探讨了二语词网，但大多仅选取了少量参数，未能全面展示词网结构（Wilks & 
+Meara 2002）。因此，本研究基于不同二语水平的中国英语学习者和母语者的词
+汇联想测试数据，结合网络科学技术和人工分类的方法，从宏观、中观和微观三
+个层面，系统研究中国学习者英语二语词网结构，包括两个问题：
+1）英语二语词网是否为复杂网络？如果是，表现在哪些网络指标方面？
+2）与母语词网相比，英语二语词网有何特征？学习者的二语水平是否影响
+该词网结构？
+2. 研究方法
+2.1 受试
+受试分为高、低水平英语二语组和英语母语组。高水平组 32 人，为山东省
+某省属大学英语专业三年级学生，在中国传统课堂学习英语 10—12 年，均通过
+了英语专业四级考试（TEM-4）。低水平组 40 人，为山东省青岛市某高中一年
+级学生，在传统课堂学习英语 4—6 年。背景信息调查发现，两组二语者受试均
+无海外学习经历，习得英语的主要方式为传统课堂教学，接受系统英语教育的开
+
+[PDF PAGE 3]
+·241·
+陈士法  周  越  彭玉乐  刘  洁  Brent Wolter 中国学习者英语二语心理词汇网络结构研究
+始时间为小学三年级。英语母语组 31 人，为美国爱达华州立大学学生，年龄在
+19—22 岁之间。
+2.2 研究工具和数据收集
+本研究工具是英语单词联想测试问卷，共 49 个刺激词。为确保低水平受试
+熟悉问卷中的刺激词，40 个刺激词来自人教版初中英语教材（2005 年版）中要
+求学生四会（听说读写）的黑体词汇，包括 19 个名词、11 个动词和 10 个形容
+词。对于高、低二语水平受试来说，这些词汇均为习得早、频率高的高熟悉度单
+词。因此，这些实验材料本身难以影响不同二语水平的英语二语词网结构。为
+避免单词联想策略，从 Wolter（2001）附录 A 中的单词表 2 中随机选择了 9 个
+单词作为低熟悉度刺激词（名词、动词、形容词各 3 个）。49 个单词随机排列，组
+成英语单词联想测试问卷。
+测试要求受试在识别刺激词后，尽快写下第一个联想到的英语单词。二语
+者利用课堂 10 分钟，分别完成了两组英语二语词汇联想测试。爱达华州立大学
+学生也利用课余 10 分钟，完成了母语者的词汇联想测试。
+2.3 网络构建与参数提取
+在检查并剔除不完整试卷后，每组保留了 30 份有效的词汇联想试卷。为确
+保词网的一致性，去掉了 9 个低熟悉度刺激词及其联想词。我们首先利用 60 名
+二语学习者的词汇联想数据构建了中国学习者英语二语心理词汇的实证网络和
+随机网络。随后，利用高、低二语水平者和母语者三组受试针对 40 个高熟悉度
+单词的联想数据，构建了 120 个心理词汇的实证网络和 120 个对应的随机网络。
+实证网络和随机网络构建及其相应参数提取的步骤如下。
+首先，利用 Excel 构建原始矩阵。每组矩阵的第一行是受试联想产出的词
+汇，第一列是受试的序号，每一个单元格代表受试联想单词的情况。若该受试
+产出该单词，则在相应单元格内标注 1，如无联想产出，则标注 0。随后，利用
+Matlab（2019R）软件构建原始矩阵的邻接矩阵，完成词网的构建。
+接着，提取网络的各项参数。利用 BCT 工具箱，提取网络的宏观和中观参
+数。在微观层面，将邻接矩阵输入 Gephi 0.9.2 中，对词网进行可视化处理，构建
+三组不同受试的每个刺激词所诱发的联想词汇的网络可视化图。
+最后，根据 Erdös & Rényi（1960）的研究，利用 BCT 工具箱，将随机网络的
+概率值固定为 0.5（表示连接或者不连接的概率各占一半），构建每一个刺激词
+的 Erdös-Rényi 随机网络。随机网络的节点数与相应的实证网络节点数一致。
+对随机网络进行了 1000 次随机模拟，取其均值作为随机网络的参数值。参数提
+取与实证网络的方法一致。
+
+[PDF PAGE 4]
+·242·
+2024 年 外语教学与研究 第 2 期
+3. 结果与讨论
+3.1 英语二语心理词汇复杂网络
+利用 SPSS 26.0 进行配对样本 t 检验，对比分析中国学习者英语二语心理词
+汇实证网络与其对应的随机网络的平均最短路径和平均聚集系数，结果见表 1。
+表 1. 二语心理词汇实证网络与随机网络参数对比结果
+网络参数 网络类型 平均值 标准差 t 值 p 值 Cohen’s d
+平均最短路径 实证网络 1.730 0.051
+–15.693 0.000 –0.506 随机网络 2.189 0.216
+平均聚集系数 实证网络 0.074 0.018
+–47.149 0.000 0.944 随机网络 0.223 0.021
+表 1 显示，二语实证网络的平均最短路径和聚集系数与其相应的随机网络
+均存在显著差异（ps < 0.001），实证网络的两个参数都显著小于随机网络的参
+数。Cohen’s d（效应量）的绝对值反映了两组数据之间的差异在标准差单位上
+的大小。平均最短路径的效应量（0.506）小于平均聚集系数的效应量（0.944），
+表明两类网络在平均聚集系数上的差异相对更显著。据此，我们认为中国学习
+者的英语二语词网具有复杂网络的特征，主要体现在平均聚集系数这一指标特
+征上。我们采用相同步骤研究了不同水平学习者的英语二语词网的属性，结果
+见表 2。
+表 2. 高、低水平受试的二语心理词汇实证网络与随机网络参数对比结果
+组别 网络参数 网络类型 平均值 标准差 t 值 p 值 Cohen’s d
+高水平
+平均最短路径 实证网络 1.546 0.120
+–4.529 0.000 –0.500 随机网络 1.731 0.192
+平均聚集系数 实证网络 0.097 0.028
+–32.624 0.000 –0.690 随机网络 0.267 0.038
+低水平
+平均最短路径 实证网络 1.526 0.107
+–4.181 0.000 –0.429
+随机网络 1.670 0.186
+平均聚集系数 实证网络 0.103 0.034
+–16.261 0.000 –0.871
+随机网络 0.274 0.059
+表 2 显示，高、低水平受试的二语实证网络的平均最短路径和聚集系数参数
+都显著小于相应的随机网络的参数（ps < 0.001），表明不同水平二语词网均为复
+杂网络。此外，在不同水平二语词网中，平均最短路径的效应量小于平均聚集系
+数的效应量，说明实证网络与随机网络在平均聚集系数方面的差异相对更显著。
+为了更加全面地研究二语词网结构，我们采用相同步骤研究了英语母语词
+
+[PDF PAGE 5]
+·243·
+陈士法  周  越  彭玉乐  刘  洁  Brent Wolter 中国学习者英语二语心理词汇网络结构研究
+网的属性，结果见表 3。表 3 显示，母语词网的平均最短路径和聚集系数均与其
+相应的随机网络存在显著差异（ps < 0.001），其实证网络的两个参数都显著小于
+随机网络的相应参数。其平均最短路径的效应量小于平均聚集系数的效应量，
+表明两类网络的平均聚集系数之间的差异比平均最短路径之间的差异要大。据
+此，我们认为母语词网具有复杂网络的特征，主要体现在平均聚集系数这一指标
+特征上。
+表 3. 母语心理词汇实证网络与随机网络参数对比结果
+网络参数 网络类型 平均值 标准差 t 值 p 值 Cohen’s d
+平均最短路径 实证网络 1.554 0.104
+–10.965 0.000 –0.370 随机网络 1.732 0.298
+平均聚集系数 实证网络 0.104 0.032
+–20.501 0.000 –0.873 随机网络 0.278 0.061
+复杂网络具有高度复杂性，内部节点紧密相连，信息传递高效，是较为优化
+的网络结构，判断方法为复杂网络的平均聚集系数和平均最短路径数值都与相
+同节点数的随机网络的对应指标之间存在显著差异（Borodkin et al. 2016；Siew
+et al. 2019）。平均最短路径反映了网络内任意两对随机节点之间的平均最短步
+长，揭示了网络中非相邻节点的关系和信息交流的速度，数值越小，表明节点间
+距离越近，信息交流越便利（Borodkin et al. 2016）。平均聚集系数表示节点与邻
+近节点相互联系的程度和聚类程度（Camilo，Raphael & Novais 2017），数值越
+小，表明网络内节点间距离越近，不同节点聚集在一起形成社区的概率越大，网
+络内部信息范围也越广，交流更加顺畅。表 1—3 的结果都显示，实证网络的平
+均聚集系数和平均最短路径数值都与其相同节点数的随机网络的参数之间存在
+显著差异，并且平均最短路径的效应量都小于平均聚集系数的效应量。这表明
+本实验中不同二语水平的中国学习者已经构建了相对完善的英语二语词网，与
+英语母语者的词网同质，具有典型的复杂网络特征，主要体现在平均聚集系数这
+一指标特征上，二语水平并没有影响二语词网的本质属性。
+3.2 英语二语词网特征及二语水平对其的影响
+我们利用 SPSS 26.0 中的一元方差分析（One-way ANOVA）以及 Gephi 
+0.9.2 的可视化功能，从宏观、中观和微观层面分析了中国高、低水平二语和英语
+母语词网的相关指标参数。
+3.2.1 宏观层面
+在宏观层面，不同水平英语二语词网与英语母语词网的五个指标参数的对
+
+[PDF PAGE 6]
+·244·
+2024 年 外语教学与研究 第 2 期
+比结果见表 4。表 4 显示，虽然不同二语水平的英语二语与母语词网在宏观层
+面的五个网络参数上的 η2
+p（效应量）均不同，但都达不到统计学上的显著差
+异（ps ≥ 0.185）。为进一步探明三组受试两两之间是否存在差异，我们对五个
+指标进行计划对比分析，发现两两对比均不存在显著差异（ps ≥ 0.100）。
+表 4. 不同水平英语二语词网与母语词网宏观特征对比结果
+参数 组别 平均值（标准差） F 值 p 值 η²p
+小世界属性
+高水平 0.482（0.272）
+低水平 0.441（0.227） 0.576 0.578 0.016
+母语者 0.425（0.147）
+平均节点数
+高水平 17.300（3.743）
+低水平 15.850（3.431） 1.712 0.185 0.028
+母语者 17.150（4.336）
+平均边数
+高水平 45.980（11.37）
+低水平 41.680（10.40） 1.478 0.232 0.025
+母语者 44.650（12.51）
+平均最短路径
+高水平 1.521（0.259）
+低水平 1.526（0.107） 0.416 0.660 0.007
+母语者 1.554（0.103）
+平均聚集系数
+高水平 0.097（0.028）
+低水平 0.102（0.032） 0.518 0.597 0.009
+母语者 0.104（0.033）
+小世界属性代表较好的网络连接性和网络布局，小世界网络局部聚类较
+多，节点间的路径长度较短，网络信息可迅速在局部和全网流通（Borodkin et al. 
+2016）；平均节点数代表词汇量的大小；平均边数表示词汇连接的程度（De 
+Deyne et al. 2016）；平均最短路径和平均聚类系数都反映了网络内部节点与
+邻近节点相互联系的程度和不同节点的聚类程度（Camilo， Raphael & Novais 
+2017）。不同水平英语二语词网和母语词网在这五个方面都不存在数量上的显
+著差异，表明就本实验中的那些习得早、频率高的二语词汇来说，不同水平英语
+二语与母语词网在宏观上是同质的。这也许与本研究选择的刺激词有关。这些
+刺激词都是受试早期习得的高熟悉度单词。因此，通过这些刺激词产生的联想
+词构成的二语词网呈现出的复杂网络在宏观层面的特征与母语词网一致。
+3.2.2 中观层面
+不同水平英语二语词网与母语词网的中观特征（模块化属性）对比结果见
+表 5。表 5 显示，三类词网的模块化属性存在显著差异（p = 0.006），η2
+p（效应
+
+[PDF PAGE 7]
+·245·
+陈士法  周  越  彭玉乐  刘  洁  Brent Wolter 中国学习者英语二语心理词汇网络结构研究
+量）为 0.129，接近大效应，表明不同水平英语二语词网与母语词网在中观层面存
+在显著差异。为进一步探明三类词网两两之间的模块化属性差异，我们对其进
+行事后检验。结果显示，不同水平二语词网的模块化属性都与母语词网之间存
+在显著差异（ps < 0.001），但高、低水平的模块化属性之间不存在显著差异（p = 
+0.825），表明与母语词网相比，二语词网在中观层面有其独有特征，但是二语水
+平没有影响二语词网的中观特征。
+表 5. 不同水平英语二语词网与母语词网的模块化属性对比结果
+组别 模块化属性（标准差） F 值 p 值 η²p
+高水平 0.030（0.052）
+低水平 0.034（0.051） 5.531 0.006 0.129
+母语者 0.094（0.113）
+模块化属性代表网络的局部连通性、节点在不同子网络中的聚类程度以及
+子网络之间的联系，揭示节点间相互联系的强度（Siew et al. 2019）。母语词网
+的模块化属性的参数为 0.094，高、低水平二语词网的模块化属性参数分别为
+0.030 和 0.034。很明显，二语词网的模块化属性的参数远远小于母语词网。这
+表明本实验中，无论二语水平高低，二语词网的局部连接程度、子网络聚集程度
+以及子网络间连接程度较差，都不能与母语词网的对应结构相比。
+3.2.3 微观层面
+在微观层面，我们根据 Borodkin et al.（2016）的对比方法，通过网络节点
+数、边数的综合排名，选择不同水平英语二语和母语三种词网中节点和边数综
+合排名最靠前的三个英语单词：keep（三组的平均节点 22.67，平均 56 条边）、
+special（三组的平均节点 20.33，平均 61 条边）和 fight（三组的平均节点 20.33，
+平均 57 条边），利用 Gephi 0.9.2 软件，构建了不同水平英语二语和母语词网的
+可视化图（详见图 1），进行对比分析。
+在图 1 的网络可视化图中，大而颜色深的节点代表网络中心节点，表明在信
+息传递中具有较大影响力。图 1 表明不同水平英语二语和母语词网在微观结构
+上存在差异。在高水平网络中，重要节点表现出横组合和纵聚合的语义联结为
+主、词形联结为辅的特点；在低水平网络中，则主要表现为词形联结为主、纵聚合
+和横组合的语义联结为辅的特征；而在母语词网中，表现出横组合和纵聚合的语
+义联结。例如，在 keep 的网络（图 1a）中，高水平二语词网（图 1a 左）中的重
+要节点 up 以及其他节点（如 health、money、away 等）与刺激词 keep 有横组
+合语义联结，另一重要节点 kept 则与其具有词形关系，其他节点（如 continue、
+carry、maintain 等）与其呈现纵聚合语义联结。低水平二语词网（图 1a 中）中
+
+[PDF PAGE 8]
+·246·
+2024 年 外语教学与研究 第 2 期
+的重要节点 kept 以及其他节点（如 deep、dept 等）与 keep 具有词形联结，另一
+重要节点 stay 与其有纵聚合语义联结，其他节点（如 health、wealthy、fine 等）
+与其具有横组合语义联结。母语词网（图 1a 右）中的重要节点 hold 以及其他
+节点（如 possess、obtain、want 等）与 keep 具有纵聚合语义联结；另一个重要
+节点 safe 以及其他节点（如 own、quiet、calm 等）与其有横组合语义联结。同
+理，在 special（图 1b）和 fight（图 1c）的网络中，可以观察到高、低水平二语词
+网和英语母语词网都显示出类似的内部结构模式。
+a. keep 节点的微观可视化图
+b. special 节点的微观可视化图
+c. fight 节点的微观可视化图
+图 1. 高水平（左）、低水平（中）二语和母语（右）词网对比图
+
+[PDF PAGE 9]
+·247·
+陈士法  周  越  彭玉乐  刘  洁  Brent Wolter 中国学习者英语二语心理词汇网络结构研究
+为进一步研究不同水平学习者与母语者词网结构的差异，我们又统计分析
+了高、低水平二语者和母语者受试在词汇联想测试中的联想词类型，发现产出的
+语义联结占比分别为 86.8%（纵聚合：60%，横组合：26.8%）、65%（纵聚合：
+43%，横组合：22%）和 96.3%（纵聚合：53.1%，横组合：43.2%）。这表明不同
+水平二语词网的微观联结以语义为主，倾向于语义 - 非语义混合联结，而母语
+词网节点的联结形式更倾向于语义联结，两者的联结模式存在质的差别。同时，
+本研究还发现不同二语水平网络的微观联结只在量上存在差异；随着二语水平
+提升，语义联结占比也随之提升（65%—86.8%）；语义联结中，纵聚合占比较大，
+发展较快（43%—60%），横组合占比较小，发展较慢（22%—26.8%）。
+这一现象主要受到汉语母语对英语二语习得的影响。在二语词网中，学习
+者倾向于借助母语知识系统，在词汇习得的早期阶段尤其如此。Jiang（2000）
+提出的二语词汇习得三阶段模式详细描述了这个过程：学习者首先构建二语词
+汇词条，其中仅包含读音、拼写等信息，然后复制母语词目内容填补二语语义空
+白，最后将二语句法、语义、词素等特征融入对应的二语词条，建立直接、稳固的
+联结。在这个过程中，学习者更倾向于使用母语知识进行语义习得，导致微观语
+义结构中纵聚合联结占主导地位。随着二语水平的提高，学习者对单词的熟悉
+程度增加，语义联结逐渐增多，且纵聚合联结相较于横组合联结占比更大，发展
+更快。这可能是由于目前国内英语教学大多采用课堂教学模式，强调单词的记
+忆和拼写，鼓励学习者习得目标词的近义词、反义词等纵聚合词汇联结，因而常
+常会忽略词汇横向搭配的习得与使用。
+本研究的这一发现与前人研究一致。例如，Wolter（2006）认为二语学习
+者常常借助母语体系理解二语词汇概念，构建了大量纵聚合联结；横组合知识大
+多反映语言特有的搭配，不同语言间差别较大，学习者仅凭母语知识难以把握，
+因此其习得速度和构建联结的速度较慢。张萍（2013）、李小撒、王文宇（2016）、
+李黎、倪传斌（2021）等都发现中国学习者英语二语心理词汇联想模式中的非语
+义联结比例显著高于母语者，纵聚合联结强于横组合联结。随着二语水平的提
+升，二语心理词汇的横组合和纵聚合联结都在不断发展，横组合联结的构建速度
+显著慢于纵聚合联结，联结类型逐步由非语义联结转为语义联结。此外，Jiang
+（2000）解释了二语学习者心理词汇联结的非语义化现象，认为二语者心理词库
+中二语词项与二语语义间的联系过于松散，学习者借助母语知识体系直接习得
+二语词汇的基本概念和语义。因此，二语词项与二语语义间的联结实际上为二
+语词项与母语概念的联结，这导致二语概念知识难以被二语学习者掌握，进而表
+现为二语者会产出无意义关联的非语义反应。
+
+[PDF PAGE 10]
+·248·
+2024 年 外语教学与研究 第 2 期
+3.2.4 总结
+我们基于词汇联想测试数据，利用网络科学技术，研究了中国学习者的英语
+二语词网结构，发现二语词网为复杂网络，主要体现在平均聚集系数这一特征
+上；与母语词网相比，二语词网在中观和微观层面显示出独有特征，二语水平只
+在微观层面影响了二语词网结构。这一发现部分支持 Borodkin et al.（2016）的
+研究。Borodkin 等人发现母语词网的宏观、中观和微观结构均优于二语词网，本
+研究则发现母语词网只在中观结构和微观联结形式上不同于二语词网。我们认
+为这种不一致主要是由不同实验任务造成的。Borodkin 等人利用语义流畅任务
+构建的词网具有更多节点，规模较大，本研究则是采用词语联想测试构建词网，
+仅包含 40 个刺激词诱发的联想词，构成的网络节点较少。不同实验任务使得网
+络节点数量不同，不同的节点数量导致了实验结果不一致。
+在宏观层面上，由习得早、频率高的英语二语单词构成的二语心理词汇复杂
+网络，不论学习者二语水平高低，均与母语词网结构类似，整体布局优化，网络连
+接密集，网络信息通达速度快，效率高。在中观层面上，二语词网不如母语词网
+优化，其子网络聚集程度及连接程度均弱于母语词网。这说明相较于英语母语
+者，英语二语词网的模块化、范畴化程度较弱，词汇语义分区不够清晰，各语义分
+区之间的联系较弱，不同范畴词汇之间的联系也不够紧密。在微观层面上，二语
+与母语词网存在质的差别。前者的内部结构以语义为主，语义 - 非语义混合联
+结，后者的内部结构以语义联结为主。二语水平只在微观层面影响二语词网，主
+要体现在横组合与纵聚合的数量差异。无论二语水平高低，二语词网的微观联
+结呈现语义为主、语义 - 非语义混合特征；随着二语水平提升，语义联结占比提
+升；语义联结中，纵聚合占比大，发展较快，横组合占比小，发展较慢。高水平二
+语者的纵聚合联结和横组合联结占比均高于低水平二语者。
+3.3 英语二语词网结构
+网络科学的词网研究强调大脑中的词汇以网络的形式表征，主要由节点和
+边线构成。基于本研究的发现，我们构建了中国学习者英语二语词网结构。该
+结构涵盖了宏观、中观和微观三个层面。初始阶段，学习者掌握的少数英语单词
+构成了二语心理词汇的随机网络。在宏观层面，随着二语水平的提升，学习者掌
+握的单词量不断增加，词网的节点数和边数逐渐增多，单词间的联结数量增多、
+类型多样。随着二语单词认知深度的增加，词网连接和布局更加合理，词网局部
+聚类增多，越来越多的同类型单词更加密集地聚集在一起，形成不同的词汇群，
+群内和群间的网络节点间的聚集程度不断加强。同时，随着使用二语单词频率
+的增多，节点间的路径变短，整体网络的通达度不断提升，词汇信息可迅速在局
+
+[PDF PAGE 11]
+·249·
+陈士法  周  越  彭玉乐  刘  洁  Brent Wolter 中国学习者英语二语心理词汇网络结构研究
+部及全网流通，小世界属性明显增强，逐渐形成复杂的二语词网。
+在中观层面，随着二语水平的不断提高，词汇的语义分区更加清晰，出现了
+不同类型的词汇群，形成了不同的子网络，呈现出明显的范畴化趋势。逐渐地，
+词网中的子网络划分更加明显，模块化属性增强。同时，子网络之间的连接不断
+强化，不同范畴词汇之间的联系更加紧密。网络内部出现了稳定的模块，增强了
+局部连通性和节点在不同子网络中的聚类程度，子网络之间的联系也变得更加
+牢固。学习者能够更好地建立词汇之间的联系，形成不同的词汇社区，使得不同
+词汇更容易被激活和提取，进一步提高二语词汇信息处理效率。
+二语词网的微观层面也发生了变化。通过可视化图，可以看出随着二语信
+息输入的增加和二语水平的提高，语义联结在网络节点间联结的占比越来越大，
+语义在二语词网构建中的作用越来越重要。但是，由于汉语母语的影响，二语词
+网内部纵聚合和横组合的占比与其发展速度呈现出不平衡的态势。这种不平衡
+会随着二语词网微观联结中纵聚合和横组合的整体占比增大而逐渐缩小，但不
+会消失。
+4. 结语
+本研究利用网络科学技术，探索了中国学习者英语二语词网结构，有两点发
+现。1）二语词网具有复杂网络的特征，主要体现在平均聚集系数这一指标特征
+上。2）二语词网与母语词网在宏观层面无显著差异；在中观层面（模块化属性）
+存在显著差异，二语词网模块化程度均显著弱于母语词网；在微观层面（联结模
+式）存在质的差异，二语词网以语义为主，语义 - 非语义混合联结，母语词网为
+语义联结；此外，二语水平只影响了二语词网的微观结构。据此，我们构建了中
+国学习者英语二语心理词汇的复杂网络：节点聚集程度较高，结构优化，信息通
+达速度较快，传递效率高；随着二语水平的提高，二语词网内部的语义联结不断
+加强，网络结构更加优化。
+本研究也存在一定不足。我们只对比分析了英语二语和母语词网结构，没
+有聚焦汉语母语和英语二语词网在汉英双语者大脑中的构建和结构。此外，我
+们使用 Matlab（2019R）构建了心理词汇网络，并提取了相应的参数进行对比分
+析，没有使用 Ucinet 等其他社会科学网络软件。因此，本研究的结论有待更多
+理论和实验研究来验证和完善。
+参考文献
+Borodkin, K., et al. 2016. When pumpkin is closer to onion than to squash: The structure of the 
+second language lexicon [J]. Cognition 156: 60–70.
+Camilo, A., A. Raphael & O. Novais. 2017. Text authorship identified using the dynamics of word 
+
+[PDF PAGE 12]
+·250·
+2024 年 外语教学与研究 第 2 期
+co-occurrence networks [J]. PLOS ONE 12(1): Article No. e0170527. 
+De Deyne, S., et al. 2016. Large-scale network representations of semantics in the mental lexicon 
+[A]. In M. Jones (ed.). Big Data in Cognitive Science: From Methods to Insights [C]. New 
+York: Routledge. 174–202. 
+Erdös, P. & A. Rényi. 1960. On the evolution of random graphs [J]. Publication of the 
+Mathematical Institute of the Hungarian Academy of Sciences 5: 17–61. 
+Feng, Xuefang & Jie Liu. 2021. The structure of L2 lexical-semantic networks as seen from a 
+social network perspective [J]. International Review of Applied Linguistics in Language 
+Teaching 61(3): 967–994. 
+Feng, Xuefang & Jie Liu [ 冯学芳、刘洁 ]. 2023. A comparative study of L2 lexical-semantic 
+network structure of Chinese middle and high school English learners [J]. Foreign Language 
+Teaching and Research (3): 397–409. [ 中国初、高中英语学习者二语词汇语义网络结构比
+较研究，《外语教学与研究》3] 
+Jiang, Nan. 2000. Lexical representation and development in a second language [J]. Applied 
+Linguistics 21(1): 47–77. 
+Li, Li & Chuanbin Ni [ 李黎、倪传斌 ]. 2021. Development of Chinese-English bilingual mental 
+lexicon [J]. Foreign Language Learning Theory and Practice (1): 16–24. [ 汉 - 英双语者心
+理词汇的发展研究，《外语教学理论与实践》1]
+Li, Xiaosa & Wenyu Wang [ 李小撒、王文宇 ]. 2016. Concreteness effect upon word association 
+in English and Chinese: A comparative study [J]. Foreign Language World (5): 70–78, 88. [ 英
+汉心理词汇联想模式及具体性效应对比研究，《外语界》5]
+Richards, J. & R. Schmidt (eds.). 2002. Dictionary of Language Teaching & Applied Linguistics (3rd 
+edition) [Z]. London: Longman.
+Siew, C., et al. 2019. Cognitive network science: A review of research on cognition through the lens 
+of network representations, processes, and dynamics [J]. Complexity 2019: Article No. 2108423. 
+Vitevitch, M. 2008. What can graph theory tell us about word learning and lexical retrieval? [J]. 
+Journal of Speech, Language, and Hearing Research 51(2): 408–422. 
+Wilks, C. & P. Meara. 2002. Untangling word webs: Graph theory and the notion of density in 
+second language word association networks [J]. Second Language Research 18(4): 303–324. 
+Wolter, B. 2001. Comparing the L1 and L2 mental lexicon: A depth of individual word knowledge 
+model [J]. Studies in Second Language Acquisition 23(1): 41–69. 
+Wolter, B. 2006. Lexical network structures and L2 vocabulary acquisition: The role of L1 lexical/
+conceptual knowledge [J]. Applied Linguistics 27(4): 741–747.
+Xie, Mi [ 谢谜 ]. 2009. The nature and development of L2 mental lexicon [J]. Language Teaching 
+and Linguistic Studies (4): 71–76. [ 二语心理词汇的性质与发展，《语言教学与研究》4]
+Zhang, Ping [ 张萍 ]. 2013. An exploration of L2 mental lexicon: An FJT-based word association 
+study [J]. Journal of Southeast University (Philosophy and Social Science Edition) (5): 122–
+127. [ 探索二语心理词库——一项基于 FJT 的词汇联想研究，《东南大学学报（哲学社
+会科学版）》5] 
+收稿日期：2023-07-27；修改稿 2024-01-07；本刊修订 2024-01-14
+通讯地址：266100 山东省青岛市 中国海洋大学外国语学院
+
+[PDF PAGE 13]
+·320·
+2024 年 外语教学与研究 第 2 期
+stemming from the dynamicity of the other dimensions. More specifically, the types of language 
+transfer demonstrate distinctive patterns of dynamic change in terms of nature, source, and 
+quantity at different stages of multilingual development. MDTF provides a blueprint and testable 
+predictions for future research.
+On the L2 mental lexical network structures for Chinese English L2 learners (p. 239)
+CHEN Shifa et al. (College of Foreign Languages, Ocean University of China, Qingdao 266100, China)
+By employing network science and analyzing data from an English word association test of 
+Chinese English L2 learners and native English speakers, this study examined the structures of 
+L2 learners’ mental lexical networks at the macro, meso, and micro levels. It was found that 1) L2 
+learners’ mental lexical networks exhibited significant distinctions in average shortest path length 
+(ASPL) and clustering coefficient (CC) compared to their corresponding random networks; and 2) 
+while no significant difference was observed in macro network measures, there was a significant 
+difference in meso measures between L2 learners’ mental lexical networks and those of native 
+speakers. At the micro level, L2 learners’ mental lexical networks comprised both semantic and 
+non-semantic associations, whereas native speakers’ networks were predominantly characterized 
+by semantic associations. Additionally, L2 proficiency influenced L2 learners’ mental lexical 
+networks but only at the micro level. Specifically, the semantic associations of the high-proficiency 
+L2 learners outnumbered those of the low-proficiency learners. Therefore, we constructed a 
+Chinese English L2 learners’ mental lexical network as a complex network featuring an optimized 
+layout and high accessibility. As L2 proficiency improved, the proportion of semantic associations 
+within the network increased, leading to a better-organized network. 
+The role of phonological processing speed in second language listening development (p. 251)
+TU Siyi, MIN Shangchao & YANG Jing (School of International Studies, Zhejiang University, Hangzhou 310058, 
+China)
+Processing speed is one of the fundamental cognitive abilities. It refers to how quickly 
+one comprehends and responds to the incoming auditory flow in the context of listening 
+comprehension. Few studies have investigated the role of processing speed in second language (L2) 
+listening development. The present study explored the predictive roles of phonological processing 
+speed (L1 and L2) and general processing speed in L2 listening development using a pre-post 
+design. Our results show that phonological processing speed, but not general processing speed, 
+significantly predicted L2 listening improvement. Furthermore, compared to L2 phonological 
+processing speed, L1 phonological processing speed more strongly predicted L2 listening 
+improvement. Our findings suggest that phonological processing speed plays an important role in 
+the L2 listening development among non-proficient L2 learners.
+Chinese EFL learners’ acceptance of live video-streamed teaching platforms: A study based 
+on the Technology Acceptance Model (p. 262)
+XU Jinfen & DENG Qiaoling (School of Foreign Languages, Huazhong University of Science and Technology, Wuhan 
+430074, China)
+Based on the Technology Acceptance Model (TAM), this study explored Chinese English 
+as a Foreign Language (EFL) learners’ acceptance of live video-streamed teaching platforms for 
+formal language learning. Data were collected from 800 participants, and the results indicated 
+the following: 1) All participants showed a high level of acceptance in the five variables, that is, 
+computer self-efficacy (CSE), perceived ease of use (PEU), perceived usefulness (PU), attitude 
+(ATT), and behavioral intention to use (BI), but with significant individual differences, and 
+there were no gender differences in any of the variables. 2) All five variables were significantly 
+correlated. In addition, CSE, PEU, PU, and ATT could predict BI to different degrees. Mediating 

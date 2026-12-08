@@ -1,0 +1,9 @@
+﻿group,n_current,n_report,mean_current,mean_report,sd_current,sd_report,meaning
+初二,30,30,13.20,13.23,0.61,0.61,"S018 field recomputation only, not corrected ages"
+高二,30,30,16.23,16.27,0.77,0.77,"S018 field recomputation only, not corrected ages"
+大一,30,30,18.73,18.80,0.83,0.84,"S018 field recomputation only, not corrected ages"
+大三,30,30,20.47,20.47,0.63,0.61,"S018 field recomputation only, not corrected ages"
+青年,30,30,36.20,36.10,2.27,2.38,"S018 field recomputation only, not corrected ages"
+中青年,30,30,42.77,42.97,2.40,2.24,"S018 field recomputation only, not corrected ages"
+中年,30,30,54.53,54.33,2.70,2.87,"S018 field recomputation only, not corrected ages"
+老年,27,27,65.04,64.63,4.88,4.86,"S018 field recomputation only, not corrected ages"

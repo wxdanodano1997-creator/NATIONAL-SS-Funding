@@ -1,0 +1,51 @@
+{
+  "checked_on": "2026-11-24",
+  "passed": true,
+  "representative_papers": 5,
+  "fulltext_key_sections": 1,
+  "official_abstract_only": 4,
+  "overlap_rows": 6,
+  "publisher_metadata_checks": [
+    {
+      "id": "J01",
+      "title_year_pages_match": true,
+      "doi_status": "unverified_not_supplied",
+      "reading_level": "全文关键章节核对"
+    },
+    {
+      "id": "J02",
+      "title_year_pages_match": true,
+      "doi_status": "verified_match",
+      "reading_level": "官方原始摘要"
+    },
+    {
+      "id": "J03",
+      "title_year_pages_match": true,
+      "doi_status": "verified_match",
+      "reading_level": "官方原始摘要"
+    },
+    {
+      "id": "J04",
+      "title_year_pages_match": true,
+      "doi_status": "verified_match",
+      "reading_level": "官方原始摘要"
+    },
+    {
+      "id": "J05",
+      "title_year_pages_match": true,
+      "doi_status": "verified_match",
+      "reading_level": "官方原始摘要"
+    }
+  ],
+  "evidence_fingerprints_checked": 48,
+  "local_links_checked": 40,
+  "broken_links": [],
+  "state_consistent": true,
+  "original_data_analysis_performed": false,
+  "limitations": [
+    "Not a fulltext review of all five papers",
+    "Not a comprehensive survey of the journal or global novelty",
+    "Full submission-guide text unavailable; detailed format rules not verified",
+    "Exact participant overlap and coding reliability deferred to data audit"
+  ]
+}

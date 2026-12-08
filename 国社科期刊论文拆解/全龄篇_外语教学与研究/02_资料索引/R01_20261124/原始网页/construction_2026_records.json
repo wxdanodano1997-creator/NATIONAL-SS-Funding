@@ -1,0 +1,102 @@
+[
+  {
+    "path": "/fetch/data-v-5ffb2883:0/dataList/0",
+    "resName": "分享"
+  },
+  {
+    "path": "/fetch/data-v-5ffb2883:0/dataList/1",
+    "id": 1238,
+    "resName": "RSS",
+    "url": ""
+  },
+  {
+    "path": "/fetch/data-v-5ffb2883:0/dataList/2",
+    "id": 1237,
+    "resName": "邮件订阅",
+    "url": ""
+  },
+  {
+    "path": "/fetch/data-v-5ffb2883:0/dataList/3",
+    "resName": "批量引用"
+  },
+  {
+    "path": "/fetch/data-v-1041c80e:0/menuData/1",
+    "id": 15447,
+    "name": "期刊介绍",
+    "fileName": "",
+    "linkType": "topic",
+    "linkValue": "19651"
+  },
+  {
+    "path": "/fetch/data-v-01406914:0/inforData",
+    "id": 173307726,
+    "resName": "英语“动–宾–方位”构式加工中的频率和形义或然性效应研究",
+    "authors": [
+      "张萍"
+    ],
+    "publicationName": "外语教学与研究",
+    "year": 2026,
+    "volume": "58",
+    "firstPageNum": 704,
+    "lastPageNum": "717",
+    "doi": "10.19923/j.cnki.fltr.2026.05.009",
+    "summary": "本研究以中国高水平英语学习者为对象，探索英语动词-论元的“动-宾-方位”（VOL）构式加工过程中的频率和形义或然性效应。通过提取中国学生万篇英语作文语料库中的VOL构式（即“VN<sub>1</sub> Prep N<sub>2</sub>”），并计算构式中的动词频率和形义或然性，再控制词长、词频和语义类别，最终获得160条VOL实验材料，分属4个子类（每个子类各40条）：in子类（VN<sub>1</sub> in N<sub>2</sub>）、with子类（VN<sub>1</sub> with N<sub>2</sub>）、on子类（VN<sub>1</sub> on N<sub>2</sub>）、from子类（VN<sub>1</sub> from N<sub>2</sub>）。50名学习者借助PsychoPy Studio软件完成的在线加工短语决策任务结果显示：1)频率在全部4个子类中均表现出显著效应；2)形义或然性在3个子类（除from子类外）中表现出显著效应；3)频率与形义或然性的交互效应在in子类中达到显著水平，在on子类中呈边缘显著，且频率表现出明显的“狮子份额”优势效应。本研究结果为动词-论元构式的频率效应假设提供了心理加工证据；形义或然性效应虽得到部分印证，但它更易受到频率、词长和语义等因素牵制。",
+    "contentUrl": "6583671",
+    "fileName": null
+  },
+  {
+    "path": "/fetch/data-v-01406914:0/articleList/4",
+    "id": 173307823,
+    "name": "本刊稿约",
+    "authors": "",
+    "url": "http://www.hssonline.cn/zh/article/173307823/"
+  },
+  {
+    "path": "/state/routerListNav/1",
+    "id": 15447,
+    "name": "期刊介绍",
+    "fileName": "",
+    "linkType": "topic",
+    "linkValue": "19651"
+  },
+  {
+    "path": "/state/routerListNav/3/children/0",
+    "id": 14801,
+    "name": "投稿指南",
+    "fileName": "",
+    "linkType": "item",
+    "linkValue": "10155"
+  },
+  {
+    "path": "/state/routerListNav/3/children/3",
+    "id": 14804,
+    "name": "在线投稿",
+    "fileName": "",
+    "linkType": "link",
+    "linkValue": "https://journals.hssonline.cn/"
+  },
+  {
+    "path": "/state/routerListNav2/1",
+    "id": 15447,
+    "name": "期刊介绍",
+    "fileName": "",
+    "linkType": "topic",
+    "linkValue": "19651"
+  },
+  {
+    "path": "/state/routerListNav2/3/children/0",
+    "id": 14801,
+    "name": "投稿指南",
+    "fileName": "",
+    "linkType": "item",
+    "linkValue": "10155"
+  },
+  {
+    "path": "/state/routerListNav2/3/children/3",
+    "id": 14804,
+    "name": "在线投稿",
+    "fileName": "",
+    "linkType": "link",
+    "linkValue": "https://journals.hssonline.cn/"
+  }
+]

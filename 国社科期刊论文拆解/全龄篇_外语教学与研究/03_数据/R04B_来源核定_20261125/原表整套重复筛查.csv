@@ -1,0 +1,5 @@
+﻿cohort,mode,n,sources,names_or_local_ids
+adolescent_CN_初二,strict,2,S012|初二汉语|row=33;S012|初二汉语|row=35,王子睿;杨叶凡
+adolescent_CN_初二,diagnostic_POS_and_terminal_punctuation,2,S012|初二汉语|row=33;S012|初二汉语|row=35,王子睿;杨叶凡
+teacher_EN_30-40,strict,2,S016|30-40|row=13;S016|30-40|row=18,12;17
+teacher_EN_30-40,diagnostic_POS_and_terminal_punctuation,2,S016|30-40|row=13;S016|30-40|row=18,12;17

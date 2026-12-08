@@ -1,0 +1,852 @@
+[PDF PAGE 1]
+Cognitive Science 50 (2026) e70205
+© 2026 Cognitive Science Society LLC.
+ISSN: 1551-6709 online
+DOI: 10.1111/cogs.70205
+Investigating the Bilingual Aging Lexicon: A Network
+Analysis of Word Associations in Chinese–English
+Bilinguals
+Ping Zhang, Xin Wang
+School of F oreign Languages, Soochow University
+Received 28 August 2025; received in revised form 12 March 2026; accepted 21 March 2026
+ABSTRACT
+The present study examines the bilingual aging lexicon by comparing word association net-
+works across four age groups of Chinese–English bilingual adults. Adopting network analysis with
+breadth-ﬁrst search-based sampling, results showed that in L1 (Chinese) networks, global connectivity
+increases from early to mid-adulthood, accompanied by reduced local clustering and enhanced global
+efﬁciency; the network remains relatively stable through midlife, followed by declining efﬁciency
+and progressively pronounced modular structure in late adulthood. The L2 (English) networks mir-
+ror L1 developmental trends in early and mid-adulthood but with substantially larger shifts; throughout
+adulthood, L2 exhibits lower global and local connectivity and weaker modularity compared to L1.
+These ﬁndings reveal distinct developmental trajectories for L1 and L2 semantic networks in bilin-
+guals, underscoring greater structural stability in the dominant language (L1) across adulthood relative
+to the nondominant language (L2). This L1–L2 asymmetry points to differential impacts of aging
+on bilingual lexical organization. Results are discussed in relation to compensatory mechanisms and
+enrichment accounts of cognitive aging.
+Keywords: Aging lexicon; Bilingual adult; Semantic network; Word association
+1. Introduction
+Network science provides a framework for modeling cognitive and linguistic systems,
+including the mental lexicon, as semantic networks where nodes represent words or concepts
+and edges indicate their associations (De Deyne, Kenett, Anaki, Faust, & Navarro, 2017).
+These networks are often derived from word association tasks, in which participants produce
+Correspondence should be sent to Xin Wang, School of Foreign Languages, Soochow University, Suzhou
+215006, China. E-mail: wxdanodano@hotmail.com
+
+
+[PDF PAGE 2]
+2o f2 5 P . Zhang, X. Wang / Cognitive Science 50 (2026)
+responses to cue words (De Deyne & Storms, 2008; Dubossarsky, De Deyne, & Hills, 2017;
+Li, Jiang, Shang, & Chen, 2021; Martinez & Vitevitch, 2024). Network metrics reveal struc-
+tural features of the mental lexicon that relate to cognitive processes. For example, average
+degree (<k>) reﬂects the average number of connections per node; lower average degree indi-
+cates sparser networks with fewer connections overall, which can lead to less efﬁcient infor-
+mation diffusion and retrieval, as activation spreads more slowly across a less interconnected
+structure (Wulff, Hills, & Mata, 2022). Average shortest path length ( L) measures the aver-
+age number of steps between nodes; longer paths indicate lower global efﬁciency, potentially
+slowing semantic retrieval and access to related concepts, as information must traverse more
+intermediary nodes (Cosgrove, Beaty, Diaz, & Kenett, 2023; Kenett, Anaki, & Faust, 2014).
+Clustering coefﬁcient ( C) measures the extent to which neighbors of a word are also neigh-
+bors of each other. In phonological networks, high clustering slows recognition by trapping
+activation among neighbors (Chan & Vitevitch, 2009), yet facilitates long-term word learning
+by reinforcing local structure (Goldstein & Vitevitch, 2014); in semantic networks, higher
+clustering strengthens local connectivity, facilitating the efﬁcient spread of activation within
+tightly knit clusters of related concepts. This local structure supports faster processing for
+closely related items, as activation is more likely to remain concentrated and reinforce asso-
+ciations among neighboring nodes, leading to greater priming effects for semantically associ-
+ated words (Siew, 2019), although sometimes this may come at the cost of reduced ﬂexibility
+in accessing distant concepts, as activation can be conﬁned in dense local modules. Modular-
+ity (Q) quantiﬁes the division of networks into communities; higher modularity implies more
+segregated modules that may enhance specialized knowledge but reduce overall cognitive
+ﬂexibility, as the network becomes more rigid and compartmentalized, limiting the ability to
+form novel connections across modules during tasks like creative problem-solving or diver-
+gent thinking (Campidelli, Domanti, Fusi, Kenett, & Agnoli, 2026; Kenett et al., 2014, 2016).
+Research on age-related changes in semantic networks often reports that networks derived
+from older adults’ responses appear structurally sparser than those of younger adults, with
+lower average degree, higher average path length, lower clustering coefﬁcients, and higher
+modularity (Cosgrove, Kenett, Beaty, & Diaz, 2021; Dubossarsky et al., 2017; Wulff et al.,
+2022). These patterns have traditionally been interpreted as reﬂecting age-related decline
+in lexical access and reduced efﬁciency in spreading activation, consistent with broader
+reductions in ﬂuid cognitive abilities. More recent work, however, proposes an alternative
+interpretation in which these patterns arise not from degradation but from cognitive network
+enrichment resulting from lifelong learning (Hills, 2025a, 2025b). Under this account, con-
+tinued experience expands the mental lexicon by adding nodes and connections, increasing
+vocabulary and crystallized knowledge. Paradoxically, this enrichment can produce behav-
+ioral patterns that resemble sparsening in derived networks. As the number of potential
+associations increases, competition among candidates during retrieval also increases, leading
+to higher response entropy and less predictable associations. Consequently, free association
+data may show reduced overlap across participants, yielding networks that appear less
+densely connected even when the underlying representation is more richly interconnected.
+This distinction highlights an important methodological issue: semantic networks derived
+from behavioral tasks may reﬂect both the structure of lexical representations and the
+ 15516709, 2026, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/cogs.70205 by Xin Wang - Soochow University , Wiley Online Library on [06/04/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+[PDF PAGE 3]
+P . Zhang, X. Wang / Cognitive Science 50 (2026) 3o f2 5
+processes involved in retrieving associations. In the present study, we focus on the structural
+properties of word association networks across age groups in bilingual speakers. While our
+analyses cannot fully disentangle representational enrichment from age-related changes in
+retrieval dynamics, examining patterns across languages and age groups can provide insight
+into how lifelong bilingual experience shapes the organization of the mental lexicon.
+Beyond age-related changes in monolingual networks, recent research has increasingly
+focused on cognitive development in bilingual adults and how bilingual experience interacts
+with aging. However, our understanding of the bilingual aging lexicon remains limited,
+particularly regarding structural differences between ﬁrst (L1) and second (L2) language
+networks within the same individuals. One relevant line of research comes from Borodkin,
+Kenett, Faust, and Mashal (2016), who used semantic ﬂuency data and small-world network
+analysis to compare L1 and L2 networks in English–Hebrew bilinguals. In a semantic
+ﬂuency task, participants generate words belonging to a speciﬁed category (e.g., animals),
+which differs methodologically from free word association tasks, where responses are not
+constrained by category membership. Because semantic ﬂuency responses may partly reﬂect
+category-based search strategies in addition to underlying lexical structure, ﬁndings derived
+from this paradigm cannot be assumed to generalize directly to networks constructed from
+word association data. Nevertheless, such studies provide useful insights into how bilingual
+experience may shape lexical organization. Borodkin et al. (2016) reported that L2 networks
+exhibited signiﬁcantly higher clustering coefﬁcients and lower modularity than both the bilin-
+guals’ own L1 networks and those of native Hebrew speakers. These differences persisted
+in a subsample where L2 vocabulary size was matched to that of native speakers, suggesting
+that structural variation may arise from factors such as later age of acquisition and reduced
+immersion rather than lexicon size alone. Differences in average shortest path length were
+inconsistent across analyses. Other reports, such as Agustín-Llach and Palapanidi (2024),
+suggest that L2 networks may be sparser, with higher average path lengths, lower clustering,
+and higher modularity—potentially reﬂecting less exposure or L1 interference. However,
+these results are based primarily on descriptive statistics without inferential testing, limiting
+their value for hypothesis development. Taken together, these studies suggest that language
+proﬁciency and language experience may shape the structural organization of bilingual
+lexical networks. Such differences may have broader implications for bilingual cognition,
+including well-documented patterns such as enhanced executive control alongside potential
+costs in lexical access speed (Bialystok, 2016).
+Despite these insights, little is known about age-related changes in bilingual semantic net-
+works in mid- to late adulthood, particularly among high-proﬁciency bilinguals with advanced
+education. This group offers a useful case for examining how lifelong bilingual experi-
+ence interacts with aging to inﬂuence network structure and related cognitive processes. The
+present study addresses this by analyzing semantic networks from a word association task
+with Chinese university English teachers aged 30–70. We ask:
+1. How do network metrics (average degree, average path lengths, clustering coefﬁcient,
+modularity) change with age in bilingual adults’ L1 (Chinese) and L2 (English) word
+association networks?
+ 15516709, 2026, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/cogs.70205 by Xin Wang - Soochow University , Wiley Online Library on [06/04/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+[PDF PAGE 4]
+4o f2 5 P . Zhang, X. Wang / Cognitive Science 50 (2026)
+2. Do age-related changes in network metrics differ between L1 and L2?
+Based on prior ﬁndings and the network enrichment account (Dubossarsky et al., 2017;
+Hills, 2025, 2025ab; Wulff et al., 2022), we hypothesize that older adults’ networks will
+show lower average degrees, higher average path lengths, lower clustering coefﬁcients, and
+higher modularity in both languages, reﬂecting the combined inﬂuences of accumulation and
+reorganization of vocabulary knowledge and cognitive decline. We also tentatively predict
+that L2 lexical networks may exhibit higher clustering coefﬁcients and lower modularity than
+L1 networks, in line with patterns reported in Borodkin et al. (2016), while acknowledging
+that those ﬁndings were derived from semantic ﬂuency data rather than word association
+tasks. No directional hypotheses are made for average degree or average shortest path length
+due to insufﬁcient consistent evidence.
+2. Methods
+2.1. Participants
+A total of 117 in-service English teachers (female = 78, male = 39) were recruited
+from universities across Jiangsu Province, China. Educational attainment included bache-
+lor’s (n = 25, 21.4%), master’s ( n = 16, 13.7%), and doctoral degrees ( n = 75, 64.1%), with
+29 participants (24.8%) reporting experience of studying abroad. Participants were stratiﬁed
+into four age groups following standard decadal classiﬁcations in aging research: 30–40 years
+(n = 30, M = 36.23, SD = 2.81), 41–50 years ( n = 30, M = 42.73, SD = 2.64), 51–60 years
+(n = 30, M = 54.53, SD = 2.91), and 61–70 years ( n = 27, M = 65.04, SD = 2.43). No
+participants reported neurological disorders or cognitive impairments.
+2.2. Materials
+The study employed a continued word association task using 30 English and 30 Chi-
+nese stimulus words originally selected by Zhang (2010). The 30 English cue words were
+drawn from the 1000 and 2000 word lists in Nation’s (1990) frequency lists to ensure
+high familiarity among learners. A recheck with Nation’s (2016) updated BNC/COCA lists
+showed that 27 of these words still fall within the top 2000 frequency bands, while three
+words (imply, essential, and complex) now appear in the 3000-word list. This consistency
+suggests that the original selection remains highly representative of high-frequency and
+widely used vocabulary even after more than a decade. To mitigate potential confounding
+variables, the stimuli were matched on part-of-speech category (nouns, verbs, adjectives),
+concreteness (concrete vs. abstract), and word length/strokes. For English words, a paired-
+samples t-test revealed a signiﬁcant difference in concreteness ratings between concrete
+and abstract items, t(29) = 39.55, p < .001. In contrast, ANOV A indicated no signiﬁcant
+difference in concreteness across the three parts of speech, F(2, 27) = 0.03, p = .971.
+Nonparametric tests further conﬁrmed the absence of signiﬁcant differences in word length
+between concrete and abstract stimuli (Mann–Whitney U = 97.50, z =− 0.63, p = .526)
+and across parts of speech (Kruskal–Wallis H(2) = 1.06, p = .590). For the Chinese stimuli,
+ 15516709, 2026, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/cogs.70205 by Xin Wang - Soochow University , Wiley Online Library on [06/04/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+[PDF PAGE 5]
+P . Zhang, X. Wang / Cognitive Science 50 (2026) 5o f2 5
+a Kruskal–Wallis test showed no signiﬁcant difference in strokes across the three parts of
+speech, H(2) = 5.28, p = .071. Similarly, concreteness ratings did not differ signiﬁcantly
+across the three categories, H(2) = 2.39, p = .302. When comparing concrete and abstract
+Chinese items, Wilcoxon rank-sum tests revealed a signiﬁcant difference in concreteness,
+W = 121.00, z =− 4.63, p < .001, with a large effect size ( r =− .844). In contrast, no
+signiﬁcant difference emerged in strokes between concrete and abstract items ( W = 219.50,
+z =− 0.54, p = .590). See Appendix S1 for the complete stimulus word list.
+2.3. Procedure
+Data for the present study were collected in the second half of 2024. Since the participants
+were all university teachers, it was not possible to collect data in a group setting like with
+students. We, therefore, built an online applet for data collection. Before the main study,
+several pilot tests were implemented to improve the order of words, the instructions, font
+size, and line spacing, which made the task more reliable and easier to use. For accessibility
+purposes, the applet also provided an optional voice-input function for participants who found
+typing inconvenient. In such cases, spoken responses were automatically converted into text
+before submission. The system stored only the ﬁnal textual responses and did not record the
+speciﬁc input modality used for each response.
+Each stimulus word was shown on its own page. The instructions for the English task were:
+“In the following test, an English word will appear on each of the 30 pages. When you see
+the word, please write down the ﬁrst three English words that come to your mind right away.
+Do not think too long. The label in parentheses indicates their part of speech: n. = noun;
+v. = verb; adj. = adjective.” The Chinese instructions were the same, but translated carefully
+to keep the meaning consistent. There was no time limit, so participants could answer at their
+own pace and give spontaneous responses, and they needed to enter exactly three words for
+each stimulus before moving to the next page. The participants completed the English word
+association task ﬁrst and did the Chinese task about 6 months later. Informed consent was
+obtained from all participants before they started.
+2.4. Analysis
+As participants were instructed to provide three valid responses for each stimulus, and the
+online interface enforced this rule by preventing progression until all three ﬁelds were com-
+pleted, no responses were blank, skipped, or excluded during data collection. As a result, the
+30–40, 41–50, and 51–60 age groups each contributed 2700 valid associations per language
+(30 participants × 30 stimuli × 3 responses). The 61–70 age group included 27 participants
+due to recruitment constraints with this age range, yielding 2430 responses per language. All
+data were retained to maintain the authenticity of the response distribution.
+Prior to analysis, responses were carefully normalized to ensure cross-group comparability.
+For the English data, all responses were standardized to American English spelling (e.g., color
+instead of colour) to eliminate orthographic inconsistencies. Minor typographical or spelling
+errors resulting from accidental input mistakes were corrected (e.g., moutain → mountain).
+Inﬂected forms (e.g., loves, loved) were lemmatized to their base forms (e.g., love)s ot h a t
+ 15516709, 2026, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/cogs.70205 by Xin Wang - Soochow University , Wiley Online Library on [06/04/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+[PDF PAGE 6]
+6o f2 5 P . Zhang, X. Wang / Cognitive Science 50 (2026)
+different morphological variants would not be treated as separate nodes in the semantic net-
+work. For Chinese responses, adjectival responses were normalized by removing the struc-
+tural particle “ /ZdZ11184”( de), which carries no semantic weight in this context (e.g., /ZdZ9262/ZdZ986/ZdZ11184 [piào-
+liang de , beautiful] → /ZdZ9262/ZdZ986 [piàoliang, beautiful]). This step ensured equivalence between
+forms with and without the particle.
+Following established methodologies (Coronges, Stacy, & V alente, 2007; Zortea, Mene-
+gola, Villavicencio, & de Salles, 2014), we constructed response–response (R–R) networks
+to model the bilingual aging lexicon, prioritizing this approach for its ability to capture pro-
+ductive lexical organization from freely generated words. In R–R networks, nodes represent
+unique response words, and edges reﬂect co-occurrence when two responses appear under the
+same cue. Edge weight equals the number of distinct cues in which a pair co-occurred. Within
+each cue, responses were treated at the type level, meaning that duplicate responses were
+removed so that each response word appeared only once per stimulus. Consequently, a pair
+of responses could contribute at most one co-occurrence per cue, and higher edge weights
+indicate that the two concepts were jointly produced under multiple different cues, reﬂecting
+stronger contextual similarity across stimuli. For example, in the 30–40 age group, air and
+rain co-occurred once (under DRY; weight = 1), body and heart twice ( MENTAL, SOFT),
+and cold and water three times ( DRY, RIVER, HOT), with higher weights signaling stronger
+contextual similarity. We selected R–R over stimulus–response (S–R) or stimulus–stimulus
+(S–S) networks to ensure ecological validity and analytical power. S–R networks, while
+capturing direct associative strength, require repeated testing rounds—impractical with older
+adults. S–S networks, limited to our 30 cue words, produce small graphs ( ≤ 30 nodes) that
+primarily reﬂect associative domain overlap among cues (i.e., shared response proﬁles). In
+contrast, R–R networks can effectively represent the productive lexicon, and this type of
+co-occurrence network construction method aligns with broader network science traditions
+in semantic, conceptual, and informational networks (Marjieh et al., 2025; Siew, Wulff,
+Beckage, & Kenett, 2019).
+We computed key graph-theoretic metrics to characterize word association network struc-
+ture, building on prior work linking these indices to cognitive processes (Cosgrove et al.,
+2023; Kenett et al., 2014; Siew, 2019; Wulff et al., 2022). In summary, average degree ( <k>)
+reﬂects global connectivity; lower values indicate sparser networks with slower information
+diffusion (Wulff et al., 2022). Average shortest path length ( L) measures global efﬁciency;
+longer paths imply reduced retrieval speed, as activation traverses more steps to reach distant
+concepts (Cosgrove et al., 2023). Clustering coefﬁcient ( C) quantiﬁes local connectivity by
+measuring the extent to which neighbors of a node are also connected to each other. Higher
+clustering reﬂects densely interconnected local neighborhoods, which can facilitate rapid acti-
+vation spread among closely related concepts and support efﬁcient processing of semantically
+associated items (Siew, 2019). Modularity (Q) assesses community-level segregation by quan-
+tifying the extent to which the network is divided into relatively distinct modules. Higher
+modularity indicates stronger separation between communities, reﬂecting a more compart-
+mentalized lexical organization that may constrain ﬂexible access across semantic domains
+(Kenett et al., 2014, 2016).
+ 15516709, 2026, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/cogs.70205 by Xin Wang - Soochow University , Wiley Online Library on [06/04/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+[PDF PAGE 7]
+P . Zhang, X. Wang / Cognitive Science 50 (2026) 7o f2 5
+Network metrics, including n, m, <k>, L, C,a n d Q, were computed using NetworkX,a
+Python package for complex network analysis (Hagberg, Schult, & Swart, 2008). Modularity
+was calculated via the Louvain algorithm (Blondel, Guillaume, Lambiotte, & Lefebvre,
+2008) implemented in NetworkX’s community module. To maintain the ecological validity
+of the semantic networks, no artiﬁcial control was applied to the number of nodes when
+constructing and reporting the original networks for each age/language group. However, for
+the statistical comparison involving repeated subgraph sampling, strict control of node counts
+was implemented to guarantee comparability and statistical rigor. During this phase, we
+adopted a breadth-ﬁrst search (BFS)–based subgraph sampling approach rather than node-
+resampling or participant-level bootstrapping. Node-resampling methods (e.g., Efron-style
+bootstrapping) are often applied in semantic ﬂuency studies, where networks are dense and
+category-based, but they may fragment sparser word association networks and distort connec-
+tivity. Participant-level bootstrapping (Christensen & Kenett, 2023) is more appropriate when
+individual-level networks can be reliably estimated, which is not feasible for single-round
+word association data. In contrast, BFS sampling preserves local connectivity and clustering
+structure while providing size-controlled subnetworks for structural comparisons across
+groups (Leskovec & Faloutsos, 2006; Maiya & Berger-Wolf, 2011).
+Starting from randomly selected seed nodes, BFS iteratively expanded through neighbor-
+ing nodes until reaching the target subgraph size ( n = 1000), with 100 replicates per net-
+work. In prior network-sampling research, BFS subgraphs typically include about 10–30%
+of the original nodes, a range shown to preserve key topological properties (Leskovec &
+Faloutsos, 2006; Maiya & Berger-Wolf, 2011). However, these guidelines are primarily based
+on very large networks with thousands or millions of nodes. In comparatively sparse word
+association networks, smaller samples can easily fragment the graph and distort connectiv-
+ity patterns, particularly when co-occurrence relationships depend on a limited set of cue
+words. Larger subgraphs, therefore, provide greater structural representativeness and help pre-
+serve the global connectivity and modular organization of the original network. Accordingly,
+the present study used a relatively large subgraph size—approximately 70% of the original
+network—to balance structural ﬁdelity with statistical replication. This choice ensured that
+the extracted subnetworks retained the major connectivity patterns of the full networks while
+still allowing repeated sampling for statistical comparison. Importantly, the goal of this BFS-
+based sampling procedure was not to approximate different cue-word samples but to generate
+size-controlled subnetworks that preserved the underlying response–response co-occurrence
+structure. Because edges in R–R networks depend on responses co-occurring across multi-
+ple cues, reducing the number of cues during network construction would substantially limit
+co-occurrence opportunities and often lead to fragmented graphs with unstable connectivity
+patterns. By contrast, BFS sampling maintains the full cue structure while enabling controlled
+comparisons across age groups and languages. Although R–R networks often exhibit limited
+edge overlap across groups due to age-related associative differences, the resulting structural
+metrics (e.g., degree, clustering) remain comparable because they quantify relative topology
+independent of speciﬁc lexical content—provided that cues, instructions, and network scale
+are consistent (as in Zortea et al., 2014; Jeong & Hills, 2024; Martinez & Vitevitch, 2024).
+To further increase transparency, we also quantiﬁed the degree of response overlap using
+ 15516709, 2026, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/cogs.70205 by Xin Wang - Soochow University , Wiley Online Library on [06/04/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+[PDF PAGE 8]
+8o f2 5 P . Zhang, X. Wang / Cognitive Science 50 (2026)
+Table 1
+Network metrics across age groups and languages
+Network metrics 30–40 41–50 51–60 61–70
+Cn En Cn En Cn En Cn En
+n 1313 1044 1350 1110 1349 1196 1418 1212
+m 38,913 27,068 42,944 35,081 42,135 35,153 43,919 37,784
+<k> 59.27 51.85 63.62 63.21 62.47 58.78 61.94 62.35
+L 2.565 2.406 2.421 2.115 2.382 2.326 2.495 2.264
+C 0.939 0.916 0.930 0.897 0.935 0.917 0.945 0.912
+Q 0.746 0.686 0.721 0.598 0.692 0.718 0.767 0.653
+Abbreviations: C, clustering coefﬁcient; <k>, average degree; L, average shortest path length; m, number of
+edges; n, number of nodes; Q, modularity.
+Table 2
+Descriptive statistics (M and SD) for subgraph metrics across age groups and languages
+Metric 30–40 41–50 51–60 61–70
+Cn En Cn En Cn En Cn En
+<k> 58.943 51.591 63.105 62.827 62.293 57.746 61.152 61.481
+(0.767) (0.359) (0.883) (0.599) (0.962) (0.579) (0.931) (0.631)
+L 2.410 2.388 2.312 2.081 2.259 2.281 2.362 2.208
+(0.033) (0.006) (0.025) (0.014) (0.028) (0.018) (0.036) (0.019)
+C 0.937 0.914 0.927 0.892 0.932 0.913 0.942 0.906
+(0.010) (0.003) (0.007) (0.006) (0.008) (0.010) (0.010) (0.008)
+both overall vocabulary and cue-level measures, with detailed results provided in a separate
+OSF document (Word Association Response Overlap Across Age Groups). This Supplemen-
+tary Analysis documents the age-related differences in response words without affecting the
+main structural comparisons. Structural comparisons were conducted on size-controlled sub-
+networks to ensure metric reliability independent of differences in vocabulary size. For each
+sampled subgraph, we computed average degree ( <k>), average shortest path length ( L),
+clustering coefﬁcient ( C), and modularity ( Q). The resulting metric distributions across the
+100 replicates were then subjected to two-way ANOV As or nonparametric tests to examine
+differences across age groups and languages.
+All datasets and analysis scripts used in this study are available on OSF at https://osf.io/
+t6wsb/.
+3. Results
+Descriptive results for original networks and subnetworks are summarized in Tables 1
+and 2, respectively. Note that the original network metrics are reported for reference but
+vary due to unequal node and edge counts. Key results and interpretations are based on
+ 15516709, 2026, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/cogs.70205 by Xin Wang - Soochow University , Wiley Online Library on [06/04/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+[PDF PAGE 9]
+P . Zhang, X. Wang / Cognitive Science 50 (2026) 9o f2 5
+statistical comparisons using 1000-node BFS subgraphs, which control for network size and
+enable valid group differences.
+For average degree ( <k>), Chinese networks have consistently higher <k> than their
+English counterparts across all age groups. The two-way ANOV A revealed signiﬁcant main
+effects of age, F(3, 792) = 4000.397, p < .001, η2p = 0.938, language, F(1, 792) = 3202.462,
+p < .001, η2p = 0.802, and a signiﬁcant interaction, F(3, 792) = 1210.992, p < .001,
+η2p = 0.821. Post hoc pairwise comparisons with Bonferroni correction further clariﬁed these
+effects. In the Chinese (L1) networks, <k> increased from 30–40 to 41–50, reaching a peak
+(t(198) = –35.57, p < .001, Cohen’s d = 5.03). Among the older three groups, <k> declined
+gradually from 41–50 to 51–60 ( t(198) = 6.21, p < .001, d = 0.88), and further to 61–70
+(t(198) = 8.52, p < .001, d = 1.21). Notably, the largest effect size among all L1 com-
+parisons was between 30–40 and 41–50 ( d = 5.03). The English (L2) networks exhibited a
+more dynamic trajectory, but peaking again in the 41–50 group ( t(198) = –160.90, p < .001,
+d = 22.75). It then declined to 51–60 ( t(198) = 60.96, p < .001, d = 8.62) and rose again
+in 61–70 ( t(198) = –43.58, p < .001, d = 6.16). Despite this rebound, the 61–70 group
+remained below the 41–50 group ( t(198) = 15.46, p < .001, d = 2.19). Importantly, all effect
+sizes among the three older groups were smaller ( d = 2.19–8.62) than those comparing 30–40
+with any older group ( d = 12.76–22.75). Regarding between-language comparisons, Chinese
+networks exhibited higher <k> than English networks in four groups, although the effect
+sizes in 41–50 and 61–70 group were small: 30–40 ( t(198) = 86.80, p < .001, d = 12.28),
+41–50 (t(198) = 2.61, p = .039, d = 0.37), 51–60 ( t(198) = 40.48, p < .001, d = 5.72), and
+61–70 (t(198) = –2.92, p = .016, d = 0.41).
+For average shortest path length ( L), English networks have consistently lower L than their
+Chinese counterparts, except in the 51–60 age group. The two-way ANOV A revealed sig-
+niﬁcant main effects of age, F(3, 792) = 2356.417, p < .001, η2p = 0.899, language, F(1,
+792) = 3093.775, p < .001, η2p = 0.796, and a signiﬁcant interaction, F(3, 792) = 1157.956,
+p < .001, η2p = 0.814. Post hoc pairwise comparisons revealed that in the L1 networks, L
+decreased from 30–40 to 41–50 ( t(198) = 23.53, p < .001, d = 3.33), and further to 51–60
+(t(198) = 34.78, p < .001, d = 4.92), before rising from 51–60 to 61–70 ( t(198) = –22.31,
+p < .001, d = 3.16). The 51–60 group is characterized by the lowest L among the four groups.
+The L2 networks showed that L dropped to its lowest in the 41–50 group ( t(198) = 198.91,
+p < .001, d = 28.13), then increased to 51–60 ( t(198) = –86.16, p < .001, d = 12.19), with a
+small decline from 51–60 to 61–70 ( t(198) = 27.89, p < .001, d = 3.94). Notably, the largest
+effect size occurred in the comparison between 30–40 and 41–50 ( d = 28.13), showing dra-
+matic changes during early-to-mid adulthood. Between-language comparisons revealed that
+L2 networks had signiﬁcantly lower L in three of four age groups: 30–40 ( t(198) = 6.42,
+p < .001, d = 0.91), 41–50 (t(198) = 79.84, p < .001, d = 11.29), and 61–70 (t(198) = 37.56,
+p < .001, d = 5.31). In the 51–60 group, L1 networks exhibited shorter L (t(198) = –6.67,
+p < .001, d = 0.94), although the effect size was small.
+Concerning clustering coefﬁcient ( C), L1 networks have consistently higher C than their
+L2 counterparts across all age groups. The two-way ANOV A revealed signiﬁcant main effects
+of age, F(3, 792) = 1993.222, p < .001, η2p = 0.883, language, F(1, 792) = 28,569.683,
+p < .001, η2p = 0.973, and an interaction, F(3, 792) = 620.953, p < .001, η2p = 0.702.
+ 15516709, 2026, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/cogs.70205 by Xin Wang - Soochow University , Wiley Online Library on [06/04/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+[PDF PAGE 10]
+10 of 25 P . Zhang, X. Wang / Cognitive Science 50 (2026)
+Post hoc comparisons showed that L1 networks had the lowest C in the 41–50 group. It
+decreased from 30–40 to 41–50 ( t(198) = 21.80, p < .001, d = 3.08), before increasing
+to 51–60 ( t(198) = –14.71, p < .001, d = 2.08), and further to 61–70 ( t(198) = –24.86,
+p < .001, d = 3.52). The L2 networks followed an overall trend similar to L1, but with
+an additional late-life decline. Speciﬁcally, C decreased from 30–40 to 41–50, reaching its
+minimum ( t(198) = 160.25, p < .001, d = 22.66). It then rose to 51–60 ( t(198) = –84.08,
+p < .001, d = 11.89) and declined again to 61–70 ( t(198) = 24.73, p < .001, d = 3.50).
+Regarding between-language differences, L1 networks showed signiﬁcantly higher C than L2
+networks: 30–40 ( t(198) = 55.66, p < .001, d = 7.87), 41–50 ( t(198) = 135.91, p < .001,
+d = 19.22, 51–60 (t(198) = 50.33, p < .001, d = 7.12), and 61–70 (t(198) = 141.77, p < .001,
+d = 20.05).
+Finally, regarding modularity ( Q), L1 networks have consistently higher Q than L2 across
+all age groups. The analyses showed signiﬁcant main effects of age, F(3, 792) = 1698.889,
+p < .001, η2p = 0.866, language, F(1, 792) = 15,447.382, p < .001, η2p = 0.951, and an
+interaction, F(3, 792) = 1199.759, p < .001, η2p = 0.820. Post hoc comparisons revealed
+developmental trajectories similar to those observed for clustering coefﬁcient. In the L1 net-
+works, Q decreased signiﬁcantly from 30–40 to 41–50 ( t(198) = 16.69, p < .001, d = 2.36),
+then increased to 51–60 (t(198) = –3.73, p = .003, d = 0.53), and further to 61–70 (t(198) = –
+30.87, p < .001, d = 4.37). Notably, the largest increase in adjacent comparisons occurred
+between 51–60 and 61–70 ( d = 4.37), representing the most pronounced late-life consolida-
+tion of modular structure in L1 lexicon. In the L2 networks, Q declined to its minimum at
+41–50 ( t(198) = 117.04, p < .001, d = 16.55), then rebounded to 51–60 ( t(198) = –76.86,
+p < .001, d = 10.87). From 51–60 to 61–70, there was a decline ( t(198) = 27.47, p < .001,
+d = 3.88).
+Fig. 1 illustrates the developmental trajectories of four network metrics across four age
+groups in Chinese (L1) and English (L2), including average degree, average shortest path
+length, clustering coefﬁcient, and modularity. Figs. 2–9 present network visualization for Chi-
+nese (L1) and English (L2) among Chinese–English bilingual adults across four age groups
+(30–40, 41–50, 51–60, 61–70). Each ﬁgure illustrates the network for a speciﬁc language–
+age combination. They were constructed in Gephi using the Fruchterman–Reingold layout.
+Node size and label font size were scaled by degree, and edges were displayed in light gray
+to improve clarity. The actual response words are shown as node labels, providing a more
+meaningful interpretation of core and peripheral concepts.
+4. Discussion
+The ﬁndings regarding the age-related development of Chinese word association networks
+in L1 reveal nonlinear trajectories across adulthood for all key network metrics. Average
+shortest path length, clustering coefﬁcient, and modularity each followed a U-shaped pattern,
+reaching a minimum in middle adulthood (primarily in the 41–50 age group, with cluster-
+ing coefﬁcient and modularity showing lowest values there, and average shortest path length
+continuing to decline until 51–60 before rebounding in late life). In contrast, average degree
+ 15516709, 2026, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/cogs.70205 by Xin Wang - Soochow University , Wiley Online Library on [06/04/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+[PDF PAGE 11]
+P . Zhang, X. Wang / Cognitive Science 50 (2026) 11 of 25
+Fig. 1. Developmental trajectories of four network metrics across four age groups in Chinese (L1) and English
+(L2): (a) average degree; (b) average shortest path length; (c) clustering coefﬁcient; (d) modularity.
+exhibited an inverted U-shaped trajectory, with the lowest value in the 30–40 group, peaking
+in the 41–50 group, and declining thereafter. These dynamics highlight prominent changes
+during early-to-mid adulthood, particularly between the 30–40 and 41–50 groups, where
+between-group effect sizes were substantially larger than those observed in other adjacent
+comparisons. Notably, when analyses are restricted to contrasting early adulthood (30–40)
+with late adulthood (61–70)—as in some prior studies—older adults exhibit higher average
+degree, shorter average shortest path length, higher clustering coefﬁcient, and greater modu-
+larity, potentially masking the intermediate ﬂuctuations in middle adulthood.
+Overall, these observed patterns are partially consistent with prior work. Zortea et al.
+(2014) compared R–R network structures across children, adults, and older adults, reporting
+a higher clustering coefﬁcient in older adults than middle-aged adults—similar to our results,
+suggesting that lexical reorganization in later life may reﬂect adaptive strategies to main-
+ 15516709, 2026, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/cogs.70205 by Xin Wang - Soochow University , Wiley Online Library on [06/04/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+[PDF PAGE 12]
+12 of 25 P . Zhang, X. Wang / Cognitive Science 50 (2026)
+Fig. 2. Chinese network for 30–40 group ( n = 1313, m = 38,913).
+tain semantic cohesion despite cognitive aging. However, their older group showed longer
+paths than adults, which contrasts with our ﬁndings. This can be attributed to differences in
+participants’ age distributions. While their study compared young adults (mean age = 21.8
+years) with signiﬁcantly older adults (mean age = 70.89 years), our sample spanned middle-
+aged to older bilinguals (30–70 years) without including younger adults. Crucially, our data
+revealed an inﬂection point around age 50, after which average shortest path length began
+increasing. This trajectory suggests that if we included participants beyond 70 years—as
+Zortea et al. (2014) did—we might similarly observe average shortest path length exceed-
+ing those of younger groups. Additionally, procedural differences may further contribute to
+ 15516709, 2026, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/cogs.70205 by Xin Wang - Soochow University , Wiley Online Library on [06/04/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+[PDF PAGE 13]
+P . Zhang, X. Wang / Cognitive Science 50 (2026) 13 of 25
+Fig. 3. English network for 30–40 group ( n = 1044, m = 27,068).
+the discrepancies. In our study, each age-speciﬁc subgraph was constrained to 1000 nodes for
+comparability, derived from 30 cues eliciting three associations each. In contrast, Zortea et al.
+(2014) used 87 cues with one response per cue, yielding networks with fewer than 700 nodes.
+This disparity in network scale and response elicitation (multiple vs. single associations)
+could inﬂuence global metrics, particularly average shortest path length, which is sensitive
+to node count and edge density. Moreover, Zortea et al. (2014) did not employ subgraph boot-
+strapping or report statistical testing of network metric differences, leaving the signiﬁcance
+of young versus older adult contrasts uncertain.
+ 15516709, 2026, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/cogs.70205 by Xin Wang - Soochow University , Wiley Online Library on [06/04/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+[PDF PAGE 14]
+14 of 25 P . Zhang, X. Wang / Cognitive Science 50 (2026)
+Fig. 4. Chinese network for 41–50 group ( n = 1350, m = 42,944).
+In another large-scale study, Dubossarsky et al. (2017) reported patterns that align closely
+with several of our ﬁndings, though with shifts in developmental timing. We observed that
+average degree increased from ages 30–50, peaking in the 41–50 group before steadily
+declining—a trajectory broadly consistent with their report of in-degree and out-degree ris-
+ing through early adulthood, peaking around age 30, and declining thereafter. As for average
+shortest path length, Dubossarsky et al. (2017) documented a steady increase beginning as
+ 15516709, 2026, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/cogs.70205 by Xin Wang - Soochow University , Wiley Online Library on [06/04/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+[PDF PAGE 15]
+P . Zhang, X. Wang / Cognitive Science 50 (2026) 15 of 25
+Fig. 5. English network for 41–50 group ( n = 1110, m = 35,081).
+early as age 30, different from our ﬁndings, where the rise was delayed until after age 60.
+Regarding clustering coefﬁcient, both studies observed a general decline across adulthood,
+but the timing of the rebound differed: Dubossarsky et al. (2017) reported a modest uptick
+only in the 60–70 age range, whereas our data showed the increase beginning earlier, from
+the 41–50 group onward. These differences in timing—particularly the delayed peak in aver-
+age degree, the postponed onset of increasing path length, and the early onset of increas-
+ing clustering coefﬁcient—are likely attributable to sample characteristics. Our participants
+were exclusively university-level English teachers, a highly educated and cognitively engaged
+group with sustained, intensive language use. This proﬁle contrasts with the more heteroge-
+ 15516709, 2026, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/cogs.70205 by Xin Wang - Soochow University , Wiley Online Library on [06/04/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+[PDF PAGE 16]
+16 of 25 P . Zhang, X. Wang / Cognitive Science 50 (2026)
+Fig. 6. Chinese network for 51–60 group ( n = 1349, m = 42,135).
+neous population in Dubossarsky et al. (2017), and may have extended the period of network
+expansion and preserved semantic efﬁciency into later adulthood. The shared late-life rebound
+in clustering across studies further supports the idea that compensatory reorganization occurs
+in older adults who remain linguistically active, regardless of earlier developmental pace.
+Jeong and Hills (2024) further demonstrated cross-linguistic variability in aging trajectories
+by comparing English, Spanish, and Dutch word association networks. For average degree,
+they reported a monotonic decline across the lifespan in all three languages, which contrasts
+with our inverted U-shaped trajectory in adulthood (rising to a peak at 41–50 before declin-
+ing) and with Dubossarsky et al. (2017) lifespan inverted U-shaped pattern. This discrepancy
+likely arises from procedural differences in network construction: our response −response
+ 15516709, 2026, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/cogs.70205 by Xin Wang - Soochow University , Wiley Online Library on [06/04/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+[PDF PAGE 17]
+P . Zhang, X. Wang / Cognitive Science 50 (2026) 17 of 25
+Fig. 7. English network for 51–60 group ( n = 1196, m = 35,153).
+networks reﬂect word co-occurrence, Dubossarsky et al. (2017) used cue −cue networks that
+capture semantic overlap, and Jeong and Hills (2024) combined direct association edges with
+co-occurrence links. The inclusion of both edge types may reduce sensitivity to changes
+in associative strength, leading to consistently declining degree values across age. While
+their regression models suggested a universal increase in average shortest path length and
+decline in clustering coefﬁcient with age, raw averages revealed language-speciﬁc patterns:
+clustering coefﬁcient in English networks declined slowly before rebounding around age
+60—resembling our ﬁndings—whereas average shortest path length increased sharply after
+60. Our observation of delayed average shortest path length elevation (emerging only after
+60, vs. steady decline until then) further reﬂects the unique proﬁle of our participants,
+ 15516709, 2026, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/cogs.70205 by Xin Wang - Soochow University , Wiley Online Library on [06/04/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+[PDF PAGE 18]
+18 of 25 P . Zhang, X. Wang / Cognitive Science 50 (2026)
+Fig. 8. Chinese network for 61–70 group ( n = 1418, m = 43,919).
+whose sustained educational engagement could buffer typical aging effects on efﬁciency of
+semantic organization in the L1 mental lexicon. However, conclusions regarding the struc-
+ture of semantic networks in late adulthood should be drawn with caution, as within-group
+variability tends to be greater in older adults than in younger populations. For example, Cos-
+grove et al. (2021) observed contrasting patterns of semantic network structure between two
+groups of subjects of similar age range and recruited from the same community, while Wulff
+et al. (2022) research on individual semantic networks also highlights the pronounced vari-
+ability within older populations.
+ 15516709, 2026, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/cogs.70205 by Xin Wang - Soochow University , Wiley Online Library on [06/04/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+[PDF PAGE 19]
+P . Zhang, X. Wang / Cognitive Science 50 (2026) 19 of 25
+Fig. 9. English network for 61–70 group ( n = 1212, m = 37,784).
+Furthermore, our ﬁndings suggest that network modularity rises with greater magnitude
+in later adulthood, with the 61–70 group demonstrating substantially higher modularity than
+other age groups. This observation mirrors ﬁndings from Cosgrove et al. (2021) and Cosgrove
+et al. (2023), in which older adults (typically aged 60 +) showed notably higher modularity
+than younger groups. The late-life increase in modularity renders support for theoretical
+accounts proposing compensatory mechanisms in aging, such as the compensation-related
+utilization of neural circuits hypothesis (Reuter-Lorenz & Cappell, 2008), which posits that
+older adults develop more segregated neural subsystems to maintain cognitive function. The
+trajectory observed here—relatively stable modularity through midlife followed by post-60
+increases—suggests this compensatory mechanism may become particularly salient after
+retirement age. However, this pattern could also result from older adults producing more
+ 15516709, 2026, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/cogs.70205 by Xin Wang - Soochow University , Wiley Online Library on [06/04/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+[PDF PAGE 20]
+20 of 25 P . Zhang, X. Wang / Cognitive Science 50 (2026)
+responses within the same semantic group, due to reduced ability to switch categories.
+For example, when given the cue shuì (/ZdZ11405, “sleep”), the 61–70 age group often generated
+tightly related bedroom items— chuáng (/ZdZ5046, “bed”), bèizi (/ZdZ15831 /ZdZ4220, “quilt”), w¯endù (/ZdZ9045 /ZdZ5074,
+“temperature”)—staying within a single “bedroom/sleep environment” cluster. In contrast,
+younger groups switched more freely across clusters: the 51–60 group produced chuáng
+(/ZdZ5046, “bed”), mèng (/ZdZ7634, “dream”), h¯eiyè (/ZdZ21501 /ZdZ3656, “night”); the 41–50 group gave h¯aqian
+(/ZdZ2548/ZdZ8268,“ y a w n ” ) ,zhˇentou (/ZdZ7361/ZdZ3680, “pillow”), chu¯ang (/ZdZ12227, “window”); and the 30–40 group
+offered kùn (/ZdZ3100, “sleepy”), mènghuà (/ZdZ7634/ZdZ16649, “sleep-talking”), sh¯ufu (/ZdZ14142/ZdZ7225, “comfortable”).
+This age-related tendency to remain in one cluster densiﬁes intramodule connections and
+increases modularity even if the underlying lexical network stays the same. This modularity
+pattern holds implications for creativity, as recent research (Campidelli et al., 2026) has
+shown that individuals with lower modularity and shorter path lengths exhibit higher creative
+performance. In our study, these metrics reach their minimum during middle adulthood—
+average shortest path length at its lowest in the 51–60 group and modularity in the 41–50
+group—suggesting that creativity may peak among bilingual adults in midlife.
+Another important ﬁnding of this study concerns the systematic structural differences
+between L1 and L2 semantic networks. Overall, the L1 networks exhibited higher average
+degrees, longer paths, higher clustering, and greater modularity than L2 networks. These
+patterns both align with and diverge from previous bilingual network studies. For example,
+Borodkin et al. (2016) examined English–Hebrew bilingual semantic network using a seman-
+tic ﬂuency task and found that L1 networks tend to have longer path lengths and higher mod-
+ularity. Thus, it can be assumed that L1 semantic systems are more community-structured,
+which may provide advantages for ﬂexible and efﬁcient lexical retrieval in spontaneous
+language use. However, contrary to Borodkin et al. (2016) observation, our data revealed sig-
+niﬁcantly higher clustering coefﬁcients in L1 networks. This discrepancy may originate from
+differences in participant demographics and network construction methods. Their partici-
+pants were undergraduates, and the cues were drawn from restricted semantic categories (e.g.,
+fruits, vegetables,a n d animals) with networks capped at fewer than 100 nodes. In compari-
+son, our participants were all over the age of 30 and working as university English teachers.
+More critically, the networks were derived from a free word association task and comprised of
+over 1000 nodes, which allowed for a more spontaneous and unconstrained representation of
+semantic networks. Our ﬁndings on path length and clustering are consistent with more recent
+work by Agustín-Llach and Palapanidi (2024) on Greek–Spanish bilinguals, and Martinez
+and Vitevitch (2024), who compared L1 English and L2 Kaqchikel semantic networks. These
+studies, along with ours, suggest that the enhanced global and local connectivity observed in
+L1 semantic networks is robust across both younger and older adult populations.
+Importantly, the ﬁndings reveal that, across both L1 and L2, and for all network met-
+rics, middle adulthood is marked by dynamic and even unpredictable ﬂuctuations, with these
+changes being particularly pronounced in L2. For instance, average degree surges from the
+30–40 to 41–50 group before sharply declining, average shortest path length ﬁrst decreases
+substantially, then rises, while clustering coefﬁcient and modularity both drop markedly
+before increasing. These substantial shifts in average degree and average shortest path length
+may reﬂect the expansion and improved connectivity of the L2 lexicon during the period of
+ 15516709, 2026, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/cogs.70205 by Xin Wang - Soochow University , Wiley Online Library on [06/04/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+[PDF PAGE 21]
+P . Zhang, X. Wang / Cognitive Science 50 (2026) 21 of 25
+career establishment and advancement, followed by subsequent reorganization in mid-to-late
+adulthood. We posit that such ﬂuctuations arise from multiple factors, chief among them being
+language learning and use inﬂuenced by social contexts and professional needs, alongside
+cognitive decline caused by aging. This perspective aligns with contemporary views in cog-
+nitive aging and bilingualism research (e.g., Hills, 2025b; Ramscar, Sun, Hendrix, & Baayen,
+2017; Reifegerste, 2021), which frame aging not as mere decline but as a product of ongoing
+learning and enrichment. Furthermore, this underscores that the bilingual aging lexicon is not
+a simplistic young-versus-old dichotomy but a continuous process, where middle age often
+yields highly informative insights (Reifegerste, 2021) that warrant greater attention.
+Regarding generalizability, our ﬁndings are most directly applicable to highly educated,
+aging bilingual populations—a group of growing interest in the ﬁeld of bilingualism and
+cognitive aging. The observed stable L1–L2 differences across the adult lifespan align
+closely with behavioral and neurocognitive evidence from related domains. For instance,
+Reifegerste, Elin, and Clahsen (2019) reported persistent processing advantages for L1 over
+L2 in inﬂectional morphology among older adults, mirroring our L1 > L2 pattern in network
+metrics. Similarly, Reifegerste et al. (2020) demonstrated that early educational attainment
+preserves declarative memory in late life—a factor relevant to our highly educated cohort.
+At the neural level, DeLuca and V oits (2022) found that bilingual experience attenuates age-
+related decline in white matter integrity, a key substrate for efﬁcient neural communication.
+This may underlie our observation that average shortest path length continued to decrease
+through midlife (rather than rising monotonically as in monolingual studies), with clustering
+coefﬁcients increasing into late life—patterns suggestive of compensatory or protective
+network reorganization. Recent intervention evidence further supports the view that language
+learning and use can serve as a pathway to cognitive maintenance in later life. For example,
+Wen and Dong (2025) showed that even short-term, between-dialect interpreting training led
+to measurable gains in working memory, interference control, and cognitive ﬂexibility among
+older adults. Such ﬁndings reinforce the broader implication of our results—that sustained
+bilingual engagement may contribute to preserved or even enhanced semantic organization
+across aging.
+However, several limitations must be noted. First, our use of response–response networks,
+while effective for capturing group-level patterns, limits direct comparability with results
+from cue–response or cue–cue networks due to differences in network construction. Future
+research should construct and compare these network types using the same dataset to evalu-
+ate methodological impacts. Future research should, therefore, construct and compare mul-
+tiple network types using the same dataset to better evaluate the methodological impact of
+different network representations. In addition, although the present study employed a BFS
+subgraph sampling approach to generate size-controlled subnetworks for statistical compar-
+ison, alternative robustness checks—such as cue-word resampling or other graph-sampling
+strategies—could further assess the generalizability of observed network patterns across dif-
+ferent stimulus subsets.
+Second, our study targeted a well-controlled cohort of Chinese–English bilingual educa-
+tors and elicited word associations in both languages, a design that necessarily differs from
+large-scale normative projects involving thousands of heterogeneous participants (e.g., De
+ 15516709, 2026, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/cogs.70205 by Xin Wang - Soochow University , Wiley Online Library on [06/04/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+[PDF PAGE 22]
+22 of 25 P . Zhang, X. Wang / Cognitive Science 50 (2026)
+Deyne, Navarro, Perfors, Brysbaert, & Storms, 2019). While this approach allowed us to
+examine bilingual lexical organization within a tightly matched population, the resulting
+sample size—especially in the older groups—is smaller than that of large norms. Future
+research could extend this work by combining similarly well-characterized bilingual samples
+with larger-scale data collection efforts, enabling complementary insights that leverage both
+methodological control and broader population coverage.
+Additionally, because our analyses were conducted at the aggregate level, we were not able
+to examine within-individual relationships between L1 and L2 network structures. Recent
+research highlights that ﬁndings from group-based semantic network analyses can diverge
+from those obtained at the individual level, particularly in aging populations (Cosgrove, Beaty,
+Sandberg, Kenett, & Diaz, 2026). This underscores the importance for future studies to inte-
+grate both approaches in their designs and interpretations—not to replace the group network
+approach, which remains invaluable for identifying overarching developmental trajectories,
+but to complement them with individualized methods for a fuller understanding of bilingual
+lexical dynamics. Future work using such hybrid individualized network approaches may help
+clarify how L1 and L2 lexical structures relate within individuals over time.
+Finally, it should be noted that the present study relied on participants’ self-reports to
+conﬁrm the absence of cognitive impairment. While this approach is consistent with previous
+large-scale lexical aging research, it may not fully capture mild or undiagnosed cognitive
+decline, particularly among participants over 60 years old. Future studies should, therefore,
+include standardized cognitive assessments to ensure a more reliable evaluation of cognitive
+health in aging populations.
+5. Conclusion
+In conclusion, this study employed a network approach to examine age-related and cross-
+linguistic differences in the mental lexicon of Chinese–English bilingual adults. By analyzing
+word association networks across four age groups, the results reveal distinct structural patterns
+in L1 (Chinese) and L2 (English) lexical networks across adulthood. Speciﬁcally, the ﬁndings
+show systematic differences between the two languages in global connectivity, clustering, and
+modular organization, as well as age-related changes in these network properties over time.
+These results provide new descriptive evidence on how lexical network structure varies across
+the adult lifespan within bilingual speakers. More broadly, the study demonstrates the value
+of network-based approaches for investigating lexical organization and contributes to ongo-
+ing efforts to characterize structural properties of bilingual lexical systems using behavioral
+association data.
+Acknowledgments
+We would like to express our gratitude to Ms. Huang Xu for her valuable assistance with
+data collection.
+ 15516709, 2026, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/cogs.70205 by Xin Wang - Soochow University , Wiley Online Library on [06/04/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+[PDF PAGE 23]
+P . Zhang, X. Wang / Cognitive Science 50 (2026) 23 of 25
+This work was supported by the National Social Science Fund of China under grant (num-
+ber 23BYY178).
+Conﬂicts of interest
+The authors have no conﬂicts of interest to declare.
+Data availability statement
+The data that support the ﬁndings of this study are openly available in the Open Science
+Framework at https://osf.io/t6wsb/.
+References
+Agustín-Llach, M. P ., & Palapanidi, K. (2024). Apples, tomatoes, and health: Comparison of structural charac-
+teristics of the L1 and L2 mental lexicons. Applied Psycholinguistics , 45(5), 1–24. https://doi.org/10.1017/
+S0142716424000328
+Bialystok, E. (2016). Aging and bilingualism: Why does it matter? Linguistic Approaches to Bilingualism, 6(1–2),
+1–8. https://doi.org/10.1075/lab.16004.bia
+Blondel, V . D., Guillaume, J.-L., Lambiotte, R., & Lefebvre, E. (2008). Fast unfolding of communities in large
+networks. Journal of Statistical Mechanics: Theory and Experiment , 10008, 1–12.
+Borodkin, K., Kenett, Y . N., Faust, M., & Mashal, N. (2016). When pumpkin is closer to onion than to squash:
+The structure of the second language lexicon. Cognition, 156, 60–70. https://doi.org/10.1016/j.cognition.2016.
+07.014
+Campidelli, L., Domanti, U., Fusi, G., Kenett, Y . N., & Agnoli, S. (2026). Creativity, the fountain of youth:
+Association between creativity and semantic memory networks across the lifespan. Cognition, 266, 106318.
+https://doi.org/10.1016/j.cognition.2025.106318
+Chan, K. Y ., & Vitevitch, M. S. (2009). The inﬂuence of the phonological neighborhood clustering coefﬁcient on
+spoken word recognition. Journal of Experimental Psychology: Human Perception and Performance , 35(6),
+1934. https://doi.org/10.1037/a0016902
+Christensen, A. P ., & Kenett, Y . N. (2023). Semantic network analysis (SemNA): A tutorial on preprocessing,
+estimating, and analyzing semantic networks. Psychological Methods, 28(4), 860–879. https://doi.org/10.1037/
+met0000463
+Coronges, K. A., Stacy, A. W., & V alente, T. W. (2007). Structural comparison of cognitive associative networks
+in two populations. Journal of Applied Social Psychology , 37(9), 2097–2129. https://doi.org/10.1111/j.1559-
+1816.2007.00253.x
+Cosgrove, A. L., Beaty, R. E., Diaz, M. T., & Kenett, Y . N. (2023). Age differences in semantic network structure:
+Acquiring knowledge shapes semantic memory. Psychology and Aging, 38(2), 87–102. https://doi.org/10.1037/
+pag0000721
+Cosgrove, A. L., Beaty, R. E., Sandberg, C. W., Kenett, Y . N., & Diaz, M. T. (2026). Semantic memory network
+resilience in aging: The role of abstract and semantically diverse words. Cognition, 267, 106339. https://doi.
+org/10.1016/j.cognition.2025.106339
+Cosgrove, A. L., Kenett, Y . N., Beaty, R. E., & Diaz, M. T. (2021). Quantifying ﬂexibility in thought: The resiliency
+of semantic networks differs across the lifespan. Cognition, 211, 104631.
+De Deyne, S., Kenett, Y . N., Anaki, D., Faust, M., & Navarro, D. (2017). Large-scale network representations of
+semantics in the mental lexicon. In M. N. Jones (Ed.), Big data in cognitive science (pp. 174–202). New Y ork:
+Psychology Press.
+ 15516709, 2026, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/cogs.70205 by Xin Wang - Soochow University , Wiley Online Library on [06/04/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+[PDF PAGE 24]
+24 of 25 P . Zhang, X. Wang / Cognitive Science 50 (2026)
+De Deyne, S., Navarro, D. J., Perfors, A., Brysbaert, M., & Storms, G. (2019). The “Small World of Words”
+English word association norms for over 12,000 cue words. Behavior Research Methods , 51(3), 987–1006.
+https://doi.org/10.3758/s13428-018-1115-7
+De Deyne, S., & Storms, G. (2008). Word associations: Network and semantic properties. Behavior Research
+Methods, 40(1), 213–231. https://doi.org/10.3758/BRM.40.1.213
+DeLuca, V ., & V oits, T. (2022). Bilingual experience affects white matter integrity across the lifespan. Neuropsy-
+chologia, 169, 108191. https://doi.org/10.1016/j.neuropsychologia.2022.108191
+Dubossarsky, H., De Deyne, S., & Hills, T. T. (2017). Quantifying the structure of free association networks across
+the life span. Developmental Psychology, 53(8), 1560–1570. https://doi.org/10.1037/dev0000347
+Goldstein, R., & Vitevitch, M. S. (2014). The inﬂuence of clustering coefﬁcient on word-learning: How groups of
+similar sounding words facilitate acquisition. Frontiers in Psychology, 5, 1307. https://doi.org/10.3389/fpsyg.
+2014.01307
+Hagberg, A. A., Schult, D. A., & Swart, P . J. (2008). Exploring network structure, dynamics, and function
+using NetworkX. In Proceedings of the Python in Science Conference (pp. 11–15). https://doi.org/10.25080/
+tcwv9851
+Hills, T. T. (2025a). Behavioral network science: Language, mind, and society . Cambridge University Press.
+Hills, T. T. (2025b). Cognitive network enrichment, not degradation, explains the aging mental lexicon and links
+ﬂuid and crystallized intelligence. Psychological Review, 133(2), 488–506. https://doi.org/10.1037/rev0000557
+Jeong, D., & Hills, T. T. (2024). Age-related diversiﬁcation and specialization in the mental lexicon: Comparing
+aggregate and individual-level network approaches. Cognitive Science, 48(11), e70008.
+Kenett, Y . N., Anaki, D., & Faust, M. (2014). Investigating the structure of semantic networks in low and high
+creative persons. Frontiers in Human Neuroscience, 8, 407. https://doi.org/10.3389/fnhum.2014.00407
+Kenett, Y . N., Gold, R., & Faust, M. (2016). The hyper-modular associative mind: A computational analysis of
+associative responses of persons with Asperger syndrome. Language and Speech, 59(3), 297–317.
+Leskovec, J., & Faloutsos, C. (2006). Sampling from large graphs. In Proceedings of the 12th ACM SIGKDD
+International Conference on Knowledge Discovery and Data Mining, Philadelphia, PA. https://doi.org/10.1145/
+1150402.1150479
+Li, J., Jiang, H., Shang, A., & Chen, J. (2021). Research on associative learning mechanisms of L2 learners
+based on complex network theory. Computer Assisted Language Learning , 34(5–6), 637–662. https://doi.org/
+10.1080/09588221.2019.1633356
+Maiya, A. S., & Berger-Wolf, T. Y . (2011). Beneﬁts of bias: Towards better characterization of network sam-
+pling. In Proceedings of the 17th ACM SIGKDD International Conference on Knowledge Discovery and Data
+Mining, San Diego, CA. https://doi.org/10.1145/2020408.2020431
+Marjieh, R., van Rijn, P ., Sucholutsky, I., Lee, H., Jacoby, N., & Grifﬁths, T. L. (2025). Characterizing the large-
+scale structure of multimodal semantic networks. Cognitive Science, 49(10), e70131. https://doi.org/10.1111/
+cogs.70131
+Martinez, A. E., & Vitevitch, M. S. (2024). A cognitive network analysis of semantic associates in monolin-
+gual English speakers and learners of Kaqchikel. Bilingualism: Language and Cognition , 27(5), 1046–1052.
+https://doi.org/10.1017/S1366728924000762
+Nation, P . (1990).Teaching and learning vocabulary. New York: Newbury House.
+Nation, P . (2016).Making and using word lists for language learning and teaching . Amsterdam: John Benjamins.
+Ramscar, M., Sun, C. C., Hendrix, P ., & Baayen, H. (2017). The mismeasurement of mind: Life-span changes
+in paired-associate-learning scores reﬂect the “cost” of learning, not cognitive decline. Psychological Science,
+28(8), 1171–1179. https://doi.org/10.1177/0956797617706393
+Reifegerste, J. (2021). The effects of aging on bilingual language: What changes, what doesn’t, and why. Bilin-
+gualism: Language and Cognition , 24(1), 1–17. https://doi.org/10.1017/S1366728920000413
+Reifegerste, J., Elin, K., & Clahsen, H. (2019). Persistent differences between native speakers and late bilinguals:
+Evidence from inﬂectional and derivational processing in older speakers. Bilingualism: Language and Cogni-
+tion, 22(3), 425–440. https://doi.org/10.1017/S1366728918000615
+ 15516709, 2026, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/cogs.70205 by Xin Wang - Soochow University , Wiley Online Library on [06/04/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+
+[PDF PAGE 25]
+P . Zhang, X. Wang / Cognitive Science 50 (2026) 25 of 25
+Reifegerste, J., V eríssimo, J., Rugg, M. D., Pullman, M. Y ., Babcock, L., Glei, D. A., Weinstein M., Goldman
+N., & Ullman, M. T. (2020). Early-life education may help bolster declarative memory in old age, especially
+for women. Aging, Neuropsychology, and Cognition, 28(2), 218–252. https://doi.org/10.1080/13825585.2020.
+1736497
+Reuter-Lorenz, P . A., & Cappell, K. A. (2008). Neurocognitive aging and the compensation hypothesis. Current
+Directions in Psychological Science, 17(3), 177–182.
+Siew, C. S. Q. (2019). Spreadr: An R package to simulate spreading activation in a network. Behavior Research
+Methods, 51(2), 910–929. https://doi.org/10.3758/s13428-018-1186-5
+Siew, C. S., Wulff, D. U., Beckage, N. M., & Kenett, Y . N. (2019). Cognitive network science: A review of research
+on cognition through the lens of network representations, processes, and dynamics. Complexity.
+Wen, H., & Dong, Y . (2025). Language as a pathway to promote cognitive health in older adults: Effects of
+Between-dialect Interpreting Training (BIT) on cognitive control. Bilingualism: Language and Cognition ,1 –
+15. https://doi.org/10.1017/S1366728925100527
+Wulff, D., Hills, T., & Mata, R. (2022). Structural differences in the semantic networks of younger and older
+adults. Scientiﬁc Reports, 12(1), 21459. https://doi.org/10.1038/s41598-022-11698-4
+Zhang, P . (2010). A comparative study of word association patterns in Chinese EFL learners’ mental 1exicon.
+F oreign Language Teaching and Research, 42(01), 9–16+80.
+Zortea, M., Menegola, B., Villavicencio, A., & de Salles, J. F. (2014). Graph analysis of semantic word association
+among children, adults, and the elderly. Psicologia-Reﬂexao E Critica , 27(1), 90–99. https://doi.org/10.1590/
+s0102-79722014000100011
+Supporting Information
+Additional supporting information may be found
+online in the Supporting Information section at the end
+of the article.
+Supplementary Information
+ 15516709, 2026, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/cogs.70205 by Xin Wang - Soochow University , Wiley Online Library on [06/04/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License

@@ -1,0 +1,44 @@
+{
+  "run_id": "R04A",
+  "inventory_rows": 237,
+  "inventory_unique_ids": true,
+  "CN_EN_metadata_match": true,
+  "all_8_age_summaries_recomputed_with_sum_formula": true,
+  "EN_normalized_duplicate_original_ids": [
+    [
+      38,
+      59
+    ],
+    [
+      132,
+      137
+    ]
+  ],
+  "S016_youth_ID12_ID17_literal_90_responses_equal": true,
+  "S017_high_school_P52_P73_original_3_differences": [
+    {
+      "one_based_response_slot_in_source": 44,
+      "P52": "emvtion",
+      "P73": "emotion"
+    },
+    {
+      "one_based_response_slot_in_source": 58,
+      "P52": "understand",
+      "P73": "undertand"
+    },
+    {
+      "one_based_response_slot_in_source": 67,
+      "P52": "cyr",
+      "P73": "cry"
+    }
+  ],
+  "LS0001_EN_matches_against_S017_row2_and_row45": {
+    "2": 0,
+    "45": 87
+  },
+  "raw_teacher_age_outside_labels_n": 13,
+  "report_table_correctly_identified_by_entire_header": 1,
+  "report_mean_disagreements_at_2dp": 7,
+  "validation_result": "audit_inventory_checks_passed; data_lock_not_passed",
+  "limitation": "Candidate profile links do not prove identity. R04B must resolve or explicitly bound provenance problems before R04 can complete."
+}

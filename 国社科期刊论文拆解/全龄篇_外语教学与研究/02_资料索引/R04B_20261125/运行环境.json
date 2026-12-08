@@ -1,0 +1,32 @@
+{
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "openpyxl": "3.1.5",
+  "executable": "C:\\Users\\Matthew\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+  "script_sha256": "d08f9e65f61a89d982a183984143f7e429d4e0a3a0ab251450843c40c35ddf47",
+  "config": {
+    "version": "R04B-20261125-v1",
+    "source_registry": "02_资料索引/来源清单.json",
+    "supplement_inventory": "02_资料索引/R04B_20261125/新增工作簿清单.json",
+    "output_dir": "03_数据/R04B_来源核定_20261125",
+    "evidence_dir": "02_资料索引/R04B_20261125",
+    "identity_bridge_file": "1020-全部WA数据-加无锡-初高中只保留60-再整理.xlsx",
+    "selected_file": "1014-全部WA数据-加无锡-初高中只保留60.xlsx",
+    "before_selection_file": "1014-全部WA数据-加无锡.xlsx",
+    "allowed_source_columns": 145,
+    "quarantine_approved_EN_records": [
+      "LS0038",
+      "LS0059",
+      "LS0132",
+      "LS0137"
+    ],
+    "quarantine_reason": "User approved on 2026-11-25: quarantine four English records, preserve all Chinese and original records; provisional complete paired sample 233",
+    "approved_repair": {
+      "participant_id": "LS0001",
+      "language": "EN",
+      "restore_source": "S012",
+      "identity": "陈晨",
+      "group": "初二",
+      "reason": "2026-11-25 user accepted restoration of own original responses with missing retained; do not substitute another participant"
+    }
+  }
+}

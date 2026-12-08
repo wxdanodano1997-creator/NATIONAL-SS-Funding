@@ -1,0 +1,32 @@
+[
+  {
+    "id": "B04_PLOS",
+    "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0359889&type=manuscript",
+    "final_url": "https://corpus-prod.f505aadad1e46610c8f8563037eb3c4b.r2.cloudflarestorage.com/10.1371/journal.pone.0359889/1/pone.0359889.xml?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20261124T144119Z&X-Amz-SignedHeaders=host&X-Amz-Credential=8260ac00150bac2a2b0d76db61250012%2F20261124%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Expires=86400&X-Amz-Signature=38787ddf4296c354ee67d45141085f5bd226cbb0ea6c333f802bf25ff8538ca7",
+    "accessed": "2026-11-24",
+    "status": "downloaded",
+    "file": "B04_PLOS.xml",
+    "bytes": 127012,
+    "sha256": "a8a1549db683509bc4f172915ef4d928670b48dcdbba4f2c30295376c732587b"
+  },
+  {
+    "id": "B05_Hayes",
+    "url": "https://www.frontiersin.org/journals/language-sciences/articles/10.3389/flang.2025.1601352/full",
+    "final_url": "https://www.frontiersin.org/journals/language-sciences/articles/10.3389/flang.2025.1601352/full",
+    "accessed": "2026-11-24",
+    "status": "downloaded",
+    "file": "B05_Hayes.html",
+    "bytes": 1100384,
+    "sha256": "df7ea78fe649a19a9cc4a278144ffcd1a7b0069ab502604bc5d558dd206f3ac0"
+  },
+  {
+    "id": "B07_preprint",
+    "url": "https://www.researchsquare.com/article/rs-9796980/v1",
+    "final_url": "https://www.researchsquare.com/article/rs-9796980/v1",
+    "accessed": "2026-11-24",
+    "status": "downloaded",
+    "file": "B07_preprint.html",
+    "bytes": 303267,
+    "sha256": "0d8873298a872156141ef3542dcbeda0b0a41538ef25d92bb949a3aae8812825"
+  }
+]

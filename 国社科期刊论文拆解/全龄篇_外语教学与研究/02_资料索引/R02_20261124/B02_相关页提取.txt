@@ -1,0 +1,140 @@
+[PDF PAGE 1]
+Developmental Psychology
+1987, Vol. 2.1, No. 5, 611-626
+Copyright 1987 by the American Psychological Association, Inc.
+0OI2-l649/87/$00.75
+Theoretical Propositions of Life-Span Developmental Psychology:
+On the Dynamics Between Growth and Decline
+Paul B. Baltes
+Max Planck Institute for Human Development and Education
+Berlin, Federal Republic of Germany
+Life-span developmental psychology involves the study of constancy and change in behavior
+throughout the life course. One aspect of life-span research has been the advancement of a more
+general, metatheoretical view on the nature of development. The family of theoretical perspectives
+associated with this metatheoretical view of life-span developmental psychology includes the recog￾nition of multidirectionality in ontogenetic change, consideration of both age-connected and discon￾nected developmental factors, a focus on the dynamic and continuous interplay between growth
+(gain) and decline (loss), emphasis on historical embeddedness and other structural contextual fac￾tors, and the study of the range of plasticity in development. Application of the family of perspectives
+associated with life-span developmental psychology is illustrated for the domain of intellectual devel￾opment. Two recently emerging perspectives of the family of beliefs are given particular attention.
+The first proposition is methodological and suggests that plasticity can best be studied with a research
+strategy called testing-the-limits. The second proposition is theoretical and proffers that any develop￾mental change includes the joint occurrence of gain (growth) and loss (decline) in adaptive capacity.
+To assess the pattern of positive (gains) and negative (losses) consequences resulting from develop￾ment, it is necessary to know the criterion demands posed by the individual and the environment
+during the lifelong process of adaptation.
+The study of life-span development is not a homogeneous
+field. It comes in two major interrelated modes. The first mode
+is the extension of developmental studies across the life course
+without a major effort at the construction of metatheory that
+emanates from life-span work. The second mode includes the
+endeavor to explore whether life-span research has specific im￾plications for the general nature of developmental theory. The
+second approach represents the topic of this article.
+Specifically, the purpose of this article is twofold. First, after
+a brief introduction to the field of life-span developmental psy￾chology, some "prototypical" features of the life-span approach
+in developmental psychology are presented. Second, these fea￾tures are illustrated by work in one domain: intellectual devel￾opment. Although the focus of this paper is on life-span develop￾mental psychology and its theoretical thrust, it is important to
+recognize at the outset that similar perspectives on developmen￾tal theory have been advanced in other quarters of developmen￾tal scholarship as well (Hetherington & Baltes, in press; Scan;
+1986). There is, however, a major difference in the "gestalt" in
+which the features of the theoretical perspective of life-span psy￾chology are organized.
+This article is based on invited addresses to Division 7 of the Ameri￾can Psychological Association (Toronto, Canada, August 1984) and to
+the International Society for the Study of Behavioral Development
+(Tours, France, July 1985).
+Helpful suggestions by Michael Chapman and many valuable discus￾sions with members of the Social Science Research Council Committee
+on Life-Course Perspectives in Human Development are acknowledged.
+Correspondence concerning this article should be addressed to Paul
+B. Baltes, Max Planck Institute for Human Development and Educa￾tion, Lentzeallee 94, D-1000 Berlin 3 J, Federal Republic of Germany.
+Several, if not most, of the arguments presented here are con￾sistent with earlier publications by the author and others on the
+field of life-span developmental psychology (Baltes, 1983; Baltes
+& Reese, 1984;Featherman, 1983;Honzik, 1984;Lerner, 1984;
+Sherrod & Brim, 1986). This article includes two added empha￾ses. First, it represents an effort to illustrate the implications of
+the theoretical perspectives associated with life-span work for
+research in cognitive development. Second, two of the more re￾cent perspectives derived from life-span work are given special
+attention. The first is that any process of development entails
+an inherent dynamic between gains and losses. According to
+this belief, no process of development consists only of growth
+or progression. The second proposition states that the range of
+plasticity can best be studied with a research strategy called tes￾ting-the-Umits.
+What is Life-Span Development?
+Life-span developmental psychology involves the study of
+constancy and change in behavior throughout the life course
+(ontogenesis), from conception to death.1
+ The goal is to obtain
+knowledge about general principles of life-long development,
+about interindividual differences and similarities in develop￾ment, as well as about the degree and conditions of individual
+plasticity or modifiability of development (Baltes, Reese, & Nes￾selroade, 1977;Lerner, l984;Thomae, 1979).
+1
+ In this article, the terms life span and life course are used inter￾changeably. Since the origin of the West Virginia Conference Series
+(Goulet & Baltes, 1970), psychologists tend to prefer life span (see, how￾ever. Biihler, 1933), whereas sociologists lean toward the use of the term
+life course.
+611
+[PDF PAGE 3]
+LIFE-SPAN DEVELOPMENTAL PSYCHOLOGY 613
+Table 1
+Summary of Family of Theoretical Propositions Characteristic of Life-Span Developmental Psychology
+Concepts Propositions
+Life-span development
+Multidirectionality
+Development as gain/loss
+Plasticity
+Historical embeddedness
+Contextualism as paradigm
+Field of development as multidisciplinary
+Ontogenetic development is a life-long process. No age period holds supremacy in regulating the
+nature of development. During development, and at all stages of the life span, both continuous
+(cumulative) and discontinuous (innovative) processes are at work.
+Considerable diversity or pluralism is found in the directionality of changes that constitute
+ontogenesis, even within the same domain. The direction of change varies by categories of
+behavior. In addition, during the same developmental periods, some systems of behavior show
+increases, whereas others evince decreases in level of functioning.
+The process of development is not a simple movement toward higher efficacy, such as incremental
+growth. Rather, throughout life, development always consists of the joint occurrence of gain
+(growth) and loss (decline).
+Much intraindividual plasticity (within-person modifiability) is found in psychological
+development. Depending on the life conditions and experiences by a given individual, his or her
+developmental course can take many forms. The key developmental agenda is the search for the
+range of plasticity and its constraints.
+Ontogenetic development can also vary substantially in accordance with historical-cultural
+conditions. How ontogenetic (age-related) development proceeds is markedly influenced by the
+kind of sociocultural conditions existing in a given historical period, and by how these evolve over
+time.
+Any particular course of individual development can be understood as the outcome of the
+interactions (dialectics) among three systems of developmental influences: age-graded, history￾graded, and nonnormative. The operation of these systems can be characterized in terms of the
+metatheoretical principles associated with contextualism.
+Psychological development needs to be seen in the interdisciplinary context provided by other
+disciplines (e.g., anthropology, biology, sociology) concerned with human development. The
+openness of the life-span perspective to interdisciplinary posture implies that a "purist"
+psychological view offers but a partial representation of behavioral development from conception
+to death.
+marily from the writings in psychology on this topic (Baltes &
+Reese, 1984; Baltes, Reese, & Lipsitt, 1980; Lerner, 1984; Sher￾rod & Brim, 1986), but they are also consistent with sociologi￾cal work on the life course (Elder, 1985; Featherman, 1983;
+Riley, 1985).
+The family of beliefs will be illustrated below, primarily using
+the study of intellectual development as the forum for exposi￾tion. Because, historically, the period of adulthood was the pri￾mary arena of relevant research, that age period receives most
+coverage. It will also be shown, however, that the metatheoreti￾cal posture may shed new light on intellectual development in
+younger age groups as well.
+Empirical Illustration: Research on
+Intellectual Development
+The area of intellectual functioning is perhaps the best stud￾ied domain of life-span developmental psychology. The discus￾sion and elaboration of the empirical and conceptual bases of
+the family of perspectives presented here is selective. The intent
+is not to be comprehensive but to offer examples of areas of
+research. (Different research findings and agendas—see, for in￾stance, Keating & MacLean, in press; Perlmutter, in press;
+Sternberg, in press, for other similar efforts—could have been
+used were it not for the particular preferences of the author.)
+More detailed information on the topic of life-span intelligence
+is contained in several recent publications (Baltes, Dittmann￾Kohli, & Dixon, 1984; Berg & Sternberg, 1985; Denney, 1984;
+Dixon & Baltes, 1986; Labouvie-Vief, 1985; Perlmutter, in
+press; Rybash, Hoyer, & Roodin, 1986;Salthouse, 1985).
+Intellectual Development Is a Life-Long Process
+Involving Multidirectionality
+The first two of the family of perspectives (see Table 1) state
+that behavior-change processes falling under the general rubric
+of development can occur at any point in the life course, from
+conception to death. Moreover, such developmental changes
+can display distinct trajectories as far as their directionality is
+concerned.
+Life-long development- The notion of life-long development
+implies two aspects. First, there is the general idea that develop￾ment extends over the entire life span. Second, there is the added
+possibility that life-long development may involve processes of
+change that do not originate at birth but lie in later periods of
+the life span. Considered as a whole, life-long development is a
+system of diverse change patterns that differ, for example, in
+terms of timing (onset, duration, termination), direction, and
+order.
+One way to give substance to the notion of life-long develop￾ment is to think of the kinds of demands and opportunities that
+individuals face as they move through life. Havighurst's (1948/
+1972; Oerter, 1986) formulation of the concept of developmen￾tal tasks is a useful aid for grasping the notion of a life-long

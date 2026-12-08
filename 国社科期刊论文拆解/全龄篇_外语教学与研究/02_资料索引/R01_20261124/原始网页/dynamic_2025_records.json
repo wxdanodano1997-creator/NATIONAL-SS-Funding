@@ -1,0 +1,95 @@
+[
+  {
+    "path": "/fetch/data-v-b752fe54:0/dataList/0",
+    "resName": "分享"
+  },
+  {
+    "path": "/fetch/data-v-b752fe54:0/dataList/1",
+    "id": 1238,
+    "resName": "RSS",
+    "url": ""
+  },
+  {
+    "path": "/fetch/data-v-b752fe54:0/dataList/2",
+    "id": 1237,
+    "resName": "邮件订阅",
+    "url": ""
+  },
+  {
+    "path": "/fetch/data-v-b752fe54:0/dataList/3",
+    "resName": "批量引用"
+  },
+  {
+    "path": "/fetch/data-v-6100e061:0/menuData/1",
+    "id": 15447,
+    "name": "期刊介绍",
+    "fileName": "",
+    "linkType": "topic",
+    "linkValue": "19651"
+  },
+  {
+    "path": "/fetch/data-v-4c31c1c6:0/inforData",
+    "id": 120107607,
+    "resName": "英语二语口语动态系统的复杂机制研究——基于词汇与句法耦合发展模型",
+    "authors": [
+      "安颖"
+    ],
+    "publicationName": "外语教学与研究",
+    "year": 2025,
+    "volume": null,
+    "firstPageNum": 571,
+    "lastPageNum": "583",
+    "doi": "10.19923/j.cnki.fltr.2025.04.007",
+    "summary": "本研究基于复杂动态系统理论框架，首次运用实验和模型互证的研究方法，通过对中国中阶英语学习者口语系统在960个历时观测点上为期两年的考察，构建口语词汇与句法耦合发展模型，探究口语系统的复杂运作机制。研究发现：二语口语系统存在1）三种动态关系类型，即不对称相关（词汇多样性与句法多样性/复杂性）、对称相关（词汇复杂性与句法多样性）和不相关（词汇复杂性与句法复杂性）；2）三种复杂关系模式，即强联动（不同维度之间）、弱联动（词汇多样性与句法多样性）和无联动（词汇复杂性与句法复杂性）。研究结果证实了耦合发展模型在二语口语研究中的适切性，并对其预测效力进行了精准定位。本研究从更高维的关系层面深度阐释了二语口语动态系统的复杂性，为促进二语口语能力高质量发展提供了依据标准和参考数据。",
+    "contentUrl": "3415295",
+    "fileName": null
+  },
+  {
+    "path": "/state/routerListNav/1",
+    "id": 15447,
+    "name": "期刊介绍",
+    "fileName": "",
+    "linkType": "topic",
+    "linkValue": "19651"
+  },
+  {
+    "path": "/state/routerListNav/3/children/0",
+    "id": 14801,
+    "name": "投稿指南",
+    "fileName": "",
+    "linkType": "item",
+    "linkValue": "10155"
+  },
+  {
+    "path": "/state/routerListNav/3/children/3",
+    "id": 14804,
+    "name": "在线投稿",
+    "fileName": "",
+    "linkType": "link",
+    "linkValue": "https://journals.hssonline.cn/"
+  },
+  {
+    "path": "/state/routerListNav2/1",
+    "id": 15447,
+    "name": "期刊介绍",
+    "fileName": "",
+    "linkType": "topic",
+    "linkValue": "19651"
+  },
+  {
+    "path": "/state/routerListNav2/3/children/0",
+    "id": 14801,
+    "name": "投稿指南",
+    "fileName": "",
+    "linkType": "item",
+    "linkValue": "10155"
+  },
+  {
+    "path": "/state/routerListNav2/3/children/3",
+    "id": 14804,
+    "name": "在线投稿",
+    "fileName": "",
+    "linkType": "link",
+    "linkValue": "https://journals.hssonline.cn/"
+  }
+]

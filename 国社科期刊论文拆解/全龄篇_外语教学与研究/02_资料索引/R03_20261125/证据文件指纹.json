@@ -1,0 +1,130 @@
+{
+  "registered_on": "2026-11-25",
+  "files": [
+    {
+      "path": "Jeong_p10.png",
+      "bytes": 214315,
+      "sha256": "896d4ecdbf4f1f13f9ace0b98abaaded5f797607a2463e3fa53d1db016d3bc24"
+    },
+    {
+      "path": "Jeong_p12.png",
+      "bytes": 307485,
+      "sha256": "6d6877e22cff93951087eaaab795cd55891593b2406972660a4b693b89d3a9ec"
+    },
+    {
+      "path": "Jeong_p13.png",
+      "bytes": 314592,
+      "sha256": "4d3aaf166b33a9c1fc061a20c7e61c62fe8fa2d5d0a70c93324e53ca93693c15"
+    },
+    {
+      "path": "Jeong_p7.png",
+      "bytes": 282226,
+      "sha256": "88742baa3b09ec830e432d5aeae185ee43d5416136a2c421fa97c53fca13f67d"
+    },
+    {
+      "path": "MMAF_p5.png",
+      "bytes": 558958,
+      "sha256": "3931429ff660ddde1b8200cde13443a43926a343182ecc9d972a0f10ed984d77"
+    },
+    {
+      "path": "MMAF_p6.png",
+      "bytes": 391912,
+      "sha256": "226935ec9a0b5ec2e1de960f9f5079fde65b3a49432da314600f9b41f5da6446"
+    },
+    {
+      "path": "MMAF_p7.png",
+      "bytes": 560137,
+      "sha256": "746c5ab0756a64f14dd5f4914dc571904b9c0f623e0293e66ee6a27585589926"
+    },
+    {
+      "path": "MMAF_p9.png",
+      "bytes": 388616,
+      "sha256": "5e65579eac1a83c93aafb39c53cc7c7a753db1d56c593c2a4a15fba8cf7802d9"
+    },
+    {
+      "path": "MMAF_全文提取.txt",
+      "bytes": 41041,
+      "sha256": "04456867864fee99b28b7078321bfb802265bfa8bd5204b59e97d32a6dda8ee1"
+    },
+    {
+      "path": "作者代码获取记录.json",
+      "bytes": 1327,
+      "sha256": "e83c6fa64f7c165c3a4e8eeaea8923a7d2b240afdba92a51d50ac7d6910a042f"
+    },
+    {
+      "path": "作者公开代码\\Individual_Level_Dutch.ipynb",
+      "bytes": 423660,
+      "sha256": "97052d08836564d25abf2302c1f1786da0e8b5e7677b0d9759456381a8ee9a30"
+    },
+    {
+      "path": "作者公开代码\\Individual_Level_Dutch.ipynb.source.py",
+      "bytes": 19586,
+      "sha256": "baa92d85862b628a135a531f96643cdaa758c2522f1561931226dd82aa8e1a84"
+    },
+    {
+      "path": "作者公开代码\\Individual_Level_English.ipynb",
+      "bytes": 375276,
+      "sha256": "89035024d5ccd95cc0761c3868c94e7603de9497c77b9564644b478e71d2edc8"
+    },
+    {
+      "path": "作者公开代码\\Individual_Level_English.ipynb.source.py",
+      "bytes": 19182,
+      "sha256": "9e6d60fec98e4bc45becaf6ac41c872bc0f5672016750e8430802fef904af355"
+    },
+    {
+      "path": "作者公开代码\\Individual_Level_Spanish.ipynb",
+      "bytes": 422572,
+      "sha256": "fa5a4b0233ac6e2cb8602117c1863f8799fd5eb1546f2ccb68c2e8c40ab94cbe"
+    },
+    {
+      "path": "作者公开代码\\Individual_Level_Spanish.ipynb.source.py",
+      "bytes": 19208,
+      "sha256": "63bfba0da2979f9a7014d2dda26582cf222e0427d57c1b5bae812bf1c783055f"
+    },
+    {
+      "path": "公开来源\\nx_betweenness.html",
+      "bytes": 59032,
+      "sha256": "5d0143708268fb5c391d9375dca3b9f94d5388a5a4e033a133edacb6f05978a6"
+    },
+    {
+      "path": "公开来源\\nx_clustering.html",
+      "bytes": 40120,
+      "sha256": "956687ece7b69b1e871a6720853867bbd50aa4956a150dcbbb862e2064d419e6"
+    },
+    {
+      "path": "公开来源\\nx_degree.html",
+      "bytes": 30629,
+      "sha256": "6b96512e5bf0b1095148224fa318a96b7c7d13e2e1fa1e672cc648daef88b77a"
+    },
+    {
+      "path": "公开来源\\osf_api.json",
+      "bytes": 15790,
+      "sha256": "d0fd7fd2ffd143c51a3a8f611672fd1b2a24a4012340ec8756f9bd4caf7555cc"
+    },
+    {
+      "path": "公开来源\\osf_project.html",
+      "bytes": 4207,
+      "sha256": "1eb781c7cf6f50c3c0088c3f8fbaf113dc2a928b4df3a5aa94e776f9c627a32c"
+    },
+    {
+      "path": "公开获取记录.json",
+      "bytes": 2163,
+      "sha256": "a92cc40d4002ecb80f683c0cdddc6e9f81cf7283833a18f4c2a6dc64da54edf2"
+    },
+    {
+      "path": "方法逐项复核表.csv",
+      "bytes": 6729,
+      "sha256": "2b27f87bf4d222da5986d91a56d6edbf3eaf758f3054d15f3e6ff3ac1bb39162"
+    },
+    {
+      "path": "本地来源指纹.json",
+      "bytes": 681,
+      "sha256": "edc527f2d88ed9d5eec676988e9cd506fd592795dcbe53ba65306eada35d73dc"
+    },
+    {
+      "path": "规格与小例核对结果.json",
+      "bytes": 2012,
+      "sha256": "7b25314143577a9f73d9a7983b4dd37c2a463f8c1a5431d80aa51e8e0d0aa325"
+    }
+  ]
+}

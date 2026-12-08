@@ -1,0 +1,67 @@
+{
+  "schema_version": "0.1",
+  "phase": "design_not_locked",
+  "title": "汉英双语心理词库的关系表征与网络拓扑：毕生发展视角",
+  "target_journal": "外语教学与研究",
+  "sample_baseline": {
+    "n": 237,
+    "groups": {
+      "初二": 30,
+      "高二": 30,
+      "大一": 30,
+      "大三": 30,
+      "青年教师": 30,
+      "中青年教师": 30,
+      "中年教师": 30,
+      "老年教师": 27
+    },
+    "status": "inherited_baseline_pending_reaudit"
+  },
+  "languages": [
+    "zh",
+    "en"
+  ],
+  "cues_per_language": 30,
+  "responses_per_cue": 3,
+  "expected_response_slots": 42660,
+  "main_factors": [
+    "age_group",
+    "language"
+  ],
+  "task_factor": "response_position",
+  "relationship": {
+    "framework": "MMAF",
+    "levels": 3,
+    "fine_mapping_status": "pending_source_check",
+    "model": "not_locked"
+  },
+  "network": {
+    "approach": "conglomerate_individual_position",
+    "reference": "one_cross_age_graph_per_language",
+    "edge_definition": "pending_source_check",
+    "primary_metrics": null,
+    "candidate_metrics": [
+      "degree",
+      "local_clustering",
+      "betweenness"
+    ],
+    "weighting": null,
+    "self_inclusion": null,
+    "shared_reference_dependence": null,
+    "cross_language_scale": null,
+    "coverage_policy": null
+  },
+  "confirmatory_contrasts": null,
+  "multiple_testing": null,
+  "random_effects": null,
+  "missing_data_rules": null,
+  "cross_dimension_correspondence": "optional_not_confirmed",
+  "random_seed": null,
+  "excluded_primary_topics": [
+    "adolescent_concreteness",
+    "teacher_idiosyncrasy",
+    "teacher_vector_semantic_breadth"
+  ],
+  "source_manifest": "../../02_资料索引/来源清单.json",
+  "output_root": "../../05_结果"
+}

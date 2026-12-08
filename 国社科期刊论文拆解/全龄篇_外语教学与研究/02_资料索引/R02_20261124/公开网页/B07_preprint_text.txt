@@ -1,0 +1,1048 @@
+Age-Related and Cross-Linguistic Differences in Bilingual Semantic Organization: Evidence from Word Association | Research Square
+Browse
+Preprints
+In Review
+Journals
+COVID-19 Preprints
+AJE Video Bytes
+Research Tools
+Research Promotion
+AJE Professional Editing
+AJE Rubriq
+About
+Preprint Platform
+In Review
+Editorial Policies
+Help Center
+Sign In
+Submit a Preprint
+Cite
+Share
+Download
+PDF
+Article
+Age-Related and Cross-Linguistic Differences in Bilingual Semantic Organization: Evidence from Word Association
+Xu HUANG, Minhao WU
+This is a preprint; it has not been peer reviewed by a journal.
+https://doi.org/
+10.21203/rs.3.rs-9796980/v1
+This work is licensed under a
+CC BY 4.0
+License
+Status:
+Under Review
+Version
+1
+posted
+10
+You are reading this
+latest
+preprint
+version
+Abstract
+The present study investigated the bilingual aging lexicon by comparing L1 and L2 word association response types among middle-aged and older bilingual adults. A total of 57 Chinese-English bilinguals, all university English teachers, were divided into two age groups: a middle-aged group (
+N
+= 30, mean age = 54.6 years) and an older group (
+N
+= 27, mean age = 65.2 years).  Participants completed English and Chinese word association tasks consecutively, and their responses were categorized using a three-layer framework. Results showed that in both age groups, L1 word associations were predominantly semantic—specifically, syntagmatic in nature. Compared to the middle-aged group, older adults produced significantly more phonologically and orthographically based associations, as well as more superordinate, subordinate, and coordinate associations in L1. L2 word associations were also primarily semantic but tended to be more paradigmatic. The middle-aged group demonstrated a clear advantage in generating derivational, inflectional, and complementary associations. An interaction effect between age and language was observed only for instrumental associations. These findings provide empirical evidence of both age-related changes and age-invariant features in the bilingual aging lexicon, as well as cross-linguistic similarities and differences.
+Humanities/Language and linguistics
+Social science/Language and linguistics
+Biological sciences/Psychology
+Social science/Psychology
+Aging lexicon
+word association
+bilingual adult
+semantic organization
+1. Introduction
+Aging is associated with a variety of cognitive and linguistic changes, which affect how vocabulary is organized and accessed (Arias-Trejo et al.,
+2022
+; Hirsh and Tree,
+2001
+). The mental lexicon-the vocabulary system acquired across the lifespan is stored in the brain according to distinct patterns, and these patterns serve as the foundation for both language comprehension and production (Aitchison,
+1987
+). These organizational patterns are not static; they evolve over time and vary across age groups. In particular, the lexical networks of middle-aged and older bilinguals have gained increasing scholarly attention within the broader context of global aging and multilingual development (Wulff et al.,
+2022
+). Word association networks, often studied through the Word Association Task, provides a lens to observe the paradigmatic and syntagmatic relationships that connect words. Specifically, syntagmatic relations entail the meaningful co-occurrence and collocational links between words (e.g., read-book), whereas paradigmatic relations encompass words sharing a common semantic field or logical category, even if they are not strictly interchangeable (e.g., hot-cold). These relationships, however, are dynamic and subject to changes with aging (Henriksen,
+1999
+). Previous research on how aging impacts word association norms has primarily compared younger and older adults (Zhou, 2008; Karimkhani et al.,
+2021
+). However, the differences between middle-aged and older groups have not been adequately explored. At the same time, the impact of language type remains an important but underexplored factor. To address these limitations, this study investigates the effects of age and language type on word association norms by comparing the Chinese and English lexical association patterns of middle-aged and older adults. By examining age-related and cross-linguistic variations in word association patterns, the study further advances understanding of how bilingual lexical organization evolves across later adulthood and contributes empirical evidence to broader discussions of the aging bilingual lexicon.
+2. Literature Review
+2.1 Age-related differences in semantic organization
+Across different ages of language development, variations in lexical organization are particularly pronounced among children and adults (Zortea et al.,
+2014
+). Age-related differences in language processing are often revealed through Word Association Tasks. Variations in lexical organization are particularly pronounced at different stages of language development, especially between children and adults. Age-related differences in language processing are often revealed through Word Association Tasks. However, research on word association responses across age groups has produced inconsistent findings. For example, some studies found no significant differences between children and adults in their word association responses (Koff,
+1965
+), other research suggests that children's word associations tend to become more adult-like with increasing age (Lam et al.,
+2023
+). In contrast, other research involving a word association task with 60 English-speaking children (ages 3–8) and an adult group observed that younger children exhibited variability between syntagmatic and paradigmatic responses, with a significant shift toward paradigmatic associations by age 6 (Wojcik and Kandhadai,
+2020
+). This suggests that as children age, both the types and complexity of their word associations evolve. Additionally, other research found that children tend to produce more syntagmatic associations, while adults primarily rely on paradigmatic ones (Fitzpatrick and Floccia,
+2024
+). Furthermore, children demonstrate unique lexical connection patterns that are rarely found in adult association norms.
+Research on adult word association networks has primarily focused on comparative studies between younger and older adults, which have yielded mixed findings. Research based on corpus analysis has revealed significant differences in the organization within the mental lexicon of older and younger adults (Dubossarsky et al.,
+2017
+; Hirsh and Tree,
+2001
+), providing theoretical support for age-related changes in language abilities. Existing studies have focused on the distribution of paradigmatic and syntagmatic relationships among speakers of different native languages. The research shows that English-speaking older adults demonstrate greater variability in word association responses and a higher proportion of paradigmatic relationships compared to younger adults (Burke and Peters,
+1986
+). Furthermore, through an enhanced experimental design, it was found that although the proportion of response types in English-speaking young and older adults was similar, younger adults demonstrated greater response diversity and lower within-group consistency. A comparative analysis suggests that older adults rely more on semantic paradigmatic response patterns during word association tasks, revealing a stronger dependence on established semantic networks in their language processing mechanisms (Hirsh and Tree,
+2001
+). However, German-speaking older adults exhibit a decline in paradigmatic relationships (Riegel and Riegel,
+1964
+). Studies on Spanish-speaking older adults reveal a preference for paradigmatic relationships linked to contextual words, reflecting the integration of linguistic knowledge and personal experience in their lexical networks (Minto-García et al.,
+2020
+). One study found that while Spanish-speaking older adults exhibit lower associative strength and fewer paradigmatic relationships compared to younger adults, these differences were not statistically significant (Arias-Trejo et al.,
+2022
+). In the area, Chinese researchers established a database of word association norms and observed that older adults produce significantly more paradigmatic relationships than younger adults (Zhou et al.
+2008
+). These studies suggest that individuals with different native languages exhibit distinct lexical collocations, and the influence of age on word association norms varies across languages. However, little research has examined differences in the paradigmatic and syntagmatic relationships of middle-aged and older adults, highlighting a critical gap in literature.
+2.2 Cross-linguistic differences in bilingual semantic organization
+Studies on word association norms in L1 contexts generally report consistent findings. Researchers have observed that from childhood to adulthood, word association norms transition from non-semantic to predominantly semantic responses, with a shift from syntagmatic to paradigmatic relationships (Deese,
+1966
+). In contrast, studies on L2 word associations often focus on comparing L2 patterns to those in L1, resulting in three distinct perspectives. The phonological view posits that L2 mental lexicons are fundamentally different from those of L1, with phonological associations playing a much more prominent role in L2 (Meara,
+1982
+). The “semantic theory” suggests that L2 mental lexicons develop similarly to L1, following a semantic connection framework (Singleton,
+1999
+). Finally, the “hybrid theory” argues that L2 lexical knowledge evolves uniquely, combining both semantic and phonological elements (Zhang,
+2010
+).
+Subsequent studies have identified non-native-like patterns in L2 word associations, with inconsistent findings regarding the syntagmatic-to-paradigmatic shift. It has been observed that L2 learners are more likely to produce semantic associations when encountering unfamiliar words, syntagmatic associations for somewhat familiar words, and paradigmatic associations for highly familiar words. This pattern suggests that paradigmatic relationships become more prominent at advanced stages of vocabulary development (Singleton,
+1999
+). However, a study of Danish learners of English (aged 17–19) using high-frequency nouns, adjectives, and verbs as stimulus words, and found that syntagmatic relationships significantly outnumbered paradigmatic ones (Nissen and Henriksen,
+2006
+). Thus, previous studies examining the effects of human factors (e.g., language level and age, etc.) and word dimensions (language type, word class, word frequency, lexical specificity, etc.) of these factors on the results of L2 word associations have led to inconsistent conclusions.
+Research on the development of semantic organization within the mental lexicon has primarily focused on L2 learners in junior and senior high school as well as in vocational college, and university. These studies reveal that as learners advance in proficiency, they develop coexisting semantic and non-semantic association networks. However, semantic responses in these learners show simultaneous growth in paradigmatic and syntagmatic representations, with syntagmatic knowledge lagging behind paradigmatic knowledge.  The participants, students from Chinese higher vocational technical schools, were categorized into the low-to-intermediate proficiency group, with 10 high-frequency nouns, verbs, and adjectives selected as stimulus words. The study revealed that this group had developed both semantic and non-semantic association networks. Within the semantic responses, however, syntagmatic knowledge lagged behind paradigmatic knowledge. As second language proficiency increases, the associative responses of second language learners gradually become more similar to those of native speakers, although form-based (phonological) responses remain dominant (Fitzpatrick,
+2006
+). Age has been shown to exert a significant influence on the organization of the mental lexicon. For instance, a study involving Spanish-speaking learners of English compared the lexical performance of 10th-grade students (aged 15–16) with that of 12th-grade students (aged 17–18). The findings revealed that older and more proficient learners exhibited greater lexical productivity, generating a larger number of words with greater diversity. Their lexical output also demonstrated higher heterogeneity and dispersion, indicating a more developed and representative mental lexicon (Agustin-Llach,
+2022
+). Other studies suggest that intermediate-level learners are more likely to produce syntagmatic associations than both advanced learners and native speakers in the second language (Zareva and Wolter,
+2012
+). In contrast, research on the mental lexicon of middle-aged and older L2 learners remains limited. Existing studies have mainly concentrated on the impact of accumulated knowledge and cognitive abilities on vocabulary size (Fjell et al.,
+2017
+; Jeong and Jiang,
+2019
+; Veríssimo et al.,
+2018
+), processing speed (Gollan et al.,
+2012
+; Johns et al.,
+2016
+), and the role of bilingualism in delaying dementia symptoms (Jafari et al.,
+2015
+). These studies have explored phenomena and mechanisms related to L2 mental lexicons, focusing on language decline due to cognitive aging and the benefits of bilingualism for maintaining mental health in older adults. Little research has specifically examined the interaction between age and language type in shaping word association norms.
+Given these gaps, this study aims to investigate the bilingual aging lexicon by comparing L1 and L2 word associations among middle-aged and older adults. There are three research questions:
+1) Are there differences in L1 Chinese word association response types between middle-aged and older adults?
+2) Are there differences in L2 English word association response types between middle-aged and older adults?
+Is there an interaction effect between age and language on word association response types?
+3. Methodology
+3.1 Participants
+The participants in this study were English teachers from universities in Jiangsu Province, all of whom were native Chinese speakers with self-reported proficiency in English. These participants were healthy, without any notable neurological conditions, and were able to live independently. The participants were divided into two age groups: the middle-aged group (aged 51–60, comprising 30 active teachers) and the older adult group (aged 61–70, consisting of 27 retired teachers). The average age for the middle-aged group was 54.6 years, and for the older adult group, it was 65.2 years. All participants held at least a university degree, and their academic rank was no lower than associate professor. To ensure that the sample size was adequate for detecting meaningful group differences, a power analysis was conducted. Assuming a medium effect size (Cohen’s d = .50) and a significance level of α = .05 (two-tailed), the achieved statistical power for the present sample was .761. This level of power is considered acceptable for detecting medium-sized effects in behavioral research and is comparable to prior studies employing similar designs and populations.
+3.2 Materials
+The stimulus materials for the word association tasks in this study consisted of 30 high-frequency English words and their corresponding Chinese translation equivalents, originally curated by Zhang (
+2009
+) and subsequently validated in Wang and Zhang (
+2024
+). This selection was prioritized for several methodological reasons, ensuring robustness in examining lexical associations among middle-aged and older Chinese-speaking adults. Foremost, the words were drawn from established frequency lists, guaranteeing that all stimuli were commonly encountered in everyday language (e.g.,
+kitchen
+,
+smile
+,
+hot
+), thereby minimizing confounds related to lexical familiarity.  Such high-frequency items are particularly advantageous in research involving older participants, as they reduce the likelihood of performance variations stemming from diminished word recognition or retrieval difficulties that might otherwise arise with less common vocabulary. Furthermore, the original compilation by Zhang (
+2009
+) involved a systematic screening process to balance key lexical variables, including word class (nouns, verbs, and adjectives) and semantic concreteness (with 15 concrete and 15 abstract words evenly distributed across classes). This balance was empirically confirmed through statistical evaluations in Wang and Zhang (
+2024
+), which demonstrated significant distinctions in concreteness levels between concrete and abstract categories while showing no notable differences across word classes, thus affirming the materials’ continued relevance and applicability to contemporary investigations of bilingual lexical processing.
+The equivalence between the English stimuli and their Chinese counterparts was established by referencing multiple authoritative bilingual dictionaries, resulting in translations that preserved semantic fidelity and cultural appropriateness without introducing biases in length or morphological complexity. By adopting this pre-validated set, the current study not only aligns with prior empirical work, facilitating direct comparisons with findings from earlier bilingual and aging-related research, but also enhances ecological validity for the target demographic.  In administration, the English word association task preceded the Chinese version by a six-month interval to mitigate potential carryover effects from immediate sequential testing, while the order of stimuli within each task was randomized for every participant to further control for order-related artifacts.
+3.3 Data collection
+Data were collected using an online app, with multiple pilot tests conducted beforehand to ensure that the test structure, word order, instructions, font size, and line spacing met the needs of the middle-aged and older participants, thereby ensuring objective results. The app had several notable features: First, it allowed participants to conveniently take the test online, greatly expanding the pool of eligible participants.  Second, to ensure the thoroughness of the responses, participants were required to generate at least three response words for each stimulus before proceeding to the next.  Third, to reduce cognitive load on older participants, a voice-to-text feature was included, allowing them to accurately input their responses. Lastly, the app featured real-time data analysis functions, which enabled efficient processing and review of the collected data. The categorization of response words followed the framework provided by Zhang (
+2010
+) and Zareva and Wolter (
+2012
+).  During the word association tests, some older participants generated phrase-based responses, most of which were paradigmatic. These were retained in their original form for analysis.
+The data analyzed in this study consisted of fully anonymized word association responses, with no personally identifiable information (e.g., names, contact details, or biometric data). This exemption is based on the following: all personally identifiable information was removed, and only aggregated demographic data was retained for analysis. The study involved a retrospective analysis of existing anonymized data, with no experimental interventions or collection of sensitive information.
+3.4 Data analysis
+The data analysis was guided by an adapted classification framework (see Table
+1
+) for word associations, originally proposed by Zhang (
+2010
+). This framework organizes response words into a hierarchical structure, beginning with two primary first-layer categories: semantically-related associations, which capture meaningful connections based on semantic relationships, and non-semantically-related associations, which encompass responses driven by form, unrelated elements, or other non-meaningful links. Within the semantically-related category, associations are further divided into paradigmatic and syntagmatic relations. Paradigmatic relations involve substitutions within the same grammatical class and include: hypernymy/hyponymy, where a response denotes a superordinate or subordinate category (e.g.,
+vehicle
+-
+car
+); co-ordination, referring to items at the same hierarchical level (e.g.,
+apple
+-
+orange
+); synonymy, for near-equivalent meanings (e.g.,
+quick
+-
+fast
+); antonymy, for opposites (e.g.,
+light
+-
+dark
+); and meronymy, indicating part-whole relationships (e.g.,
+wheel
+-
+bicycle
+). Syntagmatic relations, conversely, reflect sequential or co-occurring patterns in language use and comprise: modifier, where the response modifies the stimulus (e.g.,
+blue
+-
+sky
+); agreement, linking an entity to its typical behavior (e.g.,
+bird
+-
+fly
+); complement, specifying manner or direction (e.g.,
+walk
+-
+slowly
+); location, denoting spatial contexts (e.g.,
+book
+-
+library
+); feature, describing attributes (e.g.,
+elephant
+-
+large
+); instrument, for tools associated with actions (e.g.,
+knife
+-
+cut
+); and connotative, capturing symbolic or associative implications (e.g.,
+rose
+-
+love
+). The non-semantically-related category includes: phonological/orthographical associations, based on sound or spelling similarity (e.g.,
+bat
+-
+cat
+); semantically-unrelated responses, which lack any discernible connection (e.g.,
+table
+-
+cloud
+); derivational/inflectional forms, involving morphological variations (e.g.,
+run
+-
+running
+); pseudo responses, such as invented words (e.g., stim-word resembling “blorp”); and misperceived, where the stimulus is misinterpreted (e.g., reading “bark” as “park”).
+This framework was modified to better suit the linguistic and cognitive profiles of middle-aged and older Chinese-speaking adults participating in the study, while retaining its multi-level structure and most analytically robust subcategories. The paradigmatic and syntagmatic subcategories were largely preserved but refined for terminological consistency and relevance to aging populations: paradigmatic relations were retained as the original labels: hypernymy/hyponymy, co-ordination, synonym, antonym, and meronymy.  Syntagmatic relations retained modifier, agreement, feature, complement, location, and instrument; connotative was replaced with context to capture more episodic or situational links common in older adults’ responses (e.g., associations tied to personal or cultural contexts rather than purely symbolic ones). For non-semantically-related associations, phonological/orthographical was retained; semantically-unrelated and pseudo were merged into a single “others” category to reduce ambiguity and improve classification reliability in cases of low-frequency or unclear responses; derivational/inflectional was separated into derivation and inflection for more precise morphological analysis.  The misperceived subcategory was removed, as stimulus misreading was infrequent among our participants, who exhibited reliable literacy and perceptual processing, and its inclusion risked introducing unnecessary noise or lowering interrater agreement without contributing meaningful variance.  A new subcategory, L1 mediation, was added under non-semantically-related associations to capture responses mediated by the participants’ first language (Chinese), such as direct translations, cross-linguistic equivalents, or L1-influenced lexical access (e.g., an English stimulus prompting a response shaped by Chinese semantic or phonological mapping). This inclusion draws on empirical evidence demonstrating that L1 mediation is a prominent feature in L2 word associations among Chinese English users, particularly in lower-proficiency or less L2-immersed groups, where it varies with factors like learning environment, input exposure, integrative motivation, and test format (receptive vs. productive); Xiang and Nam (
+2022
+) provided support through word association tests showing higher L1 mediation in lower-proficiency learners and format-specific differences, highlighting its role in modeling bilingual lexical access.
+The adapted framework was applied by two doctoral students who independently classified the response words, achieving high interrater reliability (Cohen’s kappa > 0.85). The final categorization is presented in Table
+2
+, which outlines the hierarchical structure: semantic associations divided into syntagmatic (modifier, agreement, feature, complement, location, instrument, and context) and paradigmatic (hypernymy/hyponymy, co-ordination, synonym, antonym, and meronymy); and non-semantic associations including phonological/orthography, other, derivational, inflectional, and L1 mediation. This modified approach allowed for a comprehensive quantification of association patterns, facilitating comparisons across age groups while addressing the unique linguistic and cognitive profiles of the participants.
+Table 1
+Categorization framework proposed by Zhang (
+2010
+).
+First-layer
+Second-layer
+Third-layer
+semantically-related
+paradigmatic
+hypernymy/hyponymy
+co-ordination
+synonymy
+antonymy
+meronymy
+syntagmatic
+modifier
+agreement
+complement
+location
+feature
+instrument
+connotative
+non-semantically-related
+phonological/orthographical
+semantically-unrelated
+derivational/inflectional
+pseudo
+misperceived
+Table 2
+Adapted categorization framework for word association responses
+First-layer
+Second-layer
+Third-layer
+semantically-related (SA)
+paradigmatic
+hypernymy/hyponymy
+co-ordination
+synonymy
+antonymy
+meronymy
+syntagmatic
+modifier
+agreement
+complement
+location
+feature
+instrument
+context
+non-semantically-related (NSA)
+phonological/orthographical
+derivational
+inflectional
+L1 mediation
+others
+4. Results
+This study analyzed a total of 10,260 response words in both English and Chinese. The group of 51-60-year-old in-service university English teachers produced 2,700 English and Chinese response words, while the group of 61-70-year-old retired university English teachers produced 2,430 responses in both languages. The statistical tools used in the analysis were SPSS 27.0, with independent samples
+t
+-tests and ANOVA applied. The raw data and classification results supporting the findings of this study are available in a public repository; details are provided in the data availability statement.
+4.1 Age differences in L1 word associations
+Table
+3
+illustrates the results of semantic and non-semantic associations in the Chinese mental lexicon for 51–60 and 61-70-year-old university English teachers. In both groups, the proportion of semantic associations exceeded that of non-semantic ones, with no significant difference between the two types. This implies that the mental lexicons of both middle-aged and older adults in their Chinese are predominantly structured by semantic associations.
+Table 3
+Results of semantic and non-semantic L1 word associations.
+First-layer
+Middle-aged
+Older
+t
+p
+Cohen’s
+d
+No
+.
+%
+No
+.
+%
+SA
+2629
+97.37
+2318
+95.40
+− .456
+.651
+− .122
+NSA
+71
+2.63
+112
+4.61
+.456
+.651
+.122
+Note.
+SA: semantic association; NSA: non-semantic association
+Table
+4
+presents the sub-types of semantic and non-semantic associations across the two age groups. The variations in syntagmatic and paradigmatic responses between the groups were not substantial, with syntagmatic responses being more dominant than paradigmatic ones. This suggests that, within the age range of 51–70, the organization of the Chinese mental lexicon remains relatively constant, with syntagmatic relationships being the more prominent feature. Furthermore, the analysis of non-semantic sub responses revealed notable discrepancies in phonology/orthography (
+p
+= .000) and other response types (
+p
+= .004), with the older group showing a higher frequency of phonology/orthography responses and a reduced occurrence of other types of responses compared to the middle-aged group.
+Table 4
+Sub-types of L1 semantic word associations.
+First-layer
+Second-layer
+Middle-Aged
+Older
+t
+p
+d
+No
+.
+%
+No
+.
+%
+SA
+Syntagmatic
+1633
+62.11
+1299
+56.04
+.142
+.887
+.039
+Paradigmatic
+996
+37.89
+1019
+43.96
+.316
+.754
+.086
+NSA
+Phonology/ Orthography
+8
+11.27
+21
+18.75
+3.387
+.000
+***
+1.027
+Other
+63
+88.73
+91
+81.25
+3.045
+.004
+**
+0.808
+Table
+5
+displays the results of sub-types of syntagmatic and paradigmatic associations in L1.  In the syntagmatic sub responses, both groups predominantly generated modifier and agreement responses, which together accounted for more than half of the total syntagmatic responses, while complement and instrument-related responses were the least frequent. The intergroup comparison revealed no noteworthy differences in the distribution of response types, indicating that both age groups exhibit similar organizational patterns in their syntagmatic lexical knowledge. In the paradigmatic subcategory, clear differences were observed in hypernymy/hyponymy (
+p
+= .043) and co-hyponymy (
+p
+= .005), with the older group producing more of these relations. Within-group analysis revealed that synonymy and co-hyponymy were the most prevalent, while hypernymy/hyponymy and meronymy relations occurred less frequently.
+Table 5
+Sub-types of syntagmatic and paradigmatic L1 word associations.
+Second-layer
+Third-layer
+Middle-Aged
+Older
+t
+p
+d
+No
+.
+%
+No
+.
+%
+SYN
+Modifier
+706
+43.23
+561
+43.19
+1.016
+.314
+.270
+Agreement
+404
+24.74
+293
+22.56
+1.751
+.087
+.465
+Feature
+146
+8.94
+126
+9.70
+.297
+.768
+.079
+Complement
+8
+0.49
+6
+0.46
+.326
+.746
+.086
+Location
+55
+3.37
+56
+4.31
+− .702
+.486
+.186
+Instrument
+49
+3.00
+28
+2.16
+1.913
+.061
+.508
+Context
+265
+16.23
+229
+17.63
+.307
+.760
+.081
+PAR
+Hypernymy/
+Hyponymy
+62
+6.22
+79
+7.75
+-2.069
+.043
+*
+.549
+Co-ordination
+305
+30.62
+390
+38.27
+-2.920
+.005
+**
+.774
+Synonymy
+357
+35.84
+329
+32.29
+− .701
+.487
+.186
+Antonymy
+176
+17.67
+162
+15.90
+− .349
+.728
+.093
+Meronymy
+96
+9.64
+59
+5.79
+.464
+.644
+.123
+Note.
+SYN: Syntagmatic; PAR: Paradigmatic
+4.2 Age differences in L2 word associations
+Table
+6
+presents the results of semantic associations in the English mental lexicons of both the middle-aged and older groups. Independent samples
+t
+-tests showed no substantial differences in the proportion of semantic and non-semantic responses between the two groups. The non-semantic responses made up less than 30%, indicating that both groups primarily organize their L2 mental lexicons semantically. Non-semantic associations play a secondary role, suggesting a more complex semantic organizational structure.
+Table 6
+Results of semantic and non-semantic L2 word association.
+First-layer
+Middle-Aged
+Older
+t
+p
+d
+No
+.
+%
+No
+.
+%
+SA
+2051
+75.96
+1896
+78.02
+− .462
+.646
+.122
+NSA
+649
+24.04
+534
+21.98
+.462
+.646
+.122
+Table
+7
+reveals that no significant differences were found between the two groups in terms of syntagmatic and paradigmatic relationships. However, paradigmatic relationships were more dominant in both groups. Further analysis of non-semantic responses revealed notable differences in derivational (
+p
+= .047), inflectional (
+p
+= .002), and L1 mediation (
+p
+= .035) responses. Specifically, the older group showed a marked decrease in the use of derivational and inflectional forms, while relying more heavily on their L1 to mediate responses.
+Table 7
+Sub-types of semantic and non-semantic L2 word associations.
+First-layer
+Second-layer
+Middle-Aged
+Older
+t
+p
+d
+No
+.
+%
+No
+.
+%
+SA
+Syntagmatic
+952
+46.42
+850
+44.83
+.068
+.946
+.018
+Paradigmatic
+1099
+53.58
+1046
+55.17
+− .506
+.615
+.134
+NSA
+Phonology/ Orthography
+108
+16.64
+110
+20.60
+− .185
+.854
+.049
+Others
+313
+48.23
+331
+61.99
+− .800
+.427
+.212
+Derivation
+151
+23.27
+50
+9.36
+2.031
+.047
+*
+.539
+Inflection
+58
+8.94
+3
+0.56
+3.341
+.002
+**
+.886
+L1 Mediation
+19
+2.93
+40
+7.49
+-2.167
+.035
+*
+.575
+Table
+8
+shows the overall distribution of syntagmatic subcategory responses. Independent samples
+t
+-tests revealed a clear difference in complement responses (
+p
+= .032), with the older group producing fewer such responses.  The within-group analysis showed that syntagmatic responses were predominantly characterized by modifier, agreement, feature, and context relations. Finally, no significant differences were observed between the two groups in the distribution of subcategories within paradigmatic responses. Synonymy, co-hyponymy, and antonymy relations were more common, while hypernymy/hyponymy and meronymy relations each accounted for over 6%.
+Table 8
+Sub-types of syntagmatic and paradigmatic L2 word associations.
+Second-layer
+Third-layer
+Middle-Aged
+Older
+t
+p
+d
+No
+.
+%
+No
+.
+%
+SYN
+Modifier
+420
+44.12
+351
+41.29
+.471
+.639
+.125
+Agreement
+227
+23.84
+186
+21.88
+.542
+.590
+.144
+Feature
+98
+10.29
+99
+11.65
+.648
+.520
+.172
+Complement
+31
+3.26
+11
+1.29
+2.196
+.032
+*
+.583
+Location
+49
+5.15
+46
+5.41
+− .200
+.842
+.053
+Instrument
+25
+2.63
+30
+3.53
+-1.111
+.271
+.295
+Context
+102
+10.71
+127
+14.94
+-1.713
+.092
+.454
+PAR
+Hypernymy/
+Hyponymy
+60
+5.46
+44
+4.21
+.818
+.417
+.217
+Co-ordination
+197
+17.93
+176
+16.83
+.041
+.967
+.011
+Synonymy
+580
+52.78
+623
+59.56
+-1.267
+.211
+.336
+Antonymy
+208
+18.93
+143
+13.67
+1.398
+.168
+.371
+Meronymy
+54
+4.91
+60
+5.74
+− .918
+.363
+.243
+4.3 Interaction effect of age and language on word associations
+The results of the two-way ANOVA examining the effects of age and language on semantic responses in word association organizational patterns revealed a strong main effect of language type on semantic responses (
+F
+= 70.962,
+p
+= .000,
+η²
+= .40). It was found that the number of semantic responses in Chinese far exceeded that in English for both age groups, although both groups predominantly relied on semantic relationships.
+In the analysis of syntagmatic responses, the two-way ANOVA indicated a significant effect of language type (
+F
+= 45.595,
+p
+= .000,
+η²
+= .30), with no significant main effect of age (
+F
+= 1.918,
+p
+= .169). Additionally, no interaction between age and language type was observed (
+F
+= .500,
+p
+= .481). This suggests that syntagmatic responses in Chinese were notably higher than in English. For paradigmatic responses, neither age nor language type had a significant effect, and no interaction was found between these two factors.
+In the interaction analysis for syntagmatic subcategories, language showed a significant main effect on modifier (
+F
+= 24.996,
+p
+= .000,
+η²
+= .19), agreement (
+F
+= 26.249,
+p
+= .000,
+η²
+= .19), feature (
+F
+= 8.308,
+p
+= .004,
+η²
+= .07), and context relations (
+F
+= 45.731,
+p
+= .000,
+η²
+= .29). However, age did not have a main effect, nor was there any interaction between age and language. Age did have a significant effect on complement relations (
+F
+= 4.502,
+p
+= .036,
+η²
+= .04), and language type also had a main effect (
+F
+= 9.696,
+p
+= .002,
+η²
+= .08), but no interaction was found between the two. An interaction effect was observed between age, language type, and instrument relations (
+F
+= 4.786,
+p
+= .003,
+η²
+= .04). Regarding the paradigmatic subcategories, language type had a significant main effect on synonymy (
+F
+= 23.580,
+p
+= .000,
+η²
+= .18) and co-hyponymy (
+F
+= 27.798,
+p
+= .000,
+η²
+= .04), while age did not exhibit a main effect or interaction for these relations. The number of synonymic responses was notably higher in English than in Chinese, while the reverse was true for co-hyponymy responses, which were more frequent in Chinese than in English. Furthermore, neither age nor language type showed significant main effects or interactions for hypernymy/ hyponymy, antonymy, or meronymy relationships.
+5. Discussion
+5.1 The L1 aging lexicon in middle-aged and older bilingual adults
+This study compares the word association organizational patterns in the mental lexicon of middle-aged and older adults, revealing that both groups exhibit a complex organizational structure, primarily based on semantic associations, with non-semantic associations playing a secondary role. The results are consistent with the findings of the Chinese mental lexicon in university students, which also showed that the word association organizational pattern in Chinese native speakers is primarily based on semantic associations, with non-semantic associations playing a secondary role (Zhang,
+2010
+). These findings further support the conclusions of previous research, which suggests that semantic memory remains stable and dominant throughout the lifespan (Cosgrove et al.,
+2023
+).
+In both groups, semantic associations were primarily syntagmatic, with paradigmatic relationships being secondary. This aligns with the findings of Hirsh and Tree (
+2001
+), who observed that both younger and older English-speaking adults primarily use syntagmatic associations, with only a 10% higher frequency in younger adults. The results indicate that semantic memory organization shows signs of aging, but these changes are not substantial, contradicting the findings of Zhou (2008). Research by Minto-García et al. (
+2020
+) noted that older Spanish speakers tend to favor paradigmatic relationships, which might be attributed to differences in the selection of stimulus words and classification criteria.
+As individuals transition into older age, there is a noticeable increase in phonology/orthography responses, which is related to their extensive language usage experience (Gollan et al.,
+2012
+). The middle-aged group, on the other hand, produced more “other” types of responses, likely reflecting the close connection between their word association organization and life experiences. Research has shown that individuals over the age of 50 experience similar cognitive gains at work as younger adults (Avolio and Sosik,
+1999
+), which may make middle-aged people more reliant on other information related to their personal experiences during associative processes.
+There were no notable differences between the two age groups in syntagmatic responses, with modifier responses clearly dominating. This suggests that modifier relationships are the most prevalent in actual language use, forming the central connections within the word association network. This observation aligns with the findings of Feng et al. (2022), which highlight the significance of modifier relationships in semantic associations. The knowledge we accumulate over our lives contributes to our semantic memory, encompassing a wide range of cognitive aspects related to objects. These memories include both relatively stable elements and dynamic components that change with age and cultural experiences (Vivas et al.,
+2022
+). This suggests that older adults maintain a strong dynamic capacity in language use, especially when it comes to understanding hypernymy/hyponymy relationships (Minto-García et al.,
+2020
+). In both middle-aged and older adults, paradigmatic associations primarily involve synonymy, antonymy, and co-hyponymy relationships. These associations are typically formed during the early stages of language learning and are reinforced through daily communication. Although the importance of synonymy, antonymy, and co-hyponymy remains consistent across age groups, older adults tend to make more use of hypernymy/hyponymy and co-hyponymy relationships, likely due to the long-term accumulation of life experiences and memories.
+5.2 The L2 aging lexicon in middle-aged and older bilingual adults
+Similar to the findings of Chinese, the study revealed that age did not have a substantial impact on semantic associations in English. Both groups exhibited a complex mixed organization of lexical associations, with semantic associations taking precedence and non-semantic associations being secondary. These findings align with the hybrid theory of L2 lexical organization pattern (Wolter,
+2006
+). However, the results for semantic responses in English diverged from those seen in Chinese. In both groups, paradigmatic responses dominated, occurring more frequently than syntagmatic associations. This observation is consistent with Cremer et al. (
+2011
+), who found that adult L2 learners tend to rely more on paradigmatic relationships in lexical associations, drawing heavily from their L1 conceptual knowledge. This suggests that these associations are primarily grounded in meanings directly linked to the words.
+Regarding non-semantic responses, the older group exhibited a notably higher frequency of L1 mediated associations compared to the middle-aged group. This suggests a potential decline in L2 proficiency among retired English teachers in the 61–70 age range. L1 meditated associations reflect the older adults’ dependence on their metaphoric ability, life experiences, linguistic reserves, and cognitive traits, leading them to more frequently display word associations influenced by their L1 and culture during word association tasks.
+Aging effects were also observed in derivational and inflectional associations. The older group showed a noticeable decrease in these types of associations, contrasting with native language studies. For instance, Royle et al. (
+2019
+) found that elderly French speakers demonstrated similar processing abilities to younger speakers in terms of regular inflectional morphology. Consequently, older adults may rely less on derivational or inflectional associations when constructing their L2 mental lexicon. In terms of syntagmatic responses, both middle-aged and older groups produced fewer complement relationships. The older group generated only 11 complement responses, significantly fewer than the middle-aged group. Complement relationships generally provide additional explanations in semantic expression, and thus their associative strength is weaker. The older group’s reduced frequency of complement relations indicates that this relationship is less stable in syntagmatic associations and more susceptible to decline.
+Moreover, the older group demonstrated a considerable increase in contextual responses compared to the middle-aged group. This suggests two potential age-related influences on L2 context responses: first, older adults often possess a broader store of L2 vocabulary knowledge and reading experience (Stanovich et al.,
+1995
+), which enables them to use prior context more effectively when interpreting L2 sentences. Second, as cognitive function declines with age, older adults may rely more on context to compensate for reduced processing abilities (Norman and Degani,
+2023
+). Hypernymy/hyponymy and meronymy relationships in English are intricate and play a crucial role in categorizing the real world. These relationships reflect the complex interplay between reality, cognition, and language (Shao, 2019). Due to this complexity, both middle-aged and older university English teachers tend to exhibit fewer hypernymy/hyponymy and meronymy relationships in their language output. Instead, both groups favor more intuitive and commonly used word associations, such as co-hyponymic, synonymous, and antonymous relationships, which are aligned with the needs of everyday communication.
+5.3 Age, language, and the organization of bilingual mental lexicon
+The comparison of age, language, and word association organizational patterns demonstrated that semantic responses in Chinese, as the native language, were significantly stronger than those in English, the second language. This finding aligns with Borodkin et al.’s (
+2016
+) research, which proposed that semantic networks in L2 tend to exhibit lower density and stability compared to those in L1. With regard to syntagmatic associations, language type had a substantial main effect. L2 speakers exhibited fewer and less varied syntagmatic associations than monolingual speakers. Xiang and Nam (
+2022
+) highlighted the profound impact of L1 on the mental lexicon of L2 learners. The structural and grammatical characteristics of the native language facilitate a broader range of syntagmatic relationships.
+Furthermore, language significantly influenced various relational types, including modifier, agreement, feature, context, and complement relationships, revealing considerable differences in syntagmatic associations between Chinese and English. In Chinese, word association norms are more flexible, particularly in adjective-noun and subject-verb combinations, a feature also observed in similar constructions in Turkish (Cangır and Durrant,
+2021
+). In contrast, English modifier, feature, and agreement relations are more rigid, adhering to stricter grammatical rules. Additionally, language type had a notable impact on complement relationships, with English showing more frequent complement associations than Chinese, where context plays a more central role. Moreover, middle-aged individuals, with their more flexible cognitive processing abilities, demonstrated an enhanced ability to integrate their language experiences, resulting in a higher number of complement relations. In contrast, older adults exhibited fewer complement relations. Middle-aged adults also produced more tool-related associations in Chinese than in English, while older adults displayed the opposite pattern. These results suggest that age, language learning and usage background, and the use of instrument-related associations are interrelated in complex ways. The changes in cognitive flexibility and information processing that occur with age may explain why the older group generated fewer tool-related responses in Chinese, while they showed a higher number of such responses in English, likely due to increased familiarity with English expressions over time.
+Finally, the number of synonymous responses was considerably higher in English than in Chinese. The diversity of synonyms in Chinese stems from dialectal and historical linguistic inheritance. Although this diversity enriches the vocabulary, it also results in a concentration of synonym usage, leading to fewer synonymous responses in lexical association tasks. In contrast, English synonyms are more closely linked to its historical development (Shao, 2019). In Chinese, co-hyponymic relationships are more prominent and typically expressed through coordinate structures, while English tends to use more complex syntactic structures, which may explain the lower frequency of co-hyponymic responses in English. The results showed that age had a smaller impact on the word association responses of middle-aged and older bilinguals compared to the influence of language type. This finding stands in sharp contrast to previous studies on monolinguals, which have consistently reported marked age-related lexical decline among older adults (Dubossarsky et al.,
+2017
+; Zhou et al.,
+2008
+).  In this study, Chinese-English bilinguals aged 50 to 70 exhibited relatively stable patterns of word association responses, reflecting a potential bilingual advantage. These results suggest that bilingual experience may play a protective role in maintaining lexical cognitive functions in later adulthood.
+6. Conclusions
+This study compares the word association response types of middle-aged and older Chinese-English bilinguals, and the main conclusions are as follows. First, the mental lexicon of both middle-aged and older adults in Chinese is primarily organized through semantic associations, with a predominance of syntagmatic relationships. As individuals age, there is a notable increase in phonology/orthography responses, suggesting a greater reliance on familiar phonological forms, word forms, and personal experiences. Second, older adults tend to rely more on their L1 as a mediator in L2 word associations, with a significant decrease in the proportion of inflectional and derivational words, as well as complement relationships. Third, although age has a significant main effect on some relationships, language type has a more pronounced impact on semantic and syntagmatic responses. This research provides empirical evidence on the changes in linguistic abilities across middle-aged and older adults, offering insights into potential strategies for mitigating the decline in language skills during aging.
+While the recruitment of bilingual older adult participants presented inherent challenges, the sample in this study exhibits a distribution skewed toward middle-aged individuals, with fewer participants aged 70 and above. This composition may constrain the extent to which the findings can be generalized to broader older adult populations. Future studies could build on these results by incorporating a more diverse age range, particularly by increasing representation from advanced age groups to provide a fuller understanding of age-related patterns. Moreover, integrating interdisciplinary approaches, such as social network analysis, would enable more comprehensive comparisons of semantic organizational structures in the mental lexicons of Chinese-English bilingual older adults. In summary, this study offers preliminary insights that invite additional theoretical and empirical investigations to further substantiate and extend its contributions.
+Declarations
+Ethics declaration
+This study was a low-risk, non-invasive, paper-based word-association task involving adult participants. All data were collected anonymously, with informed consent obtained from every participant prior to involvement, and no personally identifiable information was recorded. The host institution does not operate a formal Institutional Review Board for minimal-risk research in the humanities and social sciences, and formal ethical approval was therefore not required.  In accordance with Article 32 of the Measures for the Ethical Review of Life Science and Medical Research Involving Humans (issued in 2023 by the National Health Commission, the Ministry of Education, the Ministry of Science and Technology, and the National Administration of Traditional Chinese Medicine), research that uses anonymised information data, causes no harm to the human body, and involves neither sensitive personal information nor commercial interests may be exempted from ethical review.  This study meets those exemption criteria, and all research was performed in accordance with the principles of that regulation and the Declaration of Helsinki.
+Author Contribution
+Conceptualization: HUANG Xu; Methodology: HUANG Xu; Formal analysis and investigation: HUANG Xu; Writing-original draft preparation: HUANG Xu; Writing-review and editing: WU Minhao
+Acknowledgement
+We would like to express our gratitude to the participants in our study, as well as to the anonymous reviewers and editors.
+Data Availability
+The datasets generated and analysed during the current study, including raw response data and classification results, are publicly available in the Open Science Framework repository at https://osf.io/wt4f7/. Additional materials are also provided in the same repository.
+References
+Agustin-Llach M (2022) How age and L2 proficiency affect the L2 lexicon. System 104:102697.
+https://doi.org/10.1016/j.system.2021.102697
+Aitchison J (1987) Words in the Mind: An Introduction to the Mental Lexicon. Basil Blackwell
+Arias-Trejo N, Bel-Enguix G, Barrón-Martínez JB, Minto-García A, Arias-Carrión Ó, González-González MM (2022) Word association norms in Mexican older adults. Mental Lexicon 17(2):155–177.
+https://doi.org/10.1075/ml.22001.ari
+Avolio BJ, Sosik JJ (1999) Chapter 1
+1 - A Life-Span Framework for Assessing the Impact
+of Work on White-Collar Workers. In: Willis SL, Reid JD (eds) Life in the Middle. Academic, pp 249–274
+Borodkin K, Kenett YN, Faust M, Mashal N (2016) When pumpkin is closer to onion than to squash: The structure of the second language lexicon. Cognition 156:60–70.
+https://doi.org/10.1016/j.cognition.2016.07.014
+Burke DM, Peters L (1986) Word associations in old age: Evidence for consistency in semantic encoding during adulthood. Psychol Aging 1(4):283–292.
+https://doi.org/10.1037/0882-7974.1.4.283
+Cangır H, Durrant P (2021) Cross-linguistic collocational networks in the L1 Turkish–L2 English mental lexicon.
+Lingua
+. 258:103057.
+https://doi.org/10.1016/j.lingua.2021.103057
+Cosgrove AL, Beaty RE, Diaz MT, Kenett YN (2023) Age differences in semantic network structure: Acquiring knowledge shapes semantic memory. Psychol Aging 38(2):87–102.
+https://doi.org/10.1037/pag0000721
+Cremer M, Dingshoff D, de Beer MC, Schoonen R (2011) Do word associations assess word knowledge? A comparison of L1 and L2, child and adult word associations. Int J Biling 15:187–204.
+https://doi.org/10.1177/1367006910381189
+Deese J (1966) The Structure of Associations in Language and Thought. Johns Hopkins
+Dubossarsky H, De Deyne S, Hills TT (2017) Quantifying the structure of free association networks across the life span. Dev Psychol 53(8):1560–1570.
+https://doi.org/10.1037/dev0000347
+Feng X, Liu J (2022) A study of L2 lexical-semantic networks from the perspective of social network. Foreign Lang Res 228(5):93–103
+Fitzpatrick J (2006)
+The syntactic and semantic roots on floating quantification. Doctoral Dissertation
+, Cambridge: MIT
+Fitzpatrick N, Floccia C (2024) Comparing child word associations to adult associative norms: Evidence for child-specific associations with a strong priming effect in 3-year-olds. Behav Res Methods 56(7):7168–7218.
+https://doi.org/10.3758/s13428-024-02414-3
+Fjell AM, Sneve MH, Grydeland H, Storsve AB, Walhovd KB (2017) The Disconnected Brain and Executive Function Decline in Aging.
+Cerebral cortex (New York, N.Y.: 1991)
+,
+27
+(3), 2303–2317.
+https://doi.org/10.1093/cercor/bhw082
+Gollan TH, Weissberger GH, Runnqvist E, Montoya RI, Cera CM (2012) Self-ratings of Spoken Language Dominance: A Multi-Lingual Naming Test (MINT) and Preliminary Norms for Young and Aging Spanish-English Bilinguals. Biling (Cambridge England) 15(3):594–615.
+https://doi.org/10.1017/S1366728911000332
+Henriksen B (1999) Three Dimensions of Vocabulary Development. Stud Second Lang Acquisition 21(2):303–317.
+10.1017/S0272263199002089
+Hirsh KW, Tree JJ (2001) Word association norms for two cohorts of British adults. Journal Neurolinguistics 14(1):1–44.
+https://doi.org/10.1016/S0911-6044(00)00002-6
+Jafari Z, Esmaili M, Toufan R, Aghamollaei M (2015) Bilingual proficiency and cognitive reserve in Persian-English bilingual older adults. Aging Clin Exp Res 27(3):351–357.
+https://doi.org/10.1007/s40520-014-0288-x
+Jeong H, Jiang N (2019) Representation and processing of lexical bundles: Evidence from word monitoring. System 80:188–198.
+https://doi.org/10.1016/j.system.2018.11.009
+Johns BT, Sheppard CL, Jones MN, Taler V (2016) The Role of Semantic Diversity in Word Recognition across Aging and Bilingualism. Front Psychol 7:1–11.
+https://doi.org/10.3389/fpsyg.2016.00703
+Karimkhani F, Rahmani H, Zare A, Sahebnassagh R, Aghakasiri K (2021) Tarvajeh: Word Association Norms for Persian Words. J Psycholinguist Res 50(4):863–882.
+https://doi.org/10.1007/s10936-020-09751-2
+Koff RH (1965) Systematic changes in children’s word-association norms. Child Dev 299–305.
+https://doi.org/10.2307/1126798
+Lam BPW, Sheng L, Zhang X (2023) Children’s likelihood to perform adult-like in word association test: Effects of bilingualism and distributional properties of word relationships. Biling Lang Cogn 26(1):216–230.
+https://doi.org/10.1017/S1366728922000463
+Meara P (1982) Word Associations in a Foreign Language. Multilingual Matter
+Minto-García A, Arias-Trejo N, Vargas-García EM (2020) Lexical Relations in Spanish-Speaking Older Adults. J Psycholinguist Res 49(4):663–716.
+https://doi.org/10.1007/s10936-020-09708-5
+Nissen HB, Henriksen B (2006) Word class influence on word association test results. Int J Appl Linguistics 16(3):389–408.
+https://doi.org/10.1111/j.1473-4192.2006.00124.x
+Norman T, Degani T (2023) Context effects in the L2: Evidence for compensatory mechanisms.
+International Journal of Bilingualism
+, 28: 279–315. http://www.10.1177/13670069231153301
+Riegel KF, Riegel RM (1964) Changes in Associative Behavior during Later Years of Life: a Cross-sectional Analysis. Vita Humana 7(1):1–32.
+http://www.jstor.org/stable/26761516
+Royle P, Steinhauer K, Dessureault É, Herbay AC, Brambati SM (2019) Aging and Language: Maintenance of Morphological Representations in Older Adults. Front Communication 4(16):1–16.
+https://doi.org/10.3389/fcomm.2019.00016
+Shao B (2020) Contrastive studies of English and Chinese lexis. Foreign Language Teaching and Research, Beijing
+Singleton D (1999) Exploring the Second Language Mental Lexicon. Cambridge University Press
+Stanovich KE, West RF, Harrison MR (1995) Knowledge growth and maintenance across the life span: The role of print exposure. Dev Psychol 31(5):811–826
+Veríssimo J, Heyer V, Jacob G, Clahsen H (2018) Selective Effects of Age of Acquisition on Morphological Priming: Evidence for a Sensitive Period. Lang Acquisition 25315–326.
+https://doi.org/10.1080/10489223.2017.1346104
+Vivas L, Yerro M, Romanelli S, García Coni A, Comesaña A, Lizarralde F, Passoni I, Vivas J (2022) New Spanish semantic feature production norms for older adults. Behav Res Methods 54(2):970–986.
+https://doi.org/10.3758/s13428-021-01660-z
+Wang X, Zhang P (2024) Did I repeat so many English words?’: Stability of L1 and L2 word association responses over time and across response positions. Lingua 310:1–15.
+https://doi.org/10.1016/j.lingua.2024.103804
+Wolter B (2006) Lexical Network Structures and L2 Vocabulary Acquisition: The Role of L1 Lexical/Conceptual Knowledge. Appl Linguist 27:741–747.
+https://doi.org/10.1093/applin/aml036
+Wojcik EH, Kandhadai P (2020) Paradigmatic associations and individual variability in early lexical–semantic networks: Evidence from a free association task. Dev Psychol 56(1):53–69.
+https://doi.org/10.1037/dev0000844
+Wulff DU, De Deyne S, Aeschbach S, Mata R (2022) Using Network Science to Understand the Aging Lexicon: Linking Individuals’ Experience, Semantic Networks, and Cognitive Performance. Top Cogn Sci 14(1):93–110.
+https://doi.org/10.1111/tops.12586
+Xiang L, Nam H (2022) L1 mediation in Chinese English learners’ mental lexicon: Evidence from word association tests. Lang Teach Res 37(1):69–90.
+https://doi.org/10.1177/13621688211066017
+Zareva A, Wolter B (2012) The ‘promise’ of three methods of word association analysis to L2 lexical research. Second Lang Res 28(1):41–67.
+https://www.jstor.org/stable/43104658
+Zhang P (2009) Word Association Patterns in Chinese EFL Learners’ Mental Lexicon. Southeast University, Nanjing
+Zhang P (2010) A comparative study of word association patterns in Chinese EFL learners’ mental lexicon. Foreign Lang Teach Res, (42), 9–16
+Zhou L et al (2008) Study of word association for young and old people. Chin J Rehabilitation Med 23(4):297–300
+Zortea M, Menegola B, Villavicencio A, de Salles JF (2014) Graph analysis of semantic word association among children, adults, and the elderly. Psicologia: Reflexão e Crítica 27(1):90–99.
+https://doi.org/10.1590/S0102-79722014000100011
+Footnotes
+National Health Commission of the People’s Republic of China et al. (2023).
+Measures for the Ethical Review of Life Science and Medical Research Involving Humans
+. Available at:
+https://www.gov.cn/zhengce/zhengceku/2023-02/28/content_5743658.htm
+Additional Declarations
+No competing interests reported.
+Cite
+Share
+Download
+PDF
+Status:
+Under Review
+Version
+1
+posted
+Reviews received at journal
+19 Nov, 2026
+Reviewers agreed at journal
+28 Oct, 2026
+Reviews received at journal
+26 Aug, 2026
+Reviewers agreed at journal
+28 Jul, 2026
+Reviewers agreed at journal
+26 Jul, 2026
+Reviewers invited by journal
+18 Jun, 2026
+Editor assigned by journal
+18 Jun, 2026
+Editor invited by journal
+17 Jun, 2026
+Submission checks completed at journal
+15 Jun, 2026
+First submitted to journal
+15 Jun, 2026
+You are reading this
+latest
+preprint
+version
+Research Square lets you share your work early, gain feedback from the community, and start making changes to your manuscript prior to peer review in a journal.
+As a division of Research Square Company, we’re committed to making research communication faster, fairer, and more useful. We do this by developing innovative software and high quality services for the global research community. Our growing team is made up of researchers and industry professionals working together to solve the most critical problems facing scientific publishing.
+Also discoverable on
+Platform
+About
+In Review
+Editorial Policies
+Help Center
+Resources
+Author Services
+Accessibility
+API Access
+RSS feed
+Manage Cookie Preferences
+© Research Square
+2026
+| ISSN 2693-5015 (online)
+Privacy Policy
+Terms of Service
+Do Not Sell My Personal Information

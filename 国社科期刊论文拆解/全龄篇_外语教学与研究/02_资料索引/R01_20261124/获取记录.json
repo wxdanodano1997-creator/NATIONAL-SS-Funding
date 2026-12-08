@@ -1,0 +1,83 @@
+[
+  {
+    "key": "home",
+    "url": "https://www.hssonline.cn/WJYY/zh/home/",
+    "final_url": "https://www.hssonline.cn/WJYY/zh/home/",
+    "status": "downloaded",
+    "bytes": 818974,
+    "sha256": "aa989460bf4a17af37fb61ada2b7e164ef4566d3b19005298412ff18b803b5c1",
+    "text_chars": 1146
+  },
+  {
+    "key": "issue_2025_4",
+    "url": "https://wjyy.publish.founderss.cn/zh/issue/2025/4/",
+    "final_url": "https://wjyy.publish.founderss.cn/zh/issue/2025/4/",
+    "status": "downloaded",
+    "bytes": 593320,
+    "sha256": "41932445c9ea2c3f77f6011031e21b3f96e686170c0713571dd28a1c756c57af",
+    "text_chars": 422
+  },
+  {
+    "key": "issue_2026_1",
+    "url": "https://wjyy.publish.founderss.cn/zh/issue/2026/1/",
+    "final_url": "https://wjyy.publish.founderss.cn/zh/issue/2026/1/",
+    "status": "downloaded",
+    "bytes": 127505,
+    "sha256": "2043c6b5c67bd8f0f593648b0d8b28e94bd62e61f6301d2175ec4100b72dbe11",
+    "text_chars": 425
+  },
+  {
+    "key": "issue_2026_5",
+    "url": "https://wjyy.publish.founderss.cn/zh/issue/2026/5/",
+    "final_url": "https://wjyy.publish.founderss.cn/zh/issue/2026/5/",
+    "status": "downloaded",
+    "bytes": 643619,
+    "sha256": "022a1c7bab2f13266300ab3b7265d8f31856c327d1cdebd42d0489407e1afb9d",
+    "text_chars": 425
+  },
+  {
+    "key": "notice_2025_6",
+    "url": "https://www.hssonline.cn/zh/article/139399405/",
+    "final_url": "https://www.hssonline.cn/zh/article/139399405/",
+    "status": "downloaded",
+    "bytes": 131718,
+    "sha256": "887e5dabe7797c700363122dc721097e0c552ba98e6477374ee99556b4ce09e9",
+    "text_chars": 639
+  },
+  {
+    "key": "network_2024",
+    "url": "https://wjyy.publish.founderss.cn/zh/article/67477737/?viewType=HTML",
+    "final_url": "https://wjyy.publish.founderss.cn/zh/article/67477737/?viewType=HTML",
+    "status": "downloaded",
+    "bytes": 687125,
+    "sha256": "97cf8d4e41d9f0948026bee4cd124167d05b02416e87df08f309920e42da13d5",
+    "text_chars": 2401
+  },
+  {
+    "key": "cognitive_2025",
+    "url": "https://www.hssonline.cn/zh/article/doi/10.19923/j.cnki.fltr.2025.03.005/",
+    "final_url": "https://www.hssonline.cn/zh/article/doi/10.19923/j.cnki.fltr.2025.03.005/",
+    "status": "downloaded",
+    "bytes": 148644,
+    "sha256": "c9170b345a84c19bf9725ce913bf41d292272c6f5dcbac809f0e60c514d283be",
+    "text_chars": 813
+  },
+  {
+    "key": "dynamic_2025",
+    "url": "https://wjyy.publish.founderss.cn/zh/article/doi/10.19923/j.cnki.fltr.2025.04.007/",
+    "final_url": "https://wjyy.publish.founderss.cn/zh/article/doi/10.19923/j.cnki.fltr.2025.04.007/",
+    "status": "downloaded",
+    "bytes": 599875,
+    "sha256": "940e5b5483012b8f33ebe35b5c8d0787271e29831e1cd3b2db7407ce05db4f9c",
+    "text_chars": 688
+  },
+  {
+    "key": "construction_2026",
+    "url": "https://wjyy.publish.founderss.cn/zh/article/doi/10.19923/j.cnki.fltr.2026.05.009/",
+    "final_url": "https://wjyy.publish.founderss.cn/zh/article/doi/10.19923/j.cnki.fltr.2026.05.009/",
+    "status": "downloaded",
+    "bytes": 143530,
+    "sha256": "6717dfa06304a497dd1f166c542aaf5a7e5e5a4fe8860f916358a1b67bd43504",
+    "text_chars": 753
+  }
+]

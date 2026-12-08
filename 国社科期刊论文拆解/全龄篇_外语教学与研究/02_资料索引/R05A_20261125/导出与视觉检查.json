@@ -1,0 +1,26 @@
+{
+  "builder": "04_分析/scripts/R05A_生成分类工作簿.mjs",
+  "runtime_bundle": "26.1123.11515",
+  "node_flags": [
+    "--max-old-space-size=8192"
+  ],
+  "sheets_visually_checked": [
+    "词对分类 A1:H12",
+    "上下文 A1:I10",
+    "填写说明 A1:B8",
+    "类别字典 A1:F9"
+  ],
+  "same_initial_workbooks_no_second_render_needed": true,
+  "saved_panes": {
+    "词对分类": {
+      "xSplit": 3,
+      "ySplit": 1
+    },
+    "上下文": {
+      "xSplit": 2,
+      "ySplit": 1
+    }
+  },
+  "final_files_passed_readback": true,
+  "first_default_heap_export_failed_without_output_then_successfully_retried": true
+}

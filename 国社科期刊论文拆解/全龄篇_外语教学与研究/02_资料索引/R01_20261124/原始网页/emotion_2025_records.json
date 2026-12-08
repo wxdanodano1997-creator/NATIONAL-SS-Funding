@@ -1,0 +1,97 @@
+[
+  {
+    "path": "/fetch/data-v-b752fe54:0/dataList/0",
+    "resName": "分享"
+  },
+  {
+    "path": "/fetch/data-v-b752fe54:0/dataList/1",
+    "id": 1238,
+    "resName": "RSS",
+    "url": ""
+  },
+  {
+    "path": "/fetch/data-v-b752fe54:0/dataList/2",
+    "id": 1237,
+    "resName": "邮件订阅",
+    "url": ""
+  },
+  {
+    "path": "/fetch/data-v-b752fe54:0/dataList/3",
+    "resName": "批量引用"
+  },
+  {
+    "path": "/fetch/data-v-6100e061:0/menuData/1",
+    "id": 15447,
+    "name": "期刊介绍",
+    "fileName": "",
+    "linkType": "topic",
+    "linkValue": "19651"
+  },
+  {
+    "path": "/fetch/data-v-4c31c1c6:0/inforData",
+    "id": 120107517,
+    "resName": "情绪效价和二语水平对自然阅读情境中情绪负载词加工的影响：来自眼动的证据",
+    "authors": [
+      "汤恩泽",
+      "丁红卫",
+      "樊心然"
+    ],
+    "publicationName": "外语教学与研究",
+    "year": 2025,
+    "volume": null,
+    "firstPageNum": 546,
+    "lastPageNum": "558",
+    "doi": "10.19923/j.cnki.fltr.2025.04.005",
+    "summary": "本研究采用眼动追踪技术，以中国英语学习者为研究对象，考察情绪效价和二语水平如何影响双语者在自然阅读情境中对二语情绪负载词的加工。结果显示：1）二语积极负载词的加工机制与中性词相似，而消极负载词在早期和晚期加工阶段的阅读时间均显著长于中性词；2）与低水平双语者相比，高水平双语者加工二语积极负载词更有优势，尤其是在晚期加工阶段，但二者加工二语消极负载词的速度没有显著差异。研究表明，情绪负载词的情绪信息未能在二语阅读中单独诱发情绪促进效应，消极情绪信息增加了自然阅读情境中二语加工的认知负荷，情绪效价和二语水平交互影响二语情绪负载词的加工。",
+    "contentUrl": "3415292",
+    "fileName": null
+  },
+  {
+    "path": "/state/routerListNav/1",
+    "id": 15447,
+    "name": "期刊介绍",
+    "fileName": "",
+    "linkType": "topic",
+    "linkValue": "19651"
+  },
+  {
+    "path": "/state/routerListNav/3/children/0",
+    "id": 14801,
+    "name": "投稿指南",
+    "fileName": "",
+    "linkType": "item",
+    "linkValue": "10155"
+  },
+  {
+    "path": "/state/routerListNav/3/children/3",
+    "id": 14804,
+    "name": "在线投稿",
+    "fileName": "",
+    "linkType": "link",
+    "linkValue": "https://journals.hssonline.cn/"
+  },
+  {
+    "path": "/state/routerListNav2/1",
+    "id": 15447,
+    "name": "期刊介绍",
+    "fileName": "",
+    "linkType": "topic",
+    "linkValue": "19651"
+  },
+  {
+    "path": "/state/routerListNav2/3/children/0",
+    "id": 14801,
+    "name": "投稿指南",
+    "fileName": "",
+    "linkType": "item",
+    "linkValue": "10155"
+  },
+  {
+    "path": "/state/routerListNav2/3/children/3",
+    "id": 14804,
+    "name": "在线投稿",
+    "fileName": "",
+    "linkType": "link",
+    "linkValue": "https://journals.hssonline.cn/"
+  }
+]

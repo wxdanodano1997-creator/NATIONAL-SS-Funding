@@ -1,0 +1,4 @@
+id,source,evidence,unit,our_adaptation,url,status
+R1,张萍2026 MMAF,§4.3 p108随机抽总样本20%并培训第二编码者独立分类后计算κ；最终类别表3 p109,原文总样本未明确为去重type,按语言×cue的type分层随机20%取整；不冒称完全复制单位,https://doi.org/10.13724/j.cnki.ctiw.2026.01.005,本地完整相关页及图像已核
+R2,Minto-García等2026 Linguistics,§2.4报告20%总数据且每参与者20%的随机双编码,按参与者的反应样本,仅作为20%有领域先例的补充；不复制其类别或κ,https://www.degruyterbrill.com/document/doi/10.1515/ling-2023-0176/html,出版社全文相关方法已核
+R3,Buerki2025 WADP,重复cue-response pair复用已有人工判断只呈现新词对并保留评分者与回填,词对type与token区分,本研究用MMAF不是WADP随附的分类；只参照去重人工劳动原则,https://openresearchsoftware.metajnl.com/articles/10.5334/jors.399,出版社全文相关段已核

@@ -1,0 +1,78 @@
+[
+  {
+    "path": "/fetch/data-v-733be554:0/dataList/0",
+    "resName": "分享"
+  },
+  {
+    "path": "/fetch/data-v-733be554:0/dataList/1",
+    "id": 1238,
+    "resName": "RSS",
+    "url": ""
+  },
+  {
+    "path": "/fetch/data-v-733be554:0/dataList/2",
+    "id": 1237,
+    "resName": "邮件订阅",
+    "url": ""
+  },
+  {
+    "path": "/fetch/data-v-733be554:0/dataList/3",
+    "resName": "批量引用"
+  },
+  {
+    "path": "/fetch/data-v-18d8e541:0/menuData/1",
+    "id": 15447,
+    "name": "期刊介绍",
+    "fileName": "",
+    "linkType": "topic",
+    "linkValue": "19651"
+  },
+  {
+    "path": "/state/routerListNav/1",
+    "id": 15447,
+    "name": "期刊介绍",
+    "fileName": "",
+    "linkType": "topic",
+    "linkValue": "19651"
+  },
+  {
+    "path": "/state/routerListNav/3/children/0",
+    "id": 14801,
+    "name": "投稿指南",
+    "fileName": "",
+    "linkType": "item",
+    "linkValue": "10155"
+  },
+  {
+    "path": "/state/routerListNav/3/children/3",
+    "id": 14804,
+    "name": "在线投稿",
+    "fileName": "",
+    "linkType": "link",
+    "linkValue": "https://journals.hssonline.cn/"
+  },
+  {
+    "path": "/state/routerListNav2/1",
+    "id": 15447,
+    "name": "期刊介绍",
+    "fileName": "",
+    "linkType": "topic",
+    "linkValue": "19651"
+  },
+  {
+    "path": "/state/routerListNav2/3/children/0",
+    "id": 14801,
+    "name": "投稿指南",
+    "fileName": "",
+    "linkType": "item",
+    "linkValue": "10155"
+  },
+  {
+    "path": "/state/routerListNav2/3/children/3",
+    "id": 14804,
+    "name": "在线投稿",
+    "fileName": "",
+    "linkType": "link",
+    "linkValue": "https://journals.hssonline.cn/"
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "version": "R05A-20261125-v1",
+  "unit_count": 15853,
+  "context_count": 40914,
+  "token_map_count": 41837,
+  "content_sha256": "547bc21b957fd1994982449699c894b2d8e8039a2b78aee3e9b737443a94b50b",
+  "raters_independent": true,
+  "rating_cells_prefilled": false,
+  "age_names_old_labels_in_rating_sheets": false,
+  "wordforms_rewritten": false,
+  "source_missing_markers_excluded_from_rating": 103,
+  "unresolved_validity_candidates_kept_for_human_rating": true,
+  "CN_reserve_and_quarantined_EN_not_in_primary_pack": true,
+  "code_generated_by_AI": 0,
+  "unit_method_approved": "User approved literal cue-response units with contextual splitting on 2026-11-25",
+  "workbooks": [
+    {
+      "file": "MMAF独立分类_A_20261125.xlsx",
+      "sha256": "98d2f38e520478a3451070bf17deccc457385eb213abc20b9c80ace5596b8fee"
+    },
+    {
+      "file": "MMAF独立分类_B_20261125.xlsx",
+      "sha256": "98d2f38e520478a3451070bf17deccc457385eb213abc20b9c80ace5596b8fee"
+    }
+  ],
+  "structural_and_source_checks_passed": true
+}

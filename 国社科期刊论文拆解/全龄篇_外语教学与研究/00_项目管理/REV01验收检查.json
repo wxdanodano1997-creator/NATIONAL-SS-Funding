@@ -1,0 +1,18 @@
+{
+  "run_id": "REV01",
+  "A_unique_type_n": 14152,
+  "B_random_type_n": 2830,
+  "B_true_subset_of_A": true,
+  "all_60_language_cue_strata_present": true,
+  "fixed_sample_reproduced": true,
+  "all_41837_occurrences_mapped": true,
+  "inflection_derivation_spelling_and_internal_hyphens_preserved": true,
+  "rules_and_examples_16_rows_readback_equal": true,
+  "all_rating_fields_empty": true,
+  "no_token_or_full_context_sheet": true,
+  "no_external_links_or_formulas": true,
+  "copied_MMAF_matches_original": true,
+  "independent_human_labels_generated": 0,
+  "all_six_views_visually_reviewed": true,
+  "old_workbooks_untouched": true
+}

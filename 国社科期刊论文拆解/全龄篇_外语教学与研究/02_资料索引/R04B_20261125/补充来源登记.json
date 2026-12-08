@@ -1,0 +1,93 @@
+[
+  {
+    "source_id": "R04B-F01",
+    "file": "1014-全部WA数据-加无锡-初高中只保留60.xlsx",
+    "absolute_path": "C:\\Users\\Matthew\\Desktop\\结项报告\\1014-全部WA数据-加无锡-初高中只保留60.xlsx",
+    "sha256": "f322854c0fd7254692c19fda4f6f58f40751a6a0ff65079dd18ab7dcfe20fb78",
+    "identical_to_base_source_ids": ""
+  },
+  {
+    "source_id": "R04B-F02",
+    "file": "1014-全部WA数据-加无锡.xlsx",
+    "absolute_path": "C:\\Users\\Matthew\\Desktop\\结项报告\\1014-全部WA数据-加无锡.xlsx",
+    "sha256": "a4e888139d0ed4d81c527f9cd24800e9e2bda483e4c8a2dfec643286f4421513",
+    "identical_to_base_source_ids": ""
+  },
+  {
+    "source_id": "R04B-F03",
+    "file": "1020-全部WA数据-全部merge-预处理后.xlsx",
+    "absolute_path": "C:\\Users\\Matthew\\Desktop\\结项报告\\1020-全部WA数据-全部merge-预处理后.xlsx",
+    "sha256": "85db04fe8b7d1973dbc968d5656c01ad62e7992189fd9603d4bc3d71f9fd97b5",
+    "identical_to_base_source_ids": ""
+  },
+  {
+    "source_id": "R04B-F04",
+    "file": "1020-全部WA数据-全部merge-预处理整理后.xlsx",
+    "absolute_path": "C:\\Users\\Matthew\\Desktop\\结项报告\\1020-全部WA数据-全部merge-预处理整理后.xlsx",
+    "sha256": "49994085b959c1d9c1b22da21fd808e8761f22ffbdd60ba2f9dd45836b8cdcf7",
+    "identical_to_base_source_ids": ""
+  },
+  {
+    "source_id": "R04B-F05",
+    "file": "1020-全部WA数据-全部merge-预处理用.xlsx",
+    "absolute_path": "C:\\Users\\Matthew\\Desktop\\结项报告\\1020-全部WA数据-全部merge-预处理用.xlsx",
+    "sha256": "81442d2d207533ac181533f3e514cb48e6bfde92ecf31fab8233a47d511c5b72",
+    "identical_to_base_source_ids": ""
+  },
+  {
+    "source_id": "R04B-F06",
+    "file": "1020-全部WA数据-加无锡-初高中只保留60-再整理.xlsx",
+    "absolute_path": "C:\\Users\\Matthew\\Desktop\\结项报告\\1020-全部WA数据-加无锡-初高中只保留60-再整理.xlsx",
+    "sha256": "a594bf005f21fac46e2a97672b3b4ab6b636bf9fe87a5ce87cc952bd62b47b29",
+    "identical_to_base_source_ids": ""
+  },
+  {
+    "source_id": "R04B-F07",
+    "file": "1022-全部WA数据-全部merge-预处理完毕.xlsx",
+    "absolute_path": "C:\\Users\\Matthew\\Desktop\\结项报告\\1022-全部WA数据-全部merge-预处理完毕.xlsx",
+    "sha256": "5523fb7d4b233d10365d5974abb667b3b716d787c79bdc5f84b75c83a8e79ba1",
+    "identical_to_base_source_ids": ""
+  },
+  {
+    "source_id": "R04B-F08",
+    "file": "1025-全部WA数据-预处理过的数据-预处理标记.xlsx",
+    "absolute_path": "C:\\Users\\Matthew\\Desktop\\结项报告\\1025-全部WA数据-预处理过的数据-预处理标记.xlsx",
+    "sha256": "d76191d8772cdf110afcb1e1c5d80fa39122b8ea5b135209d3474db13d6ecc7b",
+    "identical_to_base_source_ids": "S018"
+  },
+  {
+    "source_id": "R04B-F09",
+    "file": "WA数据-初二高二大一大三汉英全部.xlsx",
+    "absolute_path": "C:\\Users\\Matthew\\Desktop\\结项报告\\WA数据-初二高二大一大三汉英全部.xlsx",
+    "sha256": "bef2283894f842fa26d134b2dceb114c393d701bca2b391d6800c81278d6758f",
+    "identical_to_base_source_ids": ""
+  },
+  {
+    "source_id": "R04B-F10",
+    "file": "全部WA数据-初二高二大一大三中老年.xlsx",
+    "absolute_path": "C:\\Users\\Matthew\\Desktop\\结项报告\\全部WA数据-初二高二大一大三中老年.xlsx",
+    "sha256": "d824cff91fad03d2a493bcda7ea0690c737b79ca17d49f7123e08d7f5932c5da",
+    "identical_to_base_source_ids": "S017"
+  },
+  {
+    "source_id": "R04B-F11",
+    "file": "初高中汉英词汇联想原数据.xlsx",
+    "absolute_path": "C:\\Users\\Matthew\\Desktop\\结项报告\\初高中汉英词汇联想原数据.xlsx",
+    "sha256": "22bb5a37516518625df828960f7a998c4885bc4caccfa073d4b637e116452eb4",
+    "identical_to_base_source_ids": "S012"
+  },
+  {
+    "source_id": "R04B-F12",
+    "file": "高校教师汉语WA数据-汇总原始.xlsx",
+    "absolute_path": "C:\\Users\\Matthew\\Desktop\\结项报告\\高校教师汉语WA数据-汇总原始.xlsx",
+    "sha256": "d7d74346a238f41f005985c080306a96edfde4714dd5906fd40350dc8d62541f",
+    "identical_to_base_source_ids": "S015"
+  },
+  {
+    "source_id": "R04B-F13",
+    "file": "高校教师英语WA数据-汇总原始.xlsx",
+    "absolute_path": "C:\\Users\\Matthew\\Desktop\\结项报告\\高校教师英语WA数据-汇总原始.xlsx",
+    "sha256": "dc499768f0198fd8618d8e5ae18479cdda26e3ae5d1a471cc8d94a9a8c5bf430",
+    "identical_to_base_source_ids": "S016"
+  }
+]
