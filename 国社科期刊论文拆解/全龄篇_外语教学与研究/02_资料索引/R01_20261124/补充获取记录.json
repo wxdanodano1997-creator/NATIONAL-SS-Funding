@@ -1,0 +1,23 @@
+[
+  {
+    "key": "guide",
+    "url": "https://www.hssonline.cn/WJYY/zh/info/14801/",
+    "final_url": "https://www.hssonline.cn/homeNav?lang=zh&slds=WJYY",
+    "bytes": 6244,
+    "sha256": "cbc878bd90fe3e4d620234d7a124791a244bba6a96cf063d7d98d20572af02b6"
+  },
+  {
+    "key": "guide_alt",
+    "url": "https://wjyy.publish.founderss.cn/zh/info/14801/",
+    "final_url": "https://wjyy.publish.founderss.cn/info?channelId=14801&lang=zh",
+    "bytes": 6244,
+    "sha256": "cbc878bd90fe3e4d620234d7a124791a244bba6a96cf063d7d98d20572af02b6"
+  },
+  {
+    "key": "emotion_2025",
+    "url": "https://wjyy.publish.founderss.cn/zh/article/doi/10.19923/j.cnki.fltr.2025.04.005/",
+    "final_url": "https://wjyy.publish.founderss.cn/zh/article/doi/10.19923/j.cnki.fltr.2025.04.005/",
+    "bytes": 611444,
+    "sha256": "5c3d3faa04cdbb725c96d11401d0c9f8355c3ebe65826fa36f71ad2102f79ba9"
+  }
+]

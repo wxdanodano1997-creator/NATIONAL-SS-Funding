@@ -1,0 +1,17 @@
+﻿code,label_cn,label_en,level1,semantic_level2,display_depth,cn_applicability,en_applicability,unconditional_denominator,conditional_denominator,source,rule,audit_status
+HH,上下级,Hypernymy/hyponymy,SEM,PARA,3,eligible,eligible,N_classified,N_PARA,S039 表3；PDF第9页/印刷页109；代码据S030,保留上位/下位合并类别，不自行拆成两个主类别,target_dictionary_only_not_token_audited
+COO,同级,Co-ordination,SEM,PARA,3,eligible,eligible,N_classified,N_PARA,S039 表3；PDF第9页/印刷页109；代码据S030,同属词汇/概念集合的协调关系,target_dictionary_only_not_token_audited
+SYN,近义,Synonymy,SEM,PARA,3,eligible,eligible,N_classified,N_PARA,S039 表3；PDF第9页/印刷页109；代码据S030,近义关系，不只依词性判定,target_dictionary_only_not_token_audited
+ANT,反义,Antonymy,SEM,PARA,3,eligible,eligible,N_classified,N_PARA,S039 表3；PDF第9页/印刷页109；代码据S030,反义关系,target_dictionary_only_not_token_audited
+MER,成分,Meronymy,SEM,PARA,3,eligible,eligible,N_classified,N_PARA,S039 表3；PDF第9页/印刷页109；代码据S030,成分或整体关系，按原框架操作,target_dictionary_only_not_token_audited
+MOD,修饰,Modification,SEM,SYNT,3,eligible,eligible,N_classified,N_SYNT,S039 表3；PDF第9页/印刷页109；代码据S030,吸收旧特征；形名、名名及副词修饰等；普通动词副词不自动判PV,target_dictionary_only_not_token_audited
+ACT,动作,Action,SEM,SYNT,3,eligible,eligible,N_classified,N_SYNT,S039 表3；PDF第9页/印刷页109；代码据S030,涵盖行为与参与者关系及两个联想方向；不是只判自然语序,target_dictionary_only_not_token_audited
+PV,语块,Phrasal verb/chunks,SEM,SYNT,3,eligible,eligible,N_classified,N_SYNT,S039 表3；PDF第9页/印刷页109；代码据S030,短语动词与程式语块；旧补充须回看词对，不整批改名,target_dictionary_only_not_token_audited
+LOC,处所,Location,SEM,SYNT,3,eligible,eligible,N_classified,N_SYNT,S039 表3；PDF第9页/印刷页109；代码据S030,空间处所关系；歧义按更直接关联核对,target_dictionary_only_not_token_audited
+INS,工具,Instrument,SEM,SYNT,3,eligible,eligible,N_classified,N_SYNT,S039 表3；PDF第9页/印刷页109；代码据S030,功能性工具关系,target_dictionary_only_not_token_audited
+CON,语境,Context,SEM,SYNT,3,eligible,eligible,N_classified,N_SYNT,S039 表3；PDF第9页/印刷页109；代码据S030,原内含扩展为语境；不等同成分或修饰,target_dictionary_only_not_token_audited
+PO,音形,Phonology/Orthography,NSEM,,2_3_merged_in_original_table,eligible,eligible,N_classified,N_NSEM,S039 表3；PDF第9页/印刷页109；代码据S030,音形相似关系；不将全部NSEM等同PO,target_dictionary_only_not_token_audited
+LM,母语（汉）中介,L1 mediation,NSEM,,2_3_merged_in_original_table,not_applicable_in_this_L1_design,eligible,N_classified,N_NSEM,S039 表3；PDF第9页/印刷页109；代码据S030,本研究汉语L1、英语L2；编码推断不等于直接测得中介机制,target_dictionary_only_not_token_audited
+DER,衍生（英）,Derivation,NSEM,,2_3_merged_in_original_table,not_applicable_in_this_L1_design,eligible,N_classified,N_NSEM,S039 表3；PDF第9页/印刷页109；代码据S030,英语衍生；含有明确生成关系的生造，不将任意乱码纳入,target_dictionary_only_not_token_audited
+INF,屈折（英）,Inflection,NSEM,,2_3_merged_in_original_table,not_applicable_in_this_L1_design,eligible,N_classified,N_NSEM,S039 表3；PDF第9页/印刷页109；代码据S030,英语屈折；分类用词形不得先做词元合并,target_dictionary_only_not_token_audited
+OTH,其他,Other,NSEM,,2_3_merged_in_original_table,eligible,eligible,N_classified,N_NSEM,S039 表3；PDF第9页/印刷页109；代码据S030,可含语义无关及误看类；缺失、未编码不进入此类,target_dictionary_only_not_token_audited

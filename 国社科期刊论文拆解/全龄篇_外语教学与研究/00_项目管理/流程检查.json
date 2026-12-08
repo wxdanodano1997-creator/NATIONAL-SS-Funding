@@ -1,0 +1,21 @@
+{
+  "checked_at": "2026-11-25T22:15:35.181684+08:00",
+  "task_count": 35,
+  "dependency_graph_acyclic": true,
+  "next_run": "R05B",
+  "next_run_ready": false,
+  "task_prerequisites_complete": true,
+  "pending_required_inputs": [
+    {
+      "for_run": "R05B",
+      "input": "v02 A全量type与B随机20%的两份未协商原稿，不要求等长；旧A如已填另交用于核对迁移",
+      "status": "pending",
+      "materials_version": "R05A-20261125-v02"
+    }
+  ],
+  "all_tasks_have_scope_deliverables_acceptance": true,
+  "checked_local_links": 139,
+  "broken_links": [],
+  "skill_header_name_and_plain_fields_passed": true,
+  "validation_limit": "Official skill-creator validator requires unavailable PyYAML. Local checks cover this two-field scalar header, resources, queue and state, not general YAML or future behavior."
+}

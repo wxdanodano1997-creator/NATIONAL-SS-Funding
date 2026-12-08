@@ -1,0 +1,40 @@
+{
+  "checked_on": "2026-11-24",
+  "passed": true,
+  "reference_records": 11,
+  "core_related_section_reads": 4,
+  "background_carried_or_screened": 7,
+  "claim_records": 18,
+  "recent_updates": 4,
+  "all_claim_reference_ids_resolve": true,
+  "doi_matches_to_local_originals": [
+    "L01",
+    "L02",
+    "L03",
+    "L04",
+    "B01",
+    "B03",
+    "B04",
+    "B05",
+    "B07"
+  ],
+  "local_source_hashes_checked": 6,
+  "saved_evidence_hashes_checked": 17,
+  "key_pdf_pages_visually_reviewed": [
+    "L01 p19",
+    "L02 p6",
+    "L03 p20",
+    "L04 p12",
+    "B02 p3"
+  ],
+  "local_links_checked": 58,
+  "broken_links": [],
+  "next_run": "R03",
+  "limitations": [
+    "Checks verify provenance and record consistency, not scientific truth",
+    "Related-section close reading is not page-by-page review of all four full papers",
+    "B06 DOI and sample verified only through original publisher search-index abstract; no full text",
+    "Exact sample overlap, network construction and inference remain unaudited",
+    "No study-data cleaning or statistical analysis performed"
+  ]
+}

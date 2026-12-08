@@ -1,0 +1,32 @@
+{
+  "checked_on": "2026-11-25",
+  "passed": true,
+  "scope": "R03 sources, working definitions, known-answer checks and handoff only",
+  "taxonomy_codes": 16,
+  "shared_codes_in_this_design": 13,
+  "method_review_rows": 29,
+  "explicit_adaptation_or_unknown_rows": 12,
+  "author_notebooks_downloaded_and_readonly_checked": 3,
+  "author_notebooks_executed": 0,
+  "saved_evidence_fingerprints_checked": 25,
+  "source_document_codes_checked": true,
+  "known_answer_checks_passed": true,
+  "key_pdf_pages_visually_reviewed": [
+    "MMAF p6",
+    "MMAF p7",
+    "MMAF p9",
+    "Jeong p10",
+    "Jeong p12",
+    "Jeong p13"
+  ],
+  "local_links_checked": 79,
+  "broken_links": [],
+  "next_run": "R04",
+  "research_data_network_or_model_run": false,
+  "unresolved_gates": [
+    "R05 actual response coding and reliability",
+    "R06 cleaning and surface-form mapping",
+    "R07 component/metric lock, reference dependence inference and cross-language scale",
+    "R11-R12 task triangle and coverage diagnostics"
+  ]
+}

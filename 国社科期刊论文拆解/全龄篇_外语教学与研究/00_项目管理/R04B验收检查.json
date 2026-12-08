@@ -1,0 +1,12 @@
+{
+  "run_id": "R04B",
+  "restored_90_values_equal_raw_S012": true,
+  "restored_missing29": true,
+  "CN237_EN233_complete_pairs233": true,
+  "quarantine_only_four_approved_EN_records": true,
+  "teacher_all_117_source_rows_unique_and_paired": true,
+  "teacher_all_117_ages_equal_original": true,
+  "initial_duplicate_CN_pair_outside_selected60": true,
+  "paired_slots": 41940,
+  "actual_stage_boundary": "R04 sample audit; no MMAF classifications or formal statistical models run"
+}

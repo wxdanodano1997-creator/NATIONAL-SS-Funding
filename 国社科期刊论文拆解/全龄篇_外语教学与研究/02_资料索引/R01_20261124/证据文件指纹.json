@@ -1,0 +1,246 @@
+{
+  "registered_on": "2026-11-24",
+  "scope": "R01 downloaded and extracted evidence files only",
+  "files": [
+    {
+      "path": "公开PDF\\network.pdf",
+      "bytes": 1814888,
+      "sha256": "a23bc8466eb05430a72cccc9936902c34a43c82a136427067bc58e2729d81404"
+    },
+    {
+      "path": "公开PDF获取记录.json",
+      "bytes": 1955,
+      "sha256": "0562fa4104e611ead8e3f33a6ce741ae4a86fe18e0d79196ea460423f1cdb324"
+    },
+    {
+      "path": "原始网页\\cognitive_2025.html",
+      "bytes": 148644,
+      "sha256": "c9170b345a84c19bf9725ce913bf41d292272c6f5dcbac809f0e60c514d283be"
+    },
+    {
+      "path": "原始网页\\cognitive_2025_links.json",
+      "bytes": 158,
+      "sha256": "e3871c909cac2690cef467948c50c91aa929a497a02ca0ba5fe0efda88dc2e4b"
+    },
+    {
+      "path": "原始网页\\cognitive_2025_records.json",
+      "bytes": 1451,
+      "sha256": "7e8f5fcebcdb3432b1c06b6b2268259d575f6606497a79d8712577a1ea168a14"
+    },
+    {
+      "path": "原始网页\\cognitive_2025_state.json",
+      "bytes": 208659,
+      "sha256": "7bc9ac76f668de46ba6a01585f832bbb730ec1a24e105eec404fb2d706b7d28b"
+    },
+    {
+      "path": "原始网页\\construction_2026.html",
+      "bytes": 143530,
+      "sha256": "6717dfa06304a497dd1f166c542aaf5a7e5e5a4fe8860f916358a1b67bd43504"
+    },
+    {
+      "path": "原始网页\\construction_2026_links.json",
+      "bytes": 538,
+      "sha256": "4c9ee837ec0e5fb9c277a2f8cc61bd867dc24389971a425aa1048e5d1879d4c7"
+    },
+    {
+      "path": "原始网页\\construction_2026_records.json",
+      "bytes": 3568,
+      "sha256": "4457b3b7441b70dae186f18899104295ec9cdac42a4bccaecbf2b604ea8dd161"
+    },
+    {
+      "path": "原始网页\\construction_2026_state.json",
+      "bytes": 170470,
+      "sha256": "17820c3b28897f1e2fab47120b262d506d5c30ecb43e8652fd48a4f847c47e66"
+    },
+    {
+      "path": "原始网页\\dynamic_2025.html",
+      "bytes": 599875,
+      "sha256": "940e5b5483012b8f33ebe35b5c8d0787271e29831e1cd3b2db7407ce05db4f9c"
+    },
+    {
+      "path": "原始网页\\dynamic_2025_links.json",
+      "bytes": 538,
+      "sha256": "b5d8036d87a278aef9a15ff31ce707700ca4a2f8832fa14d47951bdcf236cbf3"
+    },
+    {
+      "path": "原始网页\\dynamic_2025_records.json",
+      "bytes": 3135,
+      "sha256": "5e5e1f1e20d537e37e1e0ffc6f8e6b06a793b488e2591729dc4400447ed4816e"
+    },
+    {
+      "path": "原始网页\\dynamic_2025_state.json",
+      "bytes": 1501866,
+      "sha256": "83cf5a2ff6343f41cfa6d502fde48fc0f9f291834147f6f45a454be0d7ed0e25"
+    },
+    {
+      "path": "原始网页\\emotion_2025.html",
+      "bytes": 611444,
+      "sha256": "5c3d3faa04cdbb725c96d11401d0c9f8355c3ebe65826fa36f71ad2102f79ba9"
+    },
+    {
+      "path": "原始网页\\emotion_2025_records.json",
+      "bytes": 2989,
+      "sha256": "98ef8bae55e29f226b4b89b638bafe54e315720fc679bc85939c182fff10690c"
+    },
+    {
+      "path": "原始网页\\emotion_2025_state.json",
+      "bytes": 1520965,
+      "sha256": "54b26b68a88743a10e2b849ddaf83b259d6bea1072abcda32d0cca36047f7f47"
+    },
+    {
+      "path": "原始网页\\guide.html",
+      "bytes": 6244,
+      "sha256": "cbc878bd90fe3e4d620234d7a124791a244bba6a96cf063d7d98d20572af02b6"
+    },
+    {
+      "path": "原始网页\\guide_alt.html",
+      "bytes": 6244,
+      "sha256": "cbc878bd90fe3e4d620234d7a124791a244bba6a96cf063d7d98d20572af02b6"
+    },
+    {
+      "path": "原始网页\\home.html",
+      "bytes": 818974,
+      "sha256": "aa989460bf4a17af37fb61ada2b7e164ef4566d3b19005298412ff18b803b5c1"
+    },
+    {
+      "path": "原始网页\\home_links.json",
+      "bytes": 423,
+      "sha256": "fdcd130b3f89f4e4882995b5fe723985c96f254bc1d7c8091a38f53e1c895c83"
+    },
+    {
+      "path": "原始网页\\home_records.json",
+      "bytes": 27452,
+      "sha256": "4a3b06a350d469deef59bb5e5681a99bf0898342a5393696bc4c32f44e27085f"
+    },
+    {
+      "path": "原始网页\\home_state.json",
+      "bytes": 2342403,
+      "sha256": "29a986bfcbf023d87a8afa7157af9b280f5265a56fd2cb2dc02aebd1681b4367"
+    },
+    {
+      "path": "原始网页\\issue_2025_4.html",
+      "bytes": 593320,
+      "sha256": "41932445c9ea2c3f77f6011031e21b3f96e686170c0713571dd28a1c756c57af"
+    },
+    {
+      "path": "原始网页\\issue_2025_4_links.json",
+      "bytes": 54,
+      "sha256": "9afc14e993bd360cb5751043a3440ef8d430a10a03d8b2dc76e74d140278a7e2"
+    },
+    {
+      "path": "原始网页\\issue_2025_4_records.json",
+      "bytes": 1649,
+      "sha256": "54aae7a206ac20cf935e5192228b5c6399d2bf1f14d162367f86a04f0ca8a11c"
+    },
+    {
+      "path": "原始网页\\issue_2025_4_state.json",
+      "bytes": 1542549,
+      "sha256": "67e321bdab8aff4b5e5d6fc7e1f08c9d24787e9fdba93a1ceb772312f308134e"
+    },
+    {
+      "path": "原始网页\\issue_2026_1.html",
+      "bytes": 127505,
+      "sha256": "2043c6b5c67bd8f0f593648b0d8b28e94bd62e61f6301d2175ec4100b72dbe11"
+    },
+    {
+      "path": "原始网页\\issue_2026_1_links.json",
+      "bytes": 54,
+      "sha256": "9afc14e993bd360cb5751043a3440ef8d430a10a03d8b2dc76e74d140278a7e2"
+    },
+    {
+      "path": "原始网页\\issue_2026_1_records.json",
+      "bytes": 1649,
+      "sha256": "cb5ad1b6604aa1b5cd97beae694c59c4c4558cbde91a3e4a29d692bd659163e9"
+    },
+    {
+      "path": "原始网页\\issue_2026_1_state.json",
+      "bytes": 186545,
+      "sha256": "f1c8ddf082f704cc14e87070f3aca0c782f2d113028cfba3d6c5485a89c566a0"
+    },
+    {
+      "path": "原始网页\\issue_2026_5.html",
+      "bytes": 643619,
+      "sha256": "022a1c7bab2f13266300ab3b7265d8f31856c327d1cdebd42d0489407e1afb9d"
+    },
+    {
+      "path": "原始网页\\issue_2026_5_links.json",
+      "bytes": 54,
+      "sha256": "9afc14e993bd360cb5751043a3440ef8d430a10a03d8b2dc76e74d140278a7e2"
+    },
+    {
+      "path": "原始网页\\issue_2026_5_records.json",
+      "bytes": 1649,
+      "sha256": "d6f66db0f4622dbe92cf29c041b71e7ff572df2efa4a0a0d739f7aeab432dce4"
+    },
+    {
+      "path": "原始网页\\issue_2026_5_state.json",
+      "bytes": 1716716,
+      "sha256": "9e6628b9a107b88a77744504da906a11c67bf8c90ed93b864c5fd21e62332f32"
+    },
+    {
+      "path": "原始网页\\journal_home.html",
+      "bytes": 818974,
+      "sha256": "aa989460bf4a17af37fb61ada2b7e164ef4566d3b19005298412ff18b803b5c1"
+    },
+    {
+      "path": "原始网页\\journal_home_records.json",
+      "bytes": 27452,
+      "sha256": "4a3b06a350d469deef59bb5e5681a99bf0898342a5393696bc4c32f44e27085f"
+    },
+    {
+      "path": "原始网页\\journal_home_state.json",
+      "bytes": 2342403,
+      "sha256": "29a986bfcbf023d87a8afa7157af9b280f5265a56fd2cb2dc02aebd1681b4367"
+    },
+    {
+      "path": "原始网页\\network_2024.html",
+      "bytes": 687125,
+      "sha256": "97cf8d4e41d9f0948026bee4cd124167d05b02416e87df08f309920e42da13d5"
+    },
+    {
+      "path": "原始网页\\network_2024_links.json",
+      "bytes": 432,
+      "sha256": "282debf64f1f8b2bf071dfdeeb66739e77546635b5a1bb5ae8ce269a8a62935f"
+    },
+    {
+      "path": "原始网页\\network_2024_records.json",
+      "bytes": 3153,
+      "sha256": "fb64465ba7162885ef98ffc189f59f7db0c49b9284f91846301d438484d0d1b0"
+    },
+    {
+      "path": "原始网页\\network_2024_state.json",
+      "bytes": 1759336,
+      "sha256": "142a93e6358184da700ffaa9cfac936c6897403186a74eeea4e7712cfbd2d3e3"
+    },
+    {
+      "path": "原始网页\\notice_2025_6.html",
+      "bytes": 131718,
+      "sha256": "887e5dabe7797c700363122dc721097e0c552ba98e6477374ee99556b4ce09e9"
+    },
+    {
+      "path": "原始网页\\notice_2025_6_links.json",
+      "bytes": 54,
+      "sha256": "9afc14e993bd360cb5751043a3440ef8d430a10a03d8b2dc76e74d140278a7e2"
+    },
+    {
+      "path": "原始网页\\notice_2025_6_records.json",
+      "bytes": 1307,
+      "sha256": "b4ebf87039b9f0dfea39e1827844c41c43a4c0bbd64eef6f5032786e8101b4f8"
+    },
+    {
+      "path": "原始网页\\notice_2025_6_state.json",
+      "bytes": 181514,
+      "sha256": "fc734755ffba1e99face9b3c25e950696792e2bac8fbdff899b5d6a5b6e569e4"
+    },
+    {
+      "path": "获取记录.json",
+      "bytes": 3189,
+      "sha256": "e24f54eb9004f72f12c516ae6212faa4b17901e5e648971147c17696bf5f7245"
+    },
+    {
+      "path": "补充获取记录.json",
+      "bytes": 900,
+      "sha256": "02a583a26d4c0a748603e40e7e81e6e161c1e48f8263057bedf7a013cc3003fd"
+    }
+  ]
+}

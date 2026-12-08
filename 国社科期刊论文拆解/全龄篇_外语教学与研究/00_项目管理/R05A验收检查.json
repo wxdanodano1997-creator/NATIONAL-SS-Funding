@@ -1,0 +1,20 @@
+{
+  "run_id": "R05A",
+  "all_original_cells_rechecked": 42660,
+  "source_values_and_display_equal": true,
+  "primary_slots": 41940,
+  "source_missing_markers": 103,
+  "candidate_occurrences": 41837,
+  "coding_units": 15853,
+  "contexts": 40914,
+  "all_token_to_unit_context_links_checked": true,
+  "approved_restoration_and_quarantine_preserved": true,
+  "two_files_identical_before_rating": true,
+  "all_rating_cells_empty": true,
+  "no_external_links_or_formulas_in_rating_files": true,
+  "native_validation_rules_exported": true,
+  "semantic_classifications_created": 0,
+  "verification_limit": "Structural and source checks plus rendering; no claim that semantic coding is correct or that Excel UI has been manually exercised.",
+  "four_sheet_previews_visually_reviewed": true,
+  "frozen_header_and_ID_columns_confirmed_in_saved_XML": true
+}

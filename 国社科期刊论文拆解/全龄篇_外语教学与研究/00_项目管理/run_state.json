@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "plan_version": "v1.4-20261125-REV01",
+  "updated_on": "2026-11-25",
+  "current_run": null,
+  "last_completed": "REV01",
+  "next_run": "R05B",
+  "completed_runs": [
+    "R01",
+    "R02",
+    "R03",
+    "R04",
+    "R04A",
+    "R04B",
+    "R05A",
+    "REV01"
+  ],
+  "child_runs": {
+    "R04": {
+      "status": "已完成",
+      "children": {
+        "R04A": "已完成",
+        "R04B": "已完成"
+      },
+      "note": "完成来源、授权修复/隔离及解释边界；反应版本/有效数和最终分析锁定仍属R05/R06/R07"
+    },
+    "R05": {
+      "status": "部分完成",
+      "children": {
+        "R05A": "已完成",
+        "R05B": "待人工输入",
+        "R05C": "待执行"
+      },
+      "note": "两份独立人工稿是下一步必要输入；没有AI代分或捏造信度"
+    }
+  },
+  "revision_runs": [
+    "REV01"
+  ],
+  "note": "REV01已完成。规则及示例以MMAF最终表3与4.1-4.3为准；A14152cue-response type，B按语言×cue60层随机2830type（20%取整），固定种子20261125。旧15853为不同原始写法，不是token；纯格式归并后14152，所有41837出现及旧新ID有映射。旧全量B停用。R05B待v02独立原稿，未算信度或代分。",
+  "required_inputs": [
+    {
+      "for_run": "R05B",
+      "input": "v02 A全量type与B随机20%的两份未协商原稿，不要求等长；旧A如已填另交用于核对迁移",
+      "status": "pending",
+      "materials_version": "R05A-20261125-v02"
+    }
+  ]
+}

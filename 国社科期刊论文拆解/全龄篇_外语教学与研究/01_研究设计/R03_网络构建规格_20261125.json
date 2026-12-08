@@ -1,0 +1,180 @@
+{
+  "version": "R03-v0.1-20261125",
+  "status": "working_specification_before_R07_lock",
+  "not_an_empirical_result": true,
+  "sources": {
+    "framework": "S039 Table 3 and sections 4.1-4.3",
+    "codes": "S030 classification symbol document",
+    "network_paper": "S043 sections 2.3-2.5, PDF pp7-14",
+    "author_code": "OSF ud7tv, individual English/Dutch/Spanish notebooks, downloaded 2026-11-25; not executed"
+  },
+  "input": {
+    "trial_key": [
+      "participant_id",
+      "language",
+      "cue_pair_id"
+    ],
+    "response_key": [
+      "participant_id",
+      "language",
+      "cue_pair_id",
+      "response_position"
+    ],
+    "response_positions": [
+      1,
+      2,
+      3
+    ],
+    "classification_form_preserved": true,
+    "network_form_field": "response_network_form",
+    "missing_text_is_not_OTH": true,
+    "uncoded_text_is_not_automatically_invalid": true
+  },
+  "taxonomy": {
+    "leaf_dictionary": "R03_MMAF类别与分母_20261125.csv",
+    "leaf_count": 16,
+    "semantic_paradigmatic_leaves": 5,
+    "semantic_syntagmatic_leaves": 6,
+    "nonsemantic_leaves": 5,
+    "shared_leaf_count_in_this_design": 13,
+    "CN_LM_DER_INF": "review_unexpected_codes_no_automatic_drop",
+    "primary_level2_denominator": "SEM only",
+    "parent_zero_conditional_proportion": null
+  },
+  "reference_graph": {
+    "one_per_language": true,
+    "languages": [
+      "CN",
+      "EN"
+    ],
+    "age_scope": "all_included_groups",
+    "participant_scope": "all_included_participants_no_size_balancing_subsampling",
+    "directed": false,
+    "multigraph": false,
+    "self_loops": false,
+    "nodes": "union of valid cue and response surface forms",
+    "node_key": [
+      "language",
+      "network_form"
+    ],
+    "initial_main_component_scope": "all_components",
+    "published_component_scope": "largest_connected_component",
+    "largest_component_use": "comparison_and_coverage_sensitivity",
+    "component_choice_is_explicit_adaptation": true,
+    "unique_responses_removed": false,
+    "edge_threshold": null
+  },
+  "normalization": {
+    "policy": "minimal_surface_normalization_pending_R06_mapping",
+    "classification_surface_separate": true,
+    "lemmatize": false,
+    "merge_synonyms": false,
+    "translate_across_languages": false,
+    "drop_function_words": false,
+    "split_multiword_response": false,
+    "normalization_collisions": "record_and_review_before_lock"
+  },
+  "edge_rule": {
+    "unit": "one participant-language-cue trial",
+    "position_pairs": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "position0": "cue",
+    "skip_missing_endpoints": true,
+    "skip_equal_normalized_endpoints": true,
+    "skipped_self_loop_events": "count_and_record",
+    "deduplicate_response_positions_before_counting": false,
+    "count_per_position_pair": 1,
+    "edge_weight": "w_CR + w_RR",
+    "store_separate_CR_RR_counts": true,
+    "cross_participant_response_cliques": false,
+    "cross_cue_person_response_cliques": false,
+    "retain_contributions_by_participant_and_trial": true
+  },
+  "primary_candidate_metrics": {
+    "degree": {
+      "definition": "number of distinct neighbors; no self-loops",
+      "weighted": false,
+      "normalized": false,
+      "author_call": "G.degree()"
+    },
+    "local_clustering": {
+      "definition": "2*T(v)/(k(v)*(k(v)-1)) for k>=2; 0 for k<2",
+      "weighted": false,
+      "author_call": "nx.clustering(G)",
+      "k_below_2_flag": true,
+      "task_induced_triangles_must_be_audited": true
+    }
+  },
+  "individual_summary": {
+    "unit": [
+      "participant_id",
+      "language"
+    ],
+    "source_nodes": "response occurrences only; cue nodes count only when produced as responses",
+    "token_occurrence_weighting": true,
+    "deduplicate_across_cues": false,
+    "aggregator": "arithmetic mean of mapped valid response occurrences",
+    "denominator": "N_mapped_response_tokens",
+    "report_counts": [
+      "N_expected_slots",
+      "N_valid_response_tokens",
+      "N_classified_tokens",
+      "N_mapped_response_tokens",
+      "mapping_coverage"
+    ],
+    "no_mapped_response_result": null,
+    "unmapped_imputation": null
+  },
+  "supplementary_candidates": {
+    "strength": "weighted degree as implementation/weight diagnostic, not substitute for degree",
+    "betweenness": "not primary; if used, distance=1/weight; explicit normalization/endpoints and cost assessment required",
+    "weighted_clustering": "candidate sensitivity with existing documented definition; not yet locked; original-method evidence must be completed at R07 if selected",
+    "average_pairwise_distance": "not a primary outcome in this paper"
+  },
+  "required_diagnostics": [
+    "edge contribution conservation",
+    "component and response coverage",
+    "normalization collisions and self-loop exclusions",
+    "node support by independent trials and participants",
+    "degree versus local clustering; k<2 and C=1 provenance",
+    "same-node metrics unchanged between full graph and its largest component for degree and local clustering"
+  ],
+  "self_inclusion": {
+    "working_reference": "includes participants own contributions",
+    "sensitivity_specification": "subtract all contributions of one participant, recompute reference membership, remap original responses; never delete a shared node just because the held-out person used it",
+    "unmapped_exclusive_words": "missing_with_coverage_report_not_zero",
+    "leave_one_out_is_independence_solution": false,
+    "final_uncertainty_method": "pending_R07_with_literature_basis"
+  },
+  "language_comparison": {
+    "raw_absolute_comparison_automatically_valid": false,
+    "within_language_standardization_implies_absolute_language_gap": false,
+    "default_if_scale_unresolved": "report language-specific age patterns; do not claim direct interaction from different p-values",
+    "final_scale_and_contrasts": "pending_R07"
+  },
+  "implementation_stage": "formal pipeline and known-answer validation at R08/R11; no study graph calculated at R03"
+}
