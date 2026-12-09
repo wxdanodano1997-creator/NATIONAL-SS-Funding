@@ -1,18 +1,24 @@
 """译词判定的编码一致性（完成规划第 1.2 项）。
 
-复判者填好 `译词复判/译词复判编码表.xlsx` 后运行：python3 15_编码一致性.py
+复判者填好编码表后运行：python3 15_编码一致性.py 返回的编码表.xlsx
+（不给路径时读 `译词复判/发给编码员/02_译词判定编码表.xlsx`）
 与首判（资源/译词复判_首判答案.csv）比较，报告一致率与 Cohen's kappa；
 复判填"?"的行不计入 kappa，单独列出。输出：结果/核查_译词编码一致性.csv、结果/核查_译词编码分歧.csv
 """
+import sys
 from pathlib import Path
 import pandas as pd
 
 HERE = Path(__file__).resolve().parent
-sheet = pd.read_excel(HERE.parent / '译词复判' / '译词复判编码表.xlsx')
+src = Path(sys.argv[1]) if len(sys.argv) > 1 else HERE.parent / '译词复判' / '发给编码员' / '02_译词判定编码表.xlsx'
+sheet = pd.read_excel(src)
 key = pd.read_csv(HERE / '资源' / '译词复判_首判答案.csv')
 col = [c for c in sheet.columns if str(c).startswith('判定')][0]
 m = sheet.merge(key, on='编号')
-m['复判'] = m[col].astype(str).str.strip()
+m['复判'] = m[col].fillna('').astype(str).str.strip()
+blank = m[m['复判'].isin(['nan', ''])]
+if len(blank):
+    print(f'注意：有 {len(blank)} 行未填（编号 {blank["编号"].tolist()[:20]}…），按存疑处理')
 unsure = m[~m['复判'].isin(['0', '1', '0.0', '1.0'])]
 ok = m[m['复判'].isin(['0', '1', '0.0', '1.0'])].copy()
 ok['复判'] = ok['复判'].astype(float).astype(int)
