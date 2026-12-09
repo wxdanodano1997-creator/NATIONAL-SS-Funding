@@ -62,6 +62,19 @@ bg = pd.read_csv(HERE.parent / '教师篇数据' / '01_被试信息.csv')
 bg = bg[bg['纳入分析'] == '是']
 for grp, x in bg.groupby('组别'):
     exp += [(f'表2·{grp}·年龄M', f"{x['年龄'].mean():.2f}"), (f'表2·{grp}·年龄SD', f"{x['年龄'].std():.2f}")]
+ap = pd.read_csv(R / '附录_逐词指标.csv')
+for _, r in ap.iterrows():
+    exp += [(f'逐词·{r["刺激词_英"]}·词汇同组', f(r['词汇同组值_四组平均'])),
+            (f'逐词·{r["刺激词_英"]}·词汇指标', f(r['词汇指标_四组平均']))]
+for cls, x in ap.groupby('词性'):
+    exp.append((f'逐词·{cls}·不大于0个数', str(int((x['词汇指标_四组平均'] <= 0).sum()))))
+ex = pd.read_csv(R / '描述_典型对应示例.csv')
+for _, r in ex.iterrows():
+    exp += [(f'表5·{r["刺激词_英"]}·{r["组别"]}·{r["汉语反应"]}', f(r['汉语比例'], 2)),
+            (f'表5·{r["刺激词_英"]}·{r["组别"]}·{r["英语反应"]}', f(r['英语比例'], 2))]
+# 文献中的数字（出处见 文献/论断证据表.csv），不由本研究计算
+LIT = {'0.80': 'Verhaeghen 2003 摘要'}
+exp += [(f'文献·{v}', k) for k, v in LIT.items()]
 ok, miss = [], []
 for lab, s in exp:
     (ok if s in md else miss).append((lab, s))
