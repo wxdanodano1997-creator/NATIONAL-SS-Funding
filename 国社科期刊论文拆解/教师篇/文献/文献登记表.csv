@@ -1,0 +1,30 @@
+﻿编号,文献,用途,核实层级,原文位置,来源,状态
+T01,"Ameel, Storms, Malt & Sloman (2005). JML 53(1), 60–80",整合观：双语者两种语言命名模式趋同,全文,摘要，p. 60,全文/Ameel2005.pdf（Lehigh 作者版）,已核
+T02,"Kroll, Michael, Tokowicz & Dufour (2002). SLR 18(2), 137–171",整合观：熟练度提高，概念中介增强,全文,p. 138 Lexical fluency 一节,全文/Kroll2002.pdf（CMU 作者版）,已核
+T03,"Hills (2026). Psychological Review 133(2), 488–506",分化观：丰富化使联想熵升高；群体熵升高可能来自汇总,全文（接受稿）,摘要第19–26行；正文第188–190行,全文/Hills2026.pdf（WRAP 接受稿）,已核
+T04,"Wulff, Hills & Mata (2022). Scientific Reports 12, 21459",年长者个体间一致性更低、表征更独特，随经验积累,全文,摘要,全文/Wulff2022.pdf（WRAP）,已核
+T05,"De Deyne, Navarro, Perfors, Brysbaert & Storms (2019). BRM 51(3), 987–1006",多反应联想常模：多个反应可测弱联想,全文（UGent 版）,摘要,全文/DeDeyne2019.pdf,已核
+T06,"van Hell & de Groot (1998). BLC 1(3), 193–211",词类预期：名词、具体词、同源词的跨语言联想更常互为译词,摘要,Cambridge 出版页摘要,出版页,已核（摘要层）
+T07,"Fitzpatrick & Thwaites (2020). Language Teaching 53(3), 237–274",跨语言联想综述；Kolers 1963、van Hell & de Groot 1998、Fitzpatrick & Izura 2011 的转述；一语启动只在低水平者中显著,全文,PDF 第29–30页（内部页码，正式页码待核）,全龄篇 R02 L03_全文提取.txt,已核
+T08,"Fitzpatrick & Izura (2011). SSLA 33(3), 373–398",二语联想经一语中介,摘要；综述转述,Cambridge 出版页摘要；T07 PDF 第30页,出版页；卡迪夫仓储 403,已核（摘要层，OpenAlex 摘要：一语译词启动显著，提示一语中介，联系修正层级模型讨论）；全文待下载
+T09,"Burke & Peters (1986). Psychology and Aging 1(4), 283–292",语义稳定观,全文,—,项目文件夹 PDF,已核
+T10,"Dubossarsky, De Deyne & Hills (2017). Dev Psych 53(8), 1560–1570",年龄的非线性变化,相关章节,全龄篇 R02 L02,全龄篇 R02,已核
+T11,"Jeong & Hills (2024). Cognitive Science 48(11), e70008",汇总网络与个人层面的区别,相关章节,全龄篇 R02 L01,全龄篇 R02,已核
+T12,"Zhang & Wang (2026). Cognitive Science 50(4), e70205",同一数据；任务间隔约半年,全文,§2.1、§2.3,项目文件夹 PDF,已核；背景信息与原始文件不符，见核查文件
+T13,"Joulin et al. (2018). EMNLP 2018, 2979–2984",对齐词向量,原文,—,此前核对,已核
+T14,"Bojanowski et al. (2017). TACL 5, 135–146",fastText,题录（OpenAlex）,—,OpenAlex,题录已核
+T15,"Pavlenko & Jarvis (2002). Applied Linguistics 23(2), 190–214",二语对一语的影响（双向迁移）,摘要,OUP 出版页摘要,出版页,已核（摘要层）
+T16,"Huang & Liu (2026). Lingua 343, 104267",同一数据,题录与出版页摘要,—,OpenAlex；全龄篇 B06,题录已核；全文待下载
+T17,黄旭、张萍 (2025). 外国语言文学 (6): 3–15,同一数据,全文,—,项目文件夹 PDF,已核
+T18,张萍 (2010). 外语教学与研究 42(1): 9–16,刺激词来源,题录,—,Zhang & Wang 2026 参考文献；网络检索,题录已核；全文待下载
+T19,董燕萍、桂诗春 (2002). 关于双语心理词库的表征结构. 外国语 (4): 23–29,国内双语心理词库表征研究；本刊同主题,英文摘要（OpenAlex）,—,OpenAlex W2365979245,中文题录待知网核；全文待下载
+T20,龚嵘 (2010). 双语表征的动态观（英文题 Alternative Views of Bilingual Representations: From Stationary to Dynamic Models）. 外国语,本刊同主题：双语表征由静态到动态,英文摘要（OpenAlex）,—,OpenAlex W2376627005,中文题名、期号、页码待知网核
+T21,刘绍龙 (2013). 双语词库及其在翻译中的转换（英文题 A Cognitive-psychological Study of Bilingual Lexicon and Its Switch in Translation）. 外国语,本刊同主题（相关度一般）,英文摘要（OpenAlex）,—,OpenAlex W2385180324,中文题名、期号、页码待知网核
+T22,"Kolers (1963). JVLVB 2(4), 291–300",经典先例：具体词跨语言联想互为译词更多,题录（OpenAlex）；综述转述,T07,—,"原文待下载；在此之前只能引作""Fitzpatrick & Thwaites 2020 转述"""
+T23,"Kroll & Stewart (1994). JML 33(2), 149–174",修正层级模型,题录（OpenAlex）,—,—,全文待下载
+T24,"de Groot (1992). JEP:LMC 18(5), 1001–1018",分布式特征模型,摘要（OpenAlex）,—,—,已核（摘要层）：频率、可表象性、同源词影响翻译；全文待下载
+T25,"Ameel, Malt, Storms & Van Assche (2009). JML 60(2), 270–290",语义趋同：双语者两种语言的类别原型趋同、边界简化,题录；会议版全文,会议版：摘要；p. 57 总讨论（趋同结论能否推广到抽象词和动词尚待检验）,期刊版出版社 403；会议版 全文/Ameel2008CogSci.pdf（eScholarship）,期刊版全文待下载；在此之前引会议版 T29
+T26,"Thompson, Roberts & Lupyan (2020). NHB 4(10), 1029–1038",跨语言语义对齐（语义指标的方法依据）,摘要（PubMed 32778801，经 Europe PMC）,摘要,卡迪夫仓储 403,已核（摘要层）：结构性强的领域（数、量、亲属）对齐最好；自然类、常见动作、人造物对齐差；地理近、历史相关、文化相似的语言对齐更好
+T27,"Verhaeghen (2003). Psychology and Aging 18(2), 332–339",年长者词汇量更大,摘要（PubMed 12825780）,摘要,PubMed 片段,已核（摘要层）：年长者词汇分数高 0.80 SD；产出测验 0.68 SD
+T28,Gentner (1982); Gentner & Boroditsky (2001),词类差异：名词意义跨语言更稳定,未取得,—,实验室页面 404,待下载；在此之前讨论中的这一推理写成本研究的解释
+T29,"Ameel, Storms, Malt & Van Assche (2008). Proceedings of the Annual Meeting of the Cognitive Science Society 30, 53–58",语义趋同（会议版）：双语者两种语言的类别原型相关更高，类别边界更简单,全文,摘要；p. 57 总讨论,全文/Ameel2008CogSci.pdf（eScholarship）,已核

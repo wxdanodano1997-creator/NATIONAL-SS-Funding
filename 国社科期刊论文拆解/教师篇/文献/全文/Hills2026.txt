@@ -1,0 +1,5928 @@
+Manuscript version: Author’s Accepted Manuscript
+The version presented in WRAP is the author’s accepted manuscript and may differ from the
+published version or Version of Record.
+Persistent WRAP URL:
+http://wrap.warwick.ac.uk/190131
+How to cite:
+Please refer to published version for the most recent bibliographic citation information.
+If a published version is known of, the repository item page linked to above, will contain
+details on accessing it.
+Copyright and reuse:
+The Warwick Research Archive Portal (WRAP) makes this work by researchers of the
+University of Warwick available open access under the following conditions.
+Copyright © and all moral rights to the version of the paper presented here belong to the
+individual author(s) and/or other copyright owners. To the extent reasonable and
+practicable the material made available in WRAP has been checked for eligibility before
+being made available.
+Copies of full items can be used for personal research or study, educational, or not-for-profit
+purposes without prior permission or charge. Provided that the authors, title and full
+bibliographic details are credited, a hyperlink and/or URL is given for the original metadata
+page and the content is not changed in any way.
+Publisher’s statement:
+Please refer to the repository item page, publisher’s statement section, for further
+information.
+For more information, please contact the WRAP Team at: wrap@warwick.ac.uk.
+
+warwick.ac.uk/lib-publications
+
+Running head: COGNITIVE NETWORK ENRICHMENT
+
+1
+
+1
+
+Cognitive network enrichment not degradation explains the aging mental lexicon and links
+
+2
+
+fluid and crystallized intelligence
+
+3
+
+Thomas T. Hills1
+
+4
+
+1
+
+University of Warwick
+
+Author Note
+
+5
+
+6
+
+This work was supported by the Alan Turing Institute and Royal Society Wolfson
+
+7
+
+Research Merit Award WM160074. The R code to reproduce the environments, the
+
+8
+
+learning of cognitive representations, the behavior, and all analyses and figures in the
+
+9
+
+manuscript and Supplementary Material are available at
+
+10
+
+https://github.com/thomasthills/enrichment. The concept for this manuscript was initially
+
+11
+
+proposed as a network example in Hills (2025) textbook. This research was not
+
+12
+
+preregistered. Thanks to members of the Warwick Psychology Department and Warwick
+
+13
+
+Business School for helpful comments.
+
+14
+
+15
+
+Correspondence concerning this article should be addressed to Thomas T. Hills,
+Gibbet Hill Road, Coventry, CV4 7AL, UK. E-mail: t.t.hills@warwick.ac.uk
+
+COGNITIVE NETWORK ENRICHMENT
+
+2
+
+Abstract
+
+16
+
+17
+
+Cognition is a complex system of interacting components. Late-life cognitive decline is
+
+18
+
+often explained as a degradation of the interconnectivity among these components.
+
+19
+
+Evidence from the aging mental lexicon corroborates this interpretation as older adults
+
+20
+
+produce higher entropy responses in free association tasks, appear to have sparser free
+
+21
+
+association networks, and judge objects to be less similar to one another than younger
+
+22
+
+adults. Here, I demonstrate that all of these effects are produced by a model of cognitive
+
+23
+
+network enrichment, which treats aging as an extension of lifelong learning. By increasing
+
+24
+
+interconnectivity, learning increases competition for activation among potential targets,
+
+25
+
+increasing entropy and reducing targeted activation. The impact of network enrichment is
+
+26
+
+demonstrated using a general prediction error model (Rescorla-Wagner) which learns and
+
+27
+
+enriches a cognitive network representation following lifelong experience with a network of
+
+28
+
+associations in the environment. Sampling from the learned representation to produce
+
+29
+
+behavior reproduces the above effects. A qualitative model comparison shows that various
+
+30
+
+models of degradation fail to capture the above results for entropy and similarity. Both
+
+31
+
+enriched and degraded representations can produce sparsening free association networks,
+
+32
+
+depending on the specific methodological details of data collection. This underscores the
+
+33
+
+general problem of inferring representation from behavior without considering process.
+
+34
+
+Further, extending cognitive network enrichment more broadly provides a lifelong
+
+35
+
+developmental pathway for over-attention to irrelevant stimuli and cognitive
+
+36
+
+slowing—increasing interference, taxing resource limitations, and reducing targeted
+
+37
+
+activation—offering a common cause for rising crystallized intelligence and declining fluid
+
+38
+
+intelligence.
+
+39
+
+40
+
+Keywords: cognitive aging; Rescorla Wagner; network science; free associations; fluid
+intelligence; crystallized intelligence
+
+COGNITIVE NETWORK ENRICHMENT
+
+3
+
+41
+
+Cognitive network enrichment not degradation explains the aging mental lexicon and links
+
+42
+
+fluid and crystallized intelligence
+
+43
+
+Cognitive aging is characterized by two distinct and well-documented patterns. As
+
+44
+
+individuals age, measures of working memory, processing speed, and long-term memory
+
+45
+
+show performance decrements from approximately age 20, while at the same time,
+
+46
+
+measures of vocabulary and other kinds of general knowledge continue to increase
+
+47
+
+(Brysbaert, Stevens, Mandera, & Keuleers, 2016; D. M. Burke & Shafto, 2004; Hartshorne
+
+48
+
+& Germine, 2015; Keuleers, Stevens, Mandera, & Brysbaert, 2015; Park & Reuter-Lorenz,
+
+49
+
+2009; Salthouse, 2004, 2019; Shelton, Elliott, Matthews, Hill, & Gouvier, 2010; Troyer,
+
+50
+
+Moscovitch, & Winocur, 1997; Verhaeghen, 2003). Though much debate surrounds the
+
+51
+
+general classification of these abilities, their divergence corresponds to a classic division of
+
+52
+
+intelligence between the ability to solve novel problems in a fast and accurate way, called
+
+53
+
+fluid intelligence, and the quantity of one’s prior knowledge, called crystallized intelligence
+
+54
+
+(Cattell, 1987; Horn, 1989). This division also characteristically distinguishes the old from
+
+55
+
+the young.
+
+56
+
+Longitudinal studies find that healthy declines in fluid intelligence are predominantly
+
+57
+
+correlated with rising crystallized intelligence (Tucker-Drob et al., 2022). Might this
+
+58
+
+divergence share a common cause? As described below, many researchers have postulated
+
+59
+
+such a relationship and the weight of the evidence is growing. However, a general model
+
+60
+
+demonstrating this relationship as a consequence of life-experience remains to be formally
+
+61
+
+proposed. The model of cognitive network enrichment that I propose integrates
+
+62
+
+well-established mechanisms of learning and memory across a lifetime of experience. This
+
+63
+
+integration involves modeling the environment, memory encoding as a result of experience
+
+64
+
+with that environment, and the behavior that arises from that encoding. The results of this
+
+65
+
+developmental process demonstrate a clear interaction: enriching one’s cognitive
+
+66
+
+representation increases competition between associates during retrieval and produces a
+
+COGNITIVE NETWORK ENRICHMENT
+
+67
+
+68
+
+4
+
+relative decline in activation between any two concepts chosen at random.
+These results are robust to a wide variety of environments and learning processes. To
+
+69
+
+prepare the reader, the model I propose is not a model of working memory—models
+
+70
+
+demonstrating the influence of interference and competition in working memory already
+
+71
+
+exist (e.g., Oberauer, Farrell, Jarrold, & Lewandowsky, 2016; Oberauer & Lin, 2024) and
+
+72
+
+older adults suffer more interference from prior knowledge (e.g., Amer, Wynn, & Hasher,
+
+73
+
+2022). Rather, cognitive network enrichment demonstrates how an enriched cognitive
+
+74
+
+representation enhances competition for access to working memory and dilutes retrieval
+
+75
+
+whenever prior knowledge comes into play. These results offer an enrichment-based
+
+76
+
+explanation for aging effects commonly associated with memory degradation, which, as I
+
+77
+
+show below, degradation does not produce. Before demonstrating how these effects arise, I
+
+78
+
+first highlight the primary theoretical accounts of aging this work addresses and then
+
+79
+
+describe the key behavioral effects I hope to explain.
+
+80
+
+81
+
+Degradation or enrichment
+
+Cognitive aging is a rich process with evidence supporting a wide range of
+
+82
+
+phenomenology and theoretical explanations (Grady, Springer, Hongwanishkul, McIntosh,
+
+83
+
+& Winocur, 2006; Koen & Rugg, 2019; Mata, Schooler, & Rieskamp, 2007; Reuter-Lorenz
+
+84
+
+& Cappell, 2008; Spreng & Turner, 2021; Troyer et al., 1997). Much of this work is
+
+85
+
+interpreted as supporting either degradation or enrichment.
+
+86
+
+One prominent degradation-based explanation is the common cause theory of
+
+87
+
+age-related cognitive decline, which argues that biological aging in the brain is the source
+
+88
+
+of processing speed deficits (Baltes & Lindenberger, 1997; Deary et al., 2009). The
+
+89
+
+supposition is that aging is a general process of degradation, in which factors like oxidative
+
+90
+
+stress and telomere shortening damage the physiological architecture underpinning
+
+91
+
+cognitive performance. Salthouse (1992) describes some potential mechanisms as follows:
+
+COGNITIVE NETWORK ENRICHMENT
+
+5
+
+92
+
+“a slower speed of transmission along single (e.g., loss of myelination) or multiple (e.g., loss
+
+93
+
+of functional cells dictating circuitous linkages) pathways, or. . . delayed propagation at
+
+94
+
+the connections between neural units (e.g., impairment in functioning of neurotransmitters,
+
+95
+
+reduced synchronization of activation patterns)” (p. 116). Consistent with this, percent
+
+96
+
+volume of grey and white-matter declines in late life (Ge et al., 2002; Giorgio et al., 2010;
+
+97
+
+Resnick, Pham, Kraut, Zonderman, & Davatzikos, 2003) as does cortical thickness
+
+98
+
+(Lemaitre et al., 2012), even if cell death is not characteristic of healthy aging (S. N. Burke
+
+99
+
+& Barnes, 2006).
+
+100
+
+Evidence of apparent degradation extends to studies of brain-wide integration. For
+
+101
+
+example, measures of the neural connectome—–the wiring diagram of the brain—–indicate
+
+102
+
+declining local community structure and a reduction in functional segregation (Cao et al.,
+
+103
+
+2014; Damoiseaux, 2017; Ferreira et al., 2016; Riedel, Heuvel, & Markett, 2022). This
+
+104
+
+dedifferentiation is marked by “reduced within-network and increased between-network
+
+105
+
+functional connectivity” (Deery, Di Paolo, Moran, Egan, & Jamadar, 2023). Evidence that
+
+106
+
+this dedifferentiation is caused by degradation is however mixed. Across studies, brain
+
+107
+
+atrophy frequently explains limited variance in functional desegregation and the two are
+
+108
+
+often statistically uncorrelated (Ferreira et al., 2016; Geerligs, Renken, Saliasi, Maurits, &
+
+109
+
+Lorist, 2015). The limited nature of this relationship between degradation and decline is
+
+110
+
+found elsewhere as well, even in more direct studies. Posthumous evidence of Alzheimer’s
+
+111
+
+and other neurodegenerative and cerebrovascular diseases account for around 40% of
+
+112
+
+declines in fluid intelligence (e.g., the Mini-Mental State Examination), leaving substantial
+
+113
+
+variance unexplained even in unhealthy individuals (Boyle et al., 2021).
+
+114
+
+An alternative explanation for age-related cognitive decline proposes a causal
+
+115
+
+interdependence between crystallized and fluid intelligence. More specifically, learning is
+
+116
+
+proposed to increase crystallized intelligence but impair fluid intelligence. Buchler and
+
+117
+
+Reder (2007) showed using simulations that if one assumes that the number of relations
+
+118
+
+between concepts increases as a result of learning over the lifespan this would directly lead
+
+COGNITIVE NETWORK ENRICHMENT
+
+6
+
+119
+
+to more diffuse activation between those concepts. As knowledge increases, activation is
+
+120
+
+more broadly distributed. Similarly, Ramscar, Hendrix, Shaoul, Milin, and Baayen (2014)
+
+121
+
+demonstrated how prior learning explains age-related declines in paired-associate learning.
+
+122
+
+They based their work on Desrosiers and Ivison (1986), which found that older adults
+
+123
+
+perform most poorly on word pairs that are least consistent with prior experience. The
+
+124
+
+difficulty of learning unrelated word pairs is entirely predictable from the co-occurrence
+
+125
+
+frequency of those pairs in prior experience (see also Ramscar, Hendrix, Love, & Baayen,
+
+126
+
+2013). Training a Rescorla-Wagner model on typical patterns of word co-occurrences leads
+
+127
+
+unrelated word pairs to become negatively associated over time, impairing their future
+
+128
+
+learning. This negative association, formally called conditioned inhibition, is a predictable
+
+129
+
+but often understated property of Pavlovian conditioning (Rescorla, 1988).
+
+130
+
+Still more recent work has argued for a much broader influence of age-related mental
+
+131
+
+“clutter,” which may arise from representational changes across the lifespan as well as
+
+132
+
+changes in cognitive control at the time of encoding or retrieval (Amer et al., 2022; Weeks,
+
+133
+
+Grady, Hasher, & Buchsbaum, 2020). According to this account, over-attending to a
+
+134
+
+diversity of stimuli alongside an inability to filter out past experience can lead older adults
+
+135
+
+to attend to too much information (e.g., Lustig, May, & Hasher, 2001). Too much
+
+136
+
+information creates processing difficulties, further exacerbated when that information is
+
+137
+
+irrelevant.
+
+138
+
+One source of this informational clutter is life experience. Li and Siew (2022) found
+
+139
+
+that older individuals spent more time processing words that had changed their meaning
+
+140
+
+during their lifetime, a delay not found in younger individuals who were too young to have
+
+141
+
+experienced the change. Similarly, Hoffman (2019) used a verbal comprehension test
+
+142
+
+involving synonym identification and found that the performance of older adults was most
+
+143
+
+poor when the questions contained relatively strong semantic distractors, a relationship not
+
+144
+
+found for younger individuals. Numerous studies like these show that prior knowledge
+
+145
+
+influences older adults more strongly than younger adults (see Spreng & Turner, 2019), and
+
+COGNITIVE NETWORK ENRICHMENT
+
+7
+
+146
+
+this may be because there is more of it. Though one could argue that some of these results
+
+147
+
+are due to putative age-related deficits in cognitive control, the work from Li and Siew
+
+148
+
+(2022) does not support that argument—older adults are similar to younger adults on
+
+149
+
+words that have not changed over their lifetime.
+
+150
+
+The different accounts described above can be broadly categorized as focusing on
+
+151
+
+degradation or enrichment, and the evidence for both is compelling. To what extent we
+
+152
+
+subscribe to one explanation over another should largely depend on the plausibility of their
+
+153
+
+mechanisms and the sufficiency of what they explain. To my knowledge, degradation
+
+154
+
+accounts have not provided formal computational mechanisms for how degradation might
+
+155
+
+lead to the observed age-related changes in healthy individuals. Presumably such
+
+156
+
+mechanisms could be developed and would offer useful predictions. For example,
+
+157
+
+Borge-Holthoefer, Moreno, and Arenas (2011) developed a model of degradation for
+
+158
+
+hyper-priming in Alzheimer’s patients, but similar models for healthy aging are still needed
+
+159
+
+(see also Stella, 2020). A key challenge for degradation models is that they would need to
+
+160
+
+explain how degradation alters fluid intelligence but not crystallized intelligence. I offer two
+
+161
+
+such models that degrade associations between concepts without altering the persistence of
+
+162
+
+those concepts. Neither of them capture the behavioral effects I describe below.
+
+163
+
+On the other hand, existing enrichment models have either assumed more
+
+164
+
+connectivity (e.g., Buchler & Reder, 2007) or evaluated how differential experience to word
+
+165
+
+pairs impairs future learning (e.g., Ramscar et al., 2014). As noted by Wulff, De Deyne,
+
+166
+
+Jones, and Mata (2019), what is lacking is a full model of representational development and
+
+167
+
+behavior across the adult lifespan. The cognitive network enrichment account I propose
+
+168
+
+here is one such model based solely on extending the natural learning process. It represents
+
+169
+
+a computational prediction for what we should expect if late-life were a continuation of
+
+170
+
+early life. In addition, this enrichment account also helps identify what remains to be
+
+171
+
+explained by degradation and provides a platform for testing degradation’s impacts.
+
+COGNITIVE NETWORK ENRICHMENT
+
+172
+
+8
+
+To evaluate these models, I focus on two empirical observations made over the last
+
+173
+
+decade. These tap into different aspects fundamental to cognitive retrieval: entropy in free
+
+174
+
+associations and judgments of similarity. These address how the mind accesses knowledge
+
+175
+
+in divergent and convergent ways and offer tasks for directly evaluating how structure and
+
+176
+
+process influence behavior. In explaining how enrichment alone alters the mental lexicon
+
+177
+
+and gives rise to the empirical results associated with the above phenomena, we can see
+
+178
+
+how lifelong experience influences divergent and convergent features of cognitive
+
+179
+
+processing, two fundamental components of fluid intelligence.
+
+180
+
+181
+
+The aging mental lexicon: rising entropy and falling similarity
+The fate of the enrichment and degradation accounts rests entirely on their ability to
+
+182
+
+accurately describe age-related change in the structure of cognitive representations.
+
+183
+
+Because we do not have direct access to these representations, we must infer them from
+
+184
+
+behavior. Numerous studies have attempted to do this. Dubossarsky, De Deyne, and Hills
+
+185
+
+(2017) examined data from approximately 8000 people, ranging in age from roughly 10 to
+
+186
+
+70, who provided three free associates to each of 420 cue words. Data were aggregated
+
+187
+
+within age-groups to evaluate changes in associations across the lifespan. From
+
+188
+
+approximately age 30, the entropy of associations increased—associates become less
+
+189
+
+predictable with increasing age. Though this rising entropy could be a consequence of
+
+190
+
+aggregation across a more diverse older population, Jeong and Hills (2024) showed that
+
+191
+
+this was a property of individuals. Older individuals produce successive associates in
+
+192
+
+response to a single cue that are less similar to one another than do younger individuals.
+
+193
+
+Dubossarsky et al. (2017) also produced networks among the 420 cue words, with
+
+194
+
+weighted edges connecting cues more strongly when they produced more similar
+
+195
+
+associations. Older networks were found to be more sparsely connected. They had a lower
+
+196
+
+average degree (number of associations per word) higher average shortest path length
+
+197
+
+(greater path distance between associates), and lower average clustering coefficient (the
+
+COGNITIVE NETWORK ENRICHMENT
+
+198
+
+proportion of a concept’s neighbors that are themselves connected). Both Zortea,
+
+199
+
+Menegola, Villavicencio, and Salles (2014) and Wulff, De Deyne, Aeschbach, and Mata
+
+200
+
+(2022) identified similar patterns of declining connectivity with varying numbers of
+
+201
+
+participants and cues. Jeong and Hills (2024) further corroborated these results for three
+
+202
+
+different languages (English, Dutch, and Spanish).
+
+203
+
+9
+
+These changes in the aging lexicon are also consistent with the way older and younger
+
+204
+
+adults search memory. Using a semantic fluency task (e.g., “name all the animals you
+
+205
+
+can”), Wulff, Hills, and Mata (2022) constructed lexical networks by connecting animal
+
+206
+
+names that appeared nearby one another in the fluency lists of older and younger adults.
+
+207
+
+Older adults’ lexical networks were less well-connected, similar to the patterns for free
+
+208
+
+associations described above. This poor connectivity was also observed by fitting a memory
+
+209
+
+search model to semantic fluency data from younger and older adults. The model found
+
+210
+
+that, compared with younger adults, older adults produced strings of animal names that
+
+211
+
+were less well predicted by semantic similarity between names (Hills, Mata, Wilke, &
+
+212
+
+Samanez-Larkin, 2013). Finally, Cosgrove, Kenett, Beaty, and Diaz (2021) used percolation
+
+213
+
+analysis to investigate the resilience of networks built from semantic fluency data from
+
+214
+
+older and younger individuals. By artificially removing connections between words, they
+
+215
+
+found that older adult networks were less resilient to decay than younger adult networks.
+
+216
+
+Similarity judgments show a similar divergence: Older adults tend to rate things as
+
+217
+
+less similar to one another than younger adults. Wulff, Hills, et al. (2022) demonstrated
+
+218
+
+this by asking younger and older adults to judge the similarity of 63 common animals,
+
+219
+
+making approximately 2000 paired comparisons over a period of several weeks using a
+
+220
+
+tablet participants took to their homes. Using a similar task, Cosgrove, Beaty, Diaz, and
+
+221
+
+Kenett (2023) found a corresponding decline in similarity judgments with age. They also
+
+222
+
+found that older individual networks produced from similarity judgments were less well
+
+223
+
+connected, with lower clustering coefficients and lower efficiency (a measure of inverse path
+
+224
+
+length). Foreshadowing the results of cognitive network enrichment, Cosgrove et al. (2023)
+
+COGNITIVE NETWORK ENRICHMENT
+
+225
+
+also found that larger vocabularies were associated with lower clustering coefficients and
+
+226
+
+global efficiency, suggesting that cognitive enrichment may play a role in poorer
+
+227
+
+connectivity.
+
+10
+
+228
+
+In sum, with age adults become less predictable in free associations tasks (higher
+
+229
+
+entropy), produce judgments of lower similarity in pairwise comparisons, and appear to
+
+230
+
+have a sparsening free association network (lower degree, lower clustering coefficient, and
+
+231
+
+higher average shortest path length). These results are intuitively consistent with a
+
+232
+
+cognitive representation that suffers from degradation. One can easily imagine that a
+
+233
+
+sparseness in output reflects a sparseness in the underlying representation, which is caused
+
+234
+
+by degradation in the underlying biological architecture. However, as I show below, this
+
+235
+
+intuition is wrong. It is wrong because it conflates the outputs of a retrieval process with
+
+236
+
+the structure of the underlying representation. When we separate the behavior from the
+
+237
+
+representation and the processes that give rise to them we find that extending standard
+
+238
+
+learning and retrieval models across the lifespan predicts all of the above effects.
+
+239
+
+240
+
+Cognitive Network Enrichment
+
+Cognitive network enrichment takes its inspiration from complex systems, in which
+
+241
+
+behavior is the emergent outcome of self-organizing and distributed processes acting across
+
+242
+
+interconnected components (Simon, 1977; Strogatz, 2001). In cognitive science, as in other
+
+243
+
+complex systems, this is often manifested in how network structure shapes processing and
+
+244
+
+subsequent behavior (Baronchelli, Ferrer-i-Cancho, Pastor-Satorras, Chater, &
+
+245
+
+Christiansen, 2013; Hills, 2025; Siew, Wulff, Beckage, & Kenett, 2019). The networks
+
+246
+
+commonly used to characterize the mental lexicon are themselves constructed from
+
+247
+
+behavioral outputs (e.g., free associations tasks). They are therefore underpinned by both
+
+248
+
+structure and process. As a consequence, to understand how the mental lexicon ages, it is
+
+249
+
+essential to carefully consider the processes by which the lexicon is formed and accessed.
+
+COGNITIVE NETWORK ENRICHMENT
+
+11
+
+250
+
+The cognitive network enrichment account envisions lifelong behavior as the ongoing
+
+251
+
+outcome of learning from the environment to develop a cognitive representation, and then
+
+252
+
+applying processes to that representation to generate behavior. This enrichment account
+
+253
+
+does not assume that the representation is a perfect copy of the environment, nor that
+
+254
+
+behavior is a perfect copy of the representation. Each requires processes to transform one
+
+255
+
+into the other. This approach follows calls from cognitive research community to model not
+
+256
+
+only the representation but the processes that access that representation to generate
+
+257
+
+behavior (Castro & Siew, 2020; Estes, 1975; Hills & Kenett, 2022; Johns, Jamieson, &
+
+258
+
+Jones, 2023; Jones, Hills, & Todd, 2015)
+
+259
+
+260
+
+261
+
+262
+
+263
+
+264
+
+Formally, the cognitive network enrichment account involves modeling three separate
+components:
+1. Environment: The environment presents the set of all possible associations that could
+be learned.
+2. Representation: The representation is the outcome of learning associations from the
+environment, with learning continuing to enrich the representation across the lifespan.
+
+265
+
+3. Behavior: Behavior is guided by retrieving information from the cognitive
+
+266
+
+representation appropriate to the environmental context. This generates
+
+267
+
+free-associations, memory search, similarity judgments, and so on.
+
+268
+
+To make this relationship clear, these stages are presented in Figure 1 and each are
+
+269
+
+explained in detail below. Though there is nothing controversial about this framing, it is
+
+270
+
+visualized here because, as Hills and Kenett (2022) and Jones et al. (2015) have noted, it is
+
+271
+
+easy to conflate the behavior with the representation or the representation with the
+
+272
+
+environment. The failure to separate these components limits our intuition for
+
+273
+
+understanding cognition as an outcome of both representation and process. Free
+
+274
+
+associations should not be confused with a copy of the underlying representation.
+
+275
+
+Similarity judgments should not be confused with indicating the distance between objects
+
+COGNITIVE NETWORK ENRICHMENT
+
+12
+
+276
+
+in memory. In both cases, they are the output of applying a process to a representation.
+
+277
+
+Even when the processes remain unchanged, changes in the structure can influence the
+
+278
+
+output in misleading ways, and vice versa (Hills, 2025; Hills & Kenett, 2024). To provide a
+
+279
+
+simple analogy: That needles are harder to find in bigger haystacks does not mean that
+
+280
+
+there are fewer needles. Nor does it mean that we are less capable of searching for them.
+Environment
+
+Representation
+
+Behavior
+
+Figure 1 . The cognitive network enrichment account models the process of translating experience with the environment into behavior. Arrows represent processes that translate one domain
+into another. Learning (e.g., Rescorla-Wagner) translates experience with the environment into a
+cognitive representation. Additional cognitive processes (e.g., spreading activation) translate the
+representation into behavior.
+
+281
+
+Environment
+
+282
+
+The environment is represented as a network of concepts (e.g., nodes) connected by
+
+283
+
+weighted edges (links). Edges represent associations that can be learned and their weight
+
+284
+
+indicates the intensity of the association. This follows the basic idea that things in the
+
+285
+
+world are related to one another to varying degrees and in experiencing the world we learn
+
+286
+
+those relationships. This applies to language, such as co-locations of words, but it applies
+
+287
+
+equally well to any set of entities in the world about which things can be learned. I refer to
+
+288
+
+these things as concepts to reflect their generality.
+
+289
+
+The enrichment account is not dependent on any particular environment structure.
+
+290
+
+To demonstrate this, I present four different network types: Erdös-Renyi random graphs,
+
+291
+
+scale-free networks, small-world networks, and scale-free small-world networks.
+
+292
+
+Erdös-Renyi random graphs are a well-understood and useful benchmark, with edges
+
+293
+
+placed between nodes selected uniformly and at random (Erdös & Rényi, 1959). Scale-free
+
+294
+
+networks reflect the long-tailed rich-get-richer phenomenology common to many real-world
+
+COGNITIVE NETWORK ENRICHMENT
+
+13
+
+295
+
+structures such as scientific collaboration networks, the world wide web, and semantic
+
+296
+
+networks (Goh, Kahng, & Kim, 2001; Johns & Jones, 2010; Kello et al., 2010; Steyvers &
+
+297
+
+Tenenbaum, 2005). Small-world networks reflect local clustering combined with short path
+
+298
+
+lengths, which are also common features of semantic networks (Cancho & Solé, 2001; De
+
+299
+
+Deyne & Storms, 2008; De Deyne, Verheyen, Perfors, & Navarro, 2015; Kovács, Bóta,
+
+300
+
+Hajdu, & Krész, 2021; Steyvers & Tenenbaum, 2005).
+
+301
+
+The standard versions of the above network types are often unweighted. To reflect
+
+302
+
+the differential learnability of associations, I develop a rank-based framework which
+
+303
+
+produces weighted random networks based on each of the above network types. This
+
+304
+
+method is a variation of a fitness-based network model that starts with all nodes present
+
+305
+
+and adds edges over time by choosing nodes according to a specific probability distribution
+
+306
+
+(Hills, 2025; Menczer, Fortunato, & Davis, 2020). Each concept is assigned a rank, r, from
+
+307
+
+1 to the number of concepts, n. Concepts are randomly assigned to M communities. A
+
+308
+
+concept, i, is sampled with probability Pi ∝ ri−γ . A node’s probability of selection is
+
+309
+
+analogous to the frequency with which the concept is encountered. Then a second concept
+
+310
+
+is chosen with probability Pj ∝ rj−γ pc δci ,cj + (1 − pc )(1 − δci ,cj ) , where δci ,cj is the
+
+311
+
+Kronecker delta function equal to 1 when both nodes are in the same community, ci = cj ,
+
+312
+
+and otherwise 0. Preference for connecting to nodes in the same community is denoted by
+
+313
+
+pc > 0.5. After each sampling, 1 is added to the edge weight between i and j. I explain
+
+314
+
+each component further below.
+
+h
+
+315
+
+i
+
+When M = 1 all nodes are in the same community and sampling reduces to Pi ∝ ri−γ
+
+316
+
+for both nodes. When M = 1 and γ = 0 the resulting network is a weighted Erdös-Renyi
+
+317
+
+random graph, in which all node pairs have an equal chance of increasing their edge weight.
+
+318
+
+When the community size M is greater than 1, this adapts the approach for developing
+
+319
+
+multi-community networks described by Girvan and Newman (2002): Edges within
+
+320
+
+communities are more likely than edges between communities, with probability pc and
+
+321
+
+1 − pc , respectively. When M > 1 and γ = 0, the network is a weighted approximation of
+
+COGNITIVE NETWORK ENRICHMENT
+
+322
+
+the community formation model provided by Girvan and Newman (2002). As γ grows
+
+323
+
+larger than 0 this approaches a scale-free distribution and increases the probability of
+
+324
+
+selection of nodes of smaller r. Scale-free distributions are variable in practice and
+
+325
+
+variously defined (Broido & Clauset, 2019). In the present formulation, γ is set to 1 to
+
+326
+
+prevent the over-production of isolates with high r.
+
+327
+
+14
+
+Our goal here is not to replicate the exact nature of experience, which can differ
+
+328
+
+dramatically even among young children (Hart & Risley, 1995), but to demonstrate that
+
+329
+
+the effects of enrichment produce predictable outcomes on behavior across a broad range of
+
+330
+
+environments. To demonstrate that, the Supplementary Material shows that the
+
+331
+
+qualitative pattern of results presented here is not altered by substantially increasing or
+
+332
+
+decreasing the number of concepts or associations sampled to construct the environment.
+
+333
+
+For the purposes of computational tractability and to demonstrate learning towards
+
+334
+
+network saturation, the environments each have 500 concepts. From these concepts, 2000
+
+335
+
+pairs of concepts are sampled with replacement to form the weighted relationships between
+
+336
+
+them, with the weight corresponding to the number of times the pair is chosen across the
+
+337
+
+2000 samples. The relationships in the environmental network are therefore represented by
+
+338
+
+weighted and undirected edges.
+
+339
+
+Figure 2 provides an example of the four environmental network types and for each
+
+340
+
+network the distribution of its node strengths (the sum of each node’s edge weights) and
+
+341
+
+degree. This further corroborates the power-law nature of the scale-free networks for both
+
+342
+
+degree and strength. It also shows that small-world networks share similar strength
+
+343
+
+distributions with their corresponding non-small-world counterparts.
+
+344
+
+Representation
+
+345
+
+346
+
+Cognitive representations are built by sampling from and then learning about
+relationships in the environment. For learning, I use the prediction error framework set out
+
+COGNITIVE NETWORK ENRICHMENT
+
+Environment structure
+
+500
+
+Small−world
+
+50
+
+ER random
+Scale−free
+Small−world
+Scale−free small−world
+
+1
+
+5
+
+Strength
+
+ER Random Graph
+
+15
+
+1
+
+2
+
+5
+
+10 20
+
+50
+
+200 500
+
+50
+
+200 500
+
+Scale−free small−world
+
+10
+1
+
+2
+
+5
+
+Degree
+
+50
+
+Scale−free
+
+200
+
+Rank
+
+1
+
+2
+
+5
+
+10 20
+
+Rank
+
+Figure 2 . The structure of the environment from which learning takes place. Four weighted network
+types are shown: An Erdös-Renyi random graph (γ = 0 and M = 1), a small-world network (γ = 0,
+M = 5, and pc = .96), a scale-free network (γ = 1 and M = 1), and a scale-free small-world (γ = 1,
+M = 5, and pc = .96). Each network has 500 concepts (nodes) and the weighted edges between
+them are the result of repeatedly sampling 2000 pairs of nodes and adding 1 to the edge weight
+between the pairs each time as described in the main text.
+
+COGNITIVE NETWORK ENRICHMENT
+
+16
+
+347
+
+in the Rescorla-Wagner model (Rescorla & Wagner, 1972). The choice of the
+
+348
+
+Rescorla-Wagner model follows the substantial evidence for learning as a process of
+
+349
+
+minimizing prediction error, which is a fundamental assumption among models of
+
+350
+
+reinforcement learning (Dayan & Abbott, 2005; Hoppe, Hendriks, Ramscar, & Rij, 2022;
+
+351
+
+McClelland & Rumelhart, 1981; Sutton & Barto, 2018). The Rescorla-Wagner model
+
+352
+
+captures this phenomenology—including associative learning, blocking, inhibition, and
+
+353
+
+extinction—and it is a model on which many subsequent models have been based (e.g.,
+
+354
+
+Sutton & Barto, 1981). Though it is not without limitations (Miller, Barnet, & Grahame,
+
+355
+
+1995; Yau & McNally, 2023), these limitations are largely irrelevant here and the
+
+356
+
+Supplementary Material shows that removing one point of controversy (the context cue)
+
+357
+
+does not alter the results. I therefore use the model to capture the generic prediction-error
+
+358
+
+process inherent in the Rescorla-Wagner design and in recognition of its predictive utility
+
+359
+
+(Roesch, Esber, Li, Daw, & Schoenbaum, 2012; Soto, Vogel, Uribe-Bahamonde, & Perez,
+
+360
+
+2023; Trimmer, McNamara, Houston, & Marshall, 2012).
+
+361
+
+Formally, the Rescorla-Wagner model minimizes the prediction error between the
+
+362
+
+values of an observed outcome, j, and a cue predictive of that outcome, i. The value of the
+
+363
+
+outcome is λj and the value for that outcome as predicted by the cue is Vi→j . The
+
+364
+
+prediction error is the difference between them, (λj − Vi→j ), and it is minimized following
+
+365
+
+each learning event according to the following rule:
+
+∆Vi→j = αi βj (λj − Vi→j )
+
+366
+
+The parameter αi corresponds to cue salience (some cues are easier to learn about
+
+367
+
+than others) and βj to the learning rate for outcomes (some outcomes are easier to learn
+
+368
+
+about than others). Both α and β values are confined to values between 0 and 1. After
+
+369
+
+learning at time t, the updated cue value is
+
+COGNITIVE NETWORK ENRICHMENT
+
+17
+
+Vi→j,t+1 = Vi→j,t + ∆Vi→j,t
+
+370
+
+Thus, with repeated experience, Vi→j will approach the observed value λj .
+
+371
+
+The cognitive representation is formed by applying the Rescorla-Wagner model to the
+
+372
+
+environment in the following way. Each learning event randomly samples a relationship
+
+373
+
+(i.e., edge) from the environment in proportion to its weight (the number of times it was
+
+374
+
+sampled during the environment’s construction). Of the two concepts associated with the
+
+375
+
+relationship, one is always assigned as the cue and the other as the outcome. The
+
+376
+
+representation is then updated according to the Rescorla-Wagner model, and the learned
+
+377
+
+association is taken to represent an undirected weight of association. The Supplementary
+
+378
+
+Material shows that directed networks produce the same qualitative patterns as shown
+
+379
+
+below.
+We let all outcomes be equivalent and associated with α = 1 and λ = 1. To
+
+380
+
+381
+
+demonstrate that the qualitative results are not dependent on the precise learning values, β
+
+382
+
+is varied from .01 to .1 here, and over its entire range in the Supplementary Material,
+
+383
+
+consistently reproducing the pattern described here. Since α and β are a product and not
+
+384
+
+assigned to individual concepts, changing β is equivalent to changing the product of the
+
+385
+
+two.
+
+386
+
+To simulate development, learning occurs over 1000 learning trials. This is split into
+
+387
+
+4 epochs with 250 learning trials each, allowing us to track the developmental pattern
+
+388
+
+across successive ages. The precise number of learning trials per epoch is unrelated to the
+
+389
+
+qualitative pattern of results (see Supplementary Materials). For the analyses that follow,
+
+390
+
+negative edges are removed as they have no intuitive interpretation for entropy, similarity,
+
+391
+
+or free associations. Additional discussion of negative edges and their irrelevance
+
+392
+
+(demonstrated by removing the context cue which creates them) can be found in the
+
+393
+
+Supplementary Material.
+
+COGNITIVE NETWORK ENRICHMENT
+
+18
+
+394
+
+Figure 3 provides an example of learning representations over the four epochs for a
+
+395
+
+scale-free small-world environment with β = .01. This moves from sparse connectivity on
+
+396
+
+the left, to highly interconnected “hairballs” on the right, a pattern common to all
+
+397
+
+environments. Table 1 quantifies the statistical properties for each of the four
+
+398
+
+environments, showing the mean values for 1000 simulations and their resulting cognitive
+
+399
+
+representations after learning across the simulated lifespan. More learning leads to
+
+400
+
+increasing interconnectivity in the representation. The total number of nodes with
+
+401
+
+associations increases, corresponding to a rising functional vocabulary. The total number of
+
+402
+
+associations increases, as measured by the total number of edges and mean degree. The
+
+403
+
+strength of associations increases, as measured by the sum of a concept’s weighted edges
+
+404
+
+with other concepts. The average shortest path length falls, meaning that random concepts
+
+405
+
+share shorter pathways through the network. And the clustering coefficient increases,
+
+406
+
+meaning that the neighbors of concepts tend to become more connected among themselves.
+
+407
+
+Finally, the modularity—a measure of the discriminability of groups within the
+
+408
+
+networks—falls with age, but is highest for the small-world networks, consistent with their
+
+409
+
+community structure. These statistical patterns provide objective measures of cognitive
+
+410
+
+network enrichment.
+
+411
+
+Behavior
+
+412
+
+The first two observations associated with cognitive aging we aim to explain are a
+
+413
+
+rising entropy of associations and a reduction in pairwise similarity judgments. Each of
+
+414
+
+these is recovered from the learned cognitive representation as described below. In all
+
+415
+
+cases, behavioral measures are applied within the large subnetwork of interconnected and
+
+416
+
+mutually reachable concepts (i.e., the giant component) making up the majority of words
+
+417
+
+in adult semantic networks and on which prior work has focused (De Deyne, Navarro,
+
+418
+
+Perfors, Brysbaert, & Storms, 2019; e.g., Steyvers & Tenenbaum, 2005).
+
+COGNITIVE NETWORK ENRICHMENT
+
+t = 250
+
+19
+
+t = 500
+
+t = 750
+
+t = 1000
+
+Figure 3 . Example of the growing cognitive representation resulting from experience with the
+scale-free small-world environment shown in Figure 2. Learning uses the Rescorla-Wagner model
+with β = 0.01. Cognitive representation growth from other environments looks visually similar.
+Statistics for these environments are provided in Table 1. Training occurs in 250 event epochs,
+with edges from the environment sampled in proportion to their weight. Nodes represent individual
+concepts and edges represent learned associations.
+
+419
+
+Rising entropy. Following past work (Dubossarsky et al., 2017; Fradkin & Eldar,
+
+420
+
+2022; Stella, 2020), I use information entropy to quantify the surprisingness of associative
+
+421
+
+responses given the cue. If a cue has only one or a few strongly weighted associations, any
+
+422
+
+given associate will be less surprising than if it has many equally weighted associations.
+
+423
+
+Because each concept is connected to other concepts in the representation by a set of
+
+424
+
+weighted edges, we can compute the entropy for every cue in the network representation as
+
+425
+
+follows:
+
+H=−
+
+k
+X
+
+pi log(pi )
+
+i=1
+
+426
+
+Here, pi is the proportion of the weight wi along edge i with respect to all k edges for
+
+COGNITIVE NETWORK ENRICHMENT
+
+427
+
+20
+
+that cue. That is, pi = Pwiw . The entropy reported below is the mean entropy across all
+k
+
+k
+
+428
+
+concepts which are shared across all epochs. This would be the entropy that would be
+
+429
+
+recorded if one or more individuals produced many associations for each cue, with each
+
+430
+
+association produced in proportion to its edge weight.
+
+431
+
+Falling similarity. To simulate similarity judgments, we create a measure of
+
+432
+
+co-activation between pairs of cues using spreading activation. Spreading activation and its
+
+433
+
+close cousin random walks are a commonly used process for evaluating co-activation on
+
+434
+
+cognitive representations (Collins & Loftus, 1975; McClelland & Rumelhart, 1981; Siew,
+
+435
+
+2019; Vitevitch & Mullin, 2021). It also has a rich history in the evaluation of similarity
+
+436
+
+(Goldstone, 1994; Kumar, 2021; Larkey & Markman, 2005; Rotaru, Vigliocco, & Frank,
+
+437
+
+2018) including predicting human similarity judgments (De Deyne, Navarro, Perfors, &
+
+438
+
+Storms, 2016). To model this, we allow spreading activation to leave one node in the pair
+
+439
+
+and measure activation at the other node, Aj→k . This allows us to measure the extent to
+
+440
+
+which one word co-activates the other. Doing this for both cues, we take similarity as the
+
+441
+
+summed co-activation.
+
+S = Aj→k + Ak→j
+
+442
+
+We measure this similarity for a random selection of 20 concept pairs in the
+
+443
+
+representation. This only uses concepts learned during the first epoch of learning, ensuring
+
+444
+
+that all concepts are included in the vocabulary for each epoch. Simulations use the
+
+445
+
+spreadr function from Siew (2019). This simulates 100 units of activation released from
+
+446
+
+the cue concept, j, and divides its activation along each associative edge in proportion to
+
+447
+
+their weights at each time step. The maximum activation at the target concept over 10
+
+448
+
+time steps is recorded as Aj→k . Then the cue and target are swapped and the simulation is
+
+449
+
+repeated to capture Ak→j . The retention, suppress, and decay parameters in spreadr are
+
+450
+
+all set to 0, which means all activation remains in the network and is diffused from each
+
+COGNITIVE NETWORK ENRICHMENT
+
+21
+
+451
+
+node in entirety at each time point. As the parameter values for retention, suppress, and
+
+452
+
+decay increase, spreading activation is dampened, but the results remain qualitatively
+
+453
+
+similar up to the point when the effects are sufficiently dampened that no cross-activation
+
+454
+
+occurs.
+Results for entropy and similarity. The results of the above computations are
+
+455
+
+456
+
+shown in Figure 4, with 100 simulations of the environment, learning, and behavior for
+
+457
+
+each set of parameter values. These are shown alongside the data from Dubossarsky et al.
+
+458
+
+(2017) and Wulff et al. (2019). The results consistently show that entropy rises and
+
+459
+
+similarity falls with increased enrichment, following the qualitative patterns in the observed
+
+460
+
+data.
+
+461
+
+Faster learning rates have a faster rise in entropy and a faster decline in similarity,
+
+462
+
+consistent with the proposal that network enrichment drives these effects. The
+
+463
+
+correspondence between entropy and similarity suggest they are both influenced by similar
+
+464
+
+underlying structure, which is more rapidly felt when learning is faster. In addition,
+
+465
+
+scale-free networks have a higher entropy and a lower similarity than their non-scale-free
+
+466
+
+counterparts. Community structure (M > 1), on the other hand, appears to have a limited
+
+467
+
+influence on the effects of enrichment. As further demonstrated in the Supplementary
+
+468
+
+Materials, this qualitative fit to observation is robust to a wide variety of assumptions
+
+469
+
+about environment size, density, learning algorithms, and duration of learning. From this
+
+470
+
+we can conclude that the enrichment account provides a qualitatively constrained set of
+
+471
+
+outcomes.
+
+472
+
+Researchers often attempt to bolster the sufficiency of their model by quantitatively
+
+473
+
+fitting it to the data. This is possible with the enrichment account, but it requires
+
+474
+
+additional assumptions—the size and structure of the environment, learning rates and
+
+475
+
+amounts across the lifespan—which are likely to be overspecified. In these and other
+
+476
+
+situations, Roberts and Pashler (2000) persuasively argue that model fitting can be
+
+477
+
+misleading. In particular, model fitting can be misleading for three reasons: a) models can
+
+COGNITIVE NETWORK ENRICHMENT
+
+22
+
+Dubossarsky et al., 2017
+3.8
+
+Enrichment
+β
+
+3.7
+3.5
+
+Environment structure
+ER random
+Scale−free
+Small−world
+Scale−free small−world
+
+3.4
+
+0.5
+
+3.6
+
+Entropy
+
+1.0
+
+Entropy
+
+1.5
+
+.01
+.10
+
+2
+
+3
+
+4
+
+30
+
+40
+
+50
+
+60
+
+Epoch
+
+Age group
+
+Enrichment
+
+Wulff et al., 2022
+
+70
+
+0.15
+0.10
+
+Similarity rating
+
+10
+0
+
+0.00
+
+0.05
+
+5
+
+Similarity
+
+15
+
+0.20
+
+0.25
+
+1
+
+1
+
+2
+
+3
+
+Epoch
+
+4
+
+Young
+
+Old
+
+Age group
+
+Figure 4 . The outcome of the representational enrichment model for entropy and similarity measures compared against the Dubossarsky et al., 2017 and Wulff et al., 2022 data. Results represent
+100 simulations of each environment type, and entropy and similarity computed from the learned
+cognitive representations with β equal to .01 or .10. Entropy is based on the distribution of edge
+weights. Similarity is based on the similarity equation for cross-activation via spreading activation.
+Using the free association data described in Table 1 of Dubossarsky et al. (2017) for ages 30 and
+above, entropy is computed as described for the enrichment model. The Wulff et al. (2022) data is
+based on 2268 similarity ratings for each of 36 old and 36 young individuals. Data are means and
+standard error after averaging first within participants and then over participants in an age group.
+
+COGNITIVE NETWORK ENRICHMENT
+
+23
+
+478
+
+be unconstrained, b) theory assumptions may be inconsistent with prior theory and
+
+479
+
+evidence, and c) other models with different assumptions could fit the data equally well.
+
+480
+
+The cognitive network enrichment account safely handles the first two challenges: a) over a
+
+481
+
+range of parameter values, it always predicts the qualitative pattern in the data—it cannot
+
+482
+
+fit any pattern—and b) it is based on applying established theories of learning and memory
+
+483
+
+across the lifespan. What about alternative models? Could degradation explain the
+
+484
+
+observed effects?
+
+485
+
+486
+
+Degradation
+All other things being equal, older adults follow the general pattern found across the
+
+487
+
+lifespan, they tend to remember things for which they have more experience (e.g., D. M.
+
+488
+
+Burke & MacKay, 1997). This has a straightforward mapping onto degradation: Degrade
+
+489
+
+associations by removing the weakest relationships in the cognitive representation first
+
+490
+
+(e.g., Borge-Holthoefer et al., 2011). I implement this by ranking all edges in order of
+
+491
+
+weight from weakest to strongest, and then removing all edges in the bottom 20%, 40%,
+
+492
+
+60% and 80%. I also simulate random edge removal. Though this does not have a known
+
+493
+
+correspondence to memory loss, it provides a useful counterpoint. This removes
+
+494
+
+associations without reference to their frequency of past experience. This is simulated by
+
+495
+
+sampling 20%, 40%, 60% and 80% of the edges at random and then removing them.
+
+496
+
+Because degradation requires prior learning, I start with the fully learned network
+
+497
+
+that is the end state of learning in Figure 4. That is, starting with the epoch 4
+
+498
+
+representation I remove various proportions of edges as a proxy for degradation and
+
+499
+
+compare these alongside an additional epoch of enrichment. This produces a qualitative
+
+500
+
+model competition in the fifth epoch, one in which we can directly compare enrichment
+
+501
+
+alongside various kinds and intensities of degradation. The simulation is repeated 100
+
+502
+
+times for each environment type, starting with 500 concepts and 2000 associations. There
+
+503
+
+are 250 learning events per epoch, using β = 0.1. Values for similarity and entropy are
+
+COGNITIVE NETWORK ENRICHMENT
+
+504
+
+505
+
+computed as above.
+As Figure 5 shows, degradation is inconsistent with enrichment and it is inconsistent
+
+506
+
+with the observed data. Both weakest first and random edge removal produce falling
+
+507
+
+entropy and rising similarity. These effects become more severe as degradation increases.
+
+508
+
+Degradation, as formally described here, is not sufficient, nor is it necessary.
+
+509
+
+510
+
+24
+
+Free association networks across the lifespan
+
+Does enrichment explain the sparsening of free association networks found by
+
+511
+
+Dubossarsky et al. (2017), Jeong and Hills (2024), and Zortea et al. (2014), which was also
+
+512
+
+shadowed in the memory search networks of Wulff, Hills, et al. (2022)? In all cases, age
+
+513
+
+was marked by decreasing network degree, increasing average shortest path length, and
+
+514
+
+decreasing clustering coefficient. Paradoxically, this is the opposite pattern to that
+
+515
+
+observed for the enriched representations shown in Table 1: more learning leads
+
+516
+
+representations to rise in degree, fall in average shortest path length, and rise in clustering
+
+517
+
+coefficient. Does retrieval from these cognitive representations reproduce the observed
+
+518
+
+pattern for free associations? I test this here by simulating free association retrieval from
+
+519
+
+the enriched representations and then building networks from those free associations
+
+520
+
+following the procedure used in Dubossarsky et al. (2017).
+
+521
+
+For each cognitive representation, we simulate 5 participants who retrieve three
+
+522
+
+associates from each of 30 randomly chosen cues. The cues are sampled from the subset of
+
+523
+
+concepts that have at least three associates in each epoch. The three associates are
+
+524
+
+sampled without replacement for each participant and each associate is sampled in
+
+525
+
+proportion to the positive associative strength with its cue encoded in the cognitive
+
+526
+
+representation. This produces a cue-by-associate matrix, with each cell indicating the
+
+527
+
+number of times each associate was produced in response to each cue.
+
+528
+
+To control for varying numbers of associates produced across the lifespan,
+
+COGNITIVE NETWORK ENRICHMENT
+
+25
+
+1.6
+
+1.0
+
+0.4
+0.6
+0.8
+
+Similarity
+
+0.2
+
+0.8
+
+1.2
+
+1.4
+
+0.2
+0.4
+0.6
+0.8
+
+0.8
+0.6
+0.4
+0.2
+
+0.6
+0.4
+0.2
+
+0.8
+
+0.6
+
+Entropy
+
+Enrichment
+Degradation (rising)
+Degradation (random)
+
+2.0
+
+ER random
+
+1
+
+2
+
+3
+
+4
+
+1
+
+5
+
+2
+
+3
+
+2.6
+
+0.2
+0.4
+
+0.8
+
+0.8
+
+2.2
+
+0.6
+
+Similarity
+
+0.6
+
+0.8
+
+2
+
+3
+
+4
+
+1
+
+5
+
+2
+
+Epoch
+
+0.8
+
+0.6
+
+0.6
+
+0.4
+0.2
+
+0.4
+0.2
+
+3
+
+4
+
+2
+
+3
+
+4
+
+2.0
+1
+
+5
+
+2
+
+Epoch
+
+3
+
+4
+
+1.4
+
+0.6
+0.8
+
+2.5
+
+0.8
+0.8
+0.6
+
+1.0
+
+3
+
+4
+
+5
+
+0.6
+0.4
+0.2
+
+0.4
+0.2
+
+1.5
+
+0.8
+
+Epoch
+
+5
+
+Enrichment
+Degradation (rising)
+Degradation (random)
+
+2.0
+
+0.2
+0.4
+
+Similarity
+
+1.8
+
+0.2
+0.4
+0.6
+
+2
+
+0.6
+0.4
+0.2
+
+Epoch
+
+Scale−free small−world
+
+1
+
+0.8
+
+0.8
+0.6
+0.4
+0.2
+
+1.0
+
+0.6
+
+1.0
+
+0.4
+0.6
+0.8
+
+Enrichment
+Degradation (rising)
+Degradation (random)
+
+1.5
+
+0.2
+
+Similarity
+
+1.4
+
+0.2
+0.4
+0.6
+0.8
+
+1
+
+5
+
+Epoch
+
+Small−world
+
+Entropy
+
+5
+
+Enrichment
+Degradation (rising)
+Degradation (random)
+
+0.2
+0.4
+
+1.8
+
+Scale−free
+
+1
+
+Entropy
+
+4
+
+Epoch
+
+1.4
+
+Entropy
+
+1.2 1.4 1.6 1.8 2.0
+
+Epoch
+
+1
+
+2
+
+3
+
+4
+
+5
+
+Epoch
+
+Figure 5 . Comparisons of enrichment alongside various kinds and intensities of degradation. Degradation is created either through a ’rising’ threshold (weakest first) or ’random’ edge removal starting
+from Epoch 4. The proportion of degradation is indicated alongside each point.
+
+COGNITIVE NETWORK ENRICHMENT
+
+26
+
+529
+
+Dubossarsky et al. (2017) converted the cue by association network into networks of
+
+530
+
+equivalent size by producing a cue-by-cue network. Weighted edges in the cue-by-cue
+
+531
+
+network were computed as the count of associates from one cue to the associates of the
+
+532
+
+other cue, as follows,
+
+wi,j =
+
+wi,a
+a∈P Na − 1
+X
+
+533
+
+with wi,j being the weighted directed edge from cue i to cue j, P is the set of shared
+
+534
+
+associates, wi,a is the number of times cue i produced associate a in P , and Na is the
+
+535
+
+number of cue words that produced a. Thus, if two cues each produce one common
+
+536
+
+associate that is not produced by other cues, then wi,j = wj,i = 1. After transforming the
+
+537
+
+cue-by-associate network into the cue-by-cue network, Dubossarsky et al. (2017) removed
+
+538
+
+edges with a weight lower than 1. As the networks are smaller here, no threshold is used in
+
+539
+
+the first instance, but I vary this and other parameters below.
+
+540
+
+From these networks, degree, average shortest path length, and clustering coefficient
+
+541
+
+are computed. Dubossarsky et al. (2017) computed degree following Opsahl, Agneessens,
+
+543
+
+and Skvoretz (2010) as a combination of degree, k, and strength, w (the sum of the
+√
+√
+weights), using k = ki × wi . Average shortest path length was computed by
+
+544
+
+transforming weights into distances by dividing by the average weight of the network, again
+
+545
+
+following Opsahl et al. (2010). Clustering coefficient was computed for weighted networks
+
+546
+
+following the method described in Barrat, Barthelemy, Pastor-Satorras, and Vespignani
+
+547
+
+(2004). This entire process is repeated for each environment type 100 times, with learning
+
+548
+
+and then free associate retrieval as described above.
+
+542
+
+549
+
+The results, shown in Figure 6, follow the empirically observed pattern, with more
+
+550
+
+learning leading to declining degree, rising average shortest path length, and falling
+
+551
+
+clustering coefficient. This is true across all four network types, suggesting this effect is not
+
+552
+
+a property of the environment. A clear take-home message is that the apparent sparsening
+
+COGNITIVE NETWORK ENRICHMENT
+
+553
+
+of the free association network can, counter-intuitively, be driven by enrichment of the
+
+554
+
+cognitive representation.
+
+27
+
+555
+
+However, there is more to be learned here. The method for collecting data from
+
+556
+
+participants and constructing networks is diverse and results can be sensitive to these
+
+557
+
+details. All previous work uses varying numbers of participants, cues, and thresholds for
+
+558
+
+including edges in the network, with some diversity of results (Dubossarsky et al., 2017;
+
+559
+
+Jeong & Hills, 2024; Wulff, De Deyne, et al., 2022; Zortea et al., 2014). This is to be
+
+560
+
+expected. If older adults produce higher entropy responses, older participants will generate
+
+561
+
+less overlap per response, and this will produce weaker associations in the free association
+
+562
+
+network. Application of a threshold—a common practice with free association data—also
+
+563
+
+removes weak edges and makes older adults’ networks look more sparse. Keeping data
+
+564
+
+collection parameters similar for older and younger adults, such as participant numbers,
+
+565
+
+cues, or associations, is effectively a hidden threshold because higher entropy responses will
+
+566
+
+require more data to capture overlap in the distribution.
+
+567
+
+With more participants, older adults begin to overlap across a broader set of
+
+568
+
+associations, and cue degree increases. Indeed, networks with higher degree, lower average
+
+569
+
+shortest path length, and higher clustering coefficients arise as more participants report
+
+570
+
+more associates for more cues. This is shown in the parameter exploration in Figure 7,
+
+571
+
+which provides an example using the scale-free small-world environment. This is a
+
+572
+
+representative sample of the more complete exploration, which also includes degradation,
+
+573
+
+shown in the Supplementary Material. What these explorations show is that for all
+
+574
+
+environment types, there is always a parameter range for which enrichment (and
+
+575
+
+degradation) captures the empirical evidence for sparsening of free association networks
+
+576
+
+with age.
+
+577
+
+578
+
+The versatility of the models in capturing various patterns of free association data
+should be unsettling. Given that we already know degradation does not reproduce the
+
+28
+
+4
+
+1
+
+2
+
+3
+
+4
+
+1
+
+2
+
+3
+
+2
+1
+4
+
+1
+
+Epoch
+
+2
+
+3
+
+Clustering Coefficient
+
+1.8
+
+ASPL
+
+1.4
+1.0
+
+Epoch
+
+4
+
+1
+
+2
+
+3
+
+Epoch
+
+0.5
+0.8
+0.7
+0.6
+
+4
+
+0.7
+0.5
+
+2
+
+3
+
+4
+
+Epoch
+
+28
+24
+
+Degree
+
+20
+
+3
+
+1
+
+Epoch
+
+16
+
+2
+
+3
+
+0.3
+
+4
+
+Scale−free small−world
+
+1
+
+2
+
+0.1
+
+Clustering Coefficient
+
+4
+3
+
+APSL
+
+5
+
+6
+
+16
+
+Degree
+
+12
+
+3
+
+1
+
+Epoch
+
+8
+6
+4
+
+2
+
+4
+
+0.5
+
+4
+
+Epoch
+
+Small−world
+
+1
+
+3
+
+4
+
+0.7
+
+3
+
+Epoch
+
+2
+
+0.4
+
+Clustering Coefficient
+
+1.8
+1.0
+
+1.2
+
+1.4
+
+ASPL
+
+1.6
+
+28
+24
+
+Degree
+
+20
+16
+
+2
+
+1
+
+Epoch
+
+Scale−free
+
+1
+
+0.3
+
+4
+
+Epoch
+
+0.6
+
+3
+
+Epoch
+
+0.5
+
+2
+
+0.4
+
+1
+
+0.1
+
+5
+4
+1
+
+2
+
+3
+
+ASPL
+
+10
+5
+
+Degree
+
+15
+
+6
+
+Clustering Coefficient
+
+ER random graph
+
+0.7
+
+COGNITIVE NETWORK ENRICHMENT
+
+1
+
+2
+
+3
+
+4
+
+Epoch
+
+Figure 6 . Free association networks as a consequence of enrichment, showing the degree, average
+shortest path length (ASPL), and clustering coefficient with increasing age. Simulations were
+repeated 100 times for each environment type, with four training epochs of 250 learning events
+each (β = .1). Representations were then each sampled from by 5 simulated participants who each
+retrieved 3 associates for each of 30 cues with probability proportional to the associative strengths
+in the learned representation. Free association network construction and measures are as described
+in the text. Error bars indicate one standard deviation.
+
+COGNITIVE NETWORK ENRICHMENT
+
+50
+40
+
++0.00
+
+Cues
+30
+
++0.000
+
+−0.37
+
+20
+
+−0.079
+
+−0.73
+
+10
+
+−0.159
+
+1
+
+0
+
+0.2
+
+−3.7
+
+30
+50
+Participants
+
++0.00
+
+−0.23
+
+30
+50
+Participants
+
+−0.137
+
+5 10
+
+30
+50
+Participants
+
++0.21
+
+50
+
++0.045
+
++0.11
+
+40
+
++0.023
+
++0.00
+
+Cues
+30
+
++0.000
+
+−0.14
+
+20
+
+−0.066
+
+−0.28
+
+10
+
+Clustering Coef: Threshold = 0
+
+50
+
+−8.5
+
+−0.069
+
+40
+
+20
+
+−4.2
+
++0.000
+
+Cues
+30
+
+Cues
+30
+
++0.0
+
++0.023
+
+20
+
+40
+
++3.6
+
++0.045
+
+10
+
+50
+
++7.1
+
+1
+
+1
+
+−0.11
+
+ASPL: Threshold = 0
+
+10
+
+Degree: Threshold = 0
+
+0.5
+0.8
+Threshold
+
+Clustering Coef: Cues = 20
+
++0.21
+
+5 10
+
+0.2
+
+0.8
+
+1
+
+−1.9
+
+0
+
+0
+
+0.2
+
++0.0
+
+30
+50
+Participants
+
+0
+
++0.41
+
+0.8
+
+0.8
+Threshold
+0.4 0.6
+
++1.6
+
+5 10
+
+1
+
+ASPL: Cues = 20
++3.1
+
+5 10
+
+0.5
+0.8
+Threshold
+
+Threshold
+0.4 0.6
+
+1
+
+Degree: Cues= 20
+
+0.2
+
+Threshold
+0.4 0.6
+
+0.5
+0.8
+Threshold
+
++0.010
+
+0.2
+
+0.2
+
++0.21
+
+0
+
+0
+
+50
+
+−8.5
+
+40
+
+−4.2
+
++0.020
+
+Cues
+30
+
+Cues
+30
+
++0.0
+
++0.41
+
+20
+
+40
+
++0.4
+
+Clustering Coef: Participants = 5
+
+10
+
+50
+
++0.8
+
+20
+
+ASPL: Participants = 5
+
+10
+
+Degree: Participants = 5
+
+29
+
+−0.131
+
+5 10
+
+30
+50
+Participants
+
+5 10
+
+30
+50
+Participants
+
+Figure 7 . Parameter exploration varying number of participants, cues, and threshold for the effects
+of enrichment on free association network structure. Simulations were repeated for 100 different
+scale-free small-world environments (γ = 1 and M = 5) with four training epochs each of 250 learning events each (β = .1). Representations were then each sampled from by the indicated number
+of participants who each retrieved 3 associates for each of the cues with probability proportional
+to the associative strengths. Cue-by-cue networks were then constructed as above. The heatmap
+indicates the difference between Epoch 4 and Epoch 1, with numbers greater than 0 indicating
+increasing values across the lifespan, shown in yellow, and declining values shown in red.
+
+COGNITIVE NETWORK ENRICHMENT
+
+30
+
+579
+
+entropy or similarity results, degradation’s success here is merely warning. That both
+
+580
+
+models can produce the same apparent sparsening further compounds the challenge of
+
+581
+
+inferring the representation from the behavior and the mistake of conflating the two.
+
+582
+
+However, there are other clues supporting enrichment in this case. Older adults
+
+583
+
+produce more unique and unrelated associations than younger adults given the same
+
+584
+
+number of cues (Dubossarsky et al., 2017; Jeong & Hills, 2024; Zortea et al., 2014). In the
+
+585
+
+limit, if older adults chose from all possible associates, a sufficient amount of data would
+
+586
+
+produce a fully connected free association network—everything would be connected to
+
+587
+
+everything. Collecting data from too few participants or across too few cues would however
+
+588
+
+produce weaker associations than for younger more predictable participants. This is
+
+589
+
+problematic as young children may also produce few associations because they know fewer
+
+590
+
+words. If fundamentally different cognitive representations can produce the same
+
+591
+
+behavioral patterns depending on methodological details, then further theory is needed to
+
+592
+
+help identify the limits of our inference and how best to overcome them.
+
+Discussion
+
+593
+
+594
+
+Cognitive science, in the words of Johnson-Laird (1980) “needs theories that both
+
+595
+
+cohere and correspond to the facts” (p. 73). The cognitive network enrichment account
+
+596
+
+does both in the sense that it relies on well-established principles of learning and cognitive
+
+597
+
+retrieval, models from environment to behavior, and produces observed cognitive effects
+
+598
+
+commonly associated with aging across the lifespan. As cognitive representations become
+
+599
+
+enriched and more densely interconnected through lifelong experience, the behaviors
+
+600
+
+resulting from them lead to rising entropy in associations and falling judgments of
+
+601
+
+similarity. An account based on degradation, on the other hand, fails to capture these
+
+602
+
+results.
+
+603
+
+The enrichment account, like any model, helps put guardrails on our ignorance. It
+
+COGNITIVE NETWORK ENRICHMENT
+
+31
+
+604
+
+does this by showing how many of the behaviors that we might have intuitively interpreted
+
+605
+
+as evidence of degradation are straightforward outcomes of learning. An enrichment of
+
+606
+
+representational associations leads to higher behavioral entropy in divergent tasks and a
+
+607
+
+greater diffusion of activation away from potential targets in convergent tasks. Indeed, we
+
+608
+
+know enrichment must be occurring in association with rising crystallized intelligence.
+
+609
+
+Thus the enrichment account is not only parsimonious, its effects should be predicted, even
+
+610
+
+if degradation is influencing them in some as yet unknown way.
+
+611
+
+In addition to the criteria of constrained predictions, coherence with prior theory, and
+
+612
+
+outperforming alternatives, the enrichment account satisfies a further requirement set out
+
+613
+
+for models by Roberts and Pashler (2000): the outcome is surprising. If degradation-based
+
+614
+
+cognitive decline is the a priori explanation for apparent sparsening of the mental lexicon,
+
+615
+
+age-related slowing, and entropy of responses, then the observation that these are all
+
+616
+
+explained by assuming people continue to learn as they always have, without invoking
+
+617
+
+degradation at all, is surprising. Degradation would reverse the effect (see also
+
+618
+
+Borge-Holthoefer et al., 2011). It is still more surprising because the representation that
+
+619
+
+gives rise to apparent sparsening is not itself sparsening.
+
+620
+
+These findings also help sharpen our intuition surrounding representation and
+
+621
+
+behavior. Though only enrichment can explain the entropy and similarity effects, both
+
+622
+
+enrichment and degradation can explain age-related change in the structure of free
+
+623
+
+association networks. The latter observation should make researchers wary of assuming
+
+624
+
+that any behavior, including free association, is a direct readout of the underlying
+
+625
+
+representation. In the case of entropy and similarity judgments, inferring representation
+
+626
+
+directly from behavior without formally taking into account the processes needed to
+
+627
+
+generate that behavior leads to process inflation: we infer an additional
+
+628
+
+process—degradation—where it is unnecessary.
+
+629
+
+Many further challenges arise from these results. While the behavioral patterns are
+
+COGNITIVE NETWORK ENRICHMENT
+
+32
+
+630
+
+one kind of data, the patterns of biological and neural change outlined in the introduction
+
+631
+
+are data as well. Any complete model of cognitive aging must take these facts into account,
+
+632
+
+bridging the gap between cognition and its biological substrate. Ideally, we want to
+
+633
+
+understand how these changes in neural architecture interact with enrichment to produce
+
+634
+
+the behavioral variation that we see. One provocative interpretation is that degradation
+
+635
+
+accounts may get the causation backwards. Which is to say, if life experience gives rise to
+
+636
+
+some of the primary markers of healthy age-related cognitive change, it may also contribute
+
+637
+
+to developmental patterns in the brain we associate with that change. Research focused on
+
+638
+
+neural enrichment may help better understand this potential pathway.
+
+639
+
+The enrichment account also invites us to consider what aspects of development are
+
+640
+
+non-stationary. Here I assumed the environment, encoding, and retrieval were all fixed
+
+641
+
+across the lifespan. But learning strategies may change in relation to age or content (Luef,
+
+642
+
+2022; Stella, Beckage, & Brede, 2017). Childhood may have special developmental features
+
+643
+
+of its own. For example, early vocabulary acquisition is driven by a variety of processes
+
+644
+
+including semantics, phonology, social pragmatics, and perceptual features (Ciaglia, Stella,
+
+645
+
+& Kennington, 2023; Fourtassi, Bian, & Frank, 2020; Siew & Vitevitch, 2020; Yu, Suanda,
+
+646
+
+& Smith, 2019). Developmental patterns that extend into young adulthood (e.g., because
+
+647
+
+of shared education) may change as individuals age further, separating early from late life
+
+648
+
+(compare Dubossarsky et al., 2017; Jeong & Hills, 2024). Investigating how these
+
+649
+
+additional factors impact lifelong development may help us better understand conceptual
+
+650
+
+development and the nuances that may make some aspects of cognition more prone to
+
+651
+
+enrichment effects than others.
+
+652
+
+Another non-stationary factor is change in the conceptual environment. Cultural
+
+653
+
+evolution that occurs during a lifetime may produce new concepts and artifacts or
+
+654
+
+redistribute associations among concepts that already exist (Hills & Adelman, 2015; Li,
+
+655
+
+Engelthaler, Siew, & Hills, 2019; Li & Siew, 2022). Similarly, familiarity with concepts may
+
+656
+
+make novel higher or lower order concepts available (Goldstone, Rogosky, Pevtzow, & Blair,
+
+COGNITIVE NETWORK ENRICHMENT
+
+33
+
+657
+
+2017; Kemp & Tenenbaum, 2008). These non-stationarities provide new opportunities for
+
+658
+
+learning that may dilute or further enrich existing conceptual relationships. Inspired by
+
+659
+
+Brysbaert et al. (2016), Hills (2025) demonstrated that a minimalist textbook exploration
+
+660
+
+of environmental growth according to Herdan-Heaps law (adding new concepts to the
+
+661
+
+environment with additional experience) could reproduce the entropy and similarity effects
+
+662
+
+described here. The present work shows that such environmental growth is not necessary,
+
+663
+
+and extends the effects of enrichment to novel environments and behaviors. However, there
+
+664
+
+are many other ways in which environments could change, including differences in where
+
+665
+
+new words arise, the effects of specialization, and the influence of changes in association
+
+666
+
+weights or environmental ranking. Taking this seriously requires a multi-disciplinary
+
+667
+
+modeling approach that treats the conceptual environment as a moving target.
+
+668
+
+Despite these challenges for future work, the fundamental mechanism of the
+
+669
+
+enrichment account has experimental support. The fan effect demonstrates that learning
+
+670
+
+many relationships with a target concept reduces the speed of accessing any one of those
+
+671
+
+relationships (Anderson & Reder, 1999). The fan effect is also amplified in older adults
+
+672
+
+(Cohen, 1990; Gerard, Zacks, Hasher, & Radvansky, 1991). This diffusion of activation is a
+
+673
+
+general and well-understood outcome of spreading activation and random walker models
+
+674
+
+(Abbott, Austerweil, & Griffiths, 2015; Siew, 2019). Activation follows pathways and the
+
+675
+
+more pathways there are the less targeted the activation. In addition, one can see the
+
+676
+
+enrichment effect in natural experiments: Ramscar, Sun, Hendrix, and Baayen (2017)
+
+677
+
+showed that individuals with more language experience (native speakers) were more
+
+678
+
+impaired in paired-associative learning in that language than age-matched individuals with
+
+679
+
+less experience (second language learners). This suggests the effect is not about age, but
+
+680
+
+enrichment.
+
+681
+
+The effects of enrichment should should also produce slowing. If we take the
+
+682
+
+substantial empirical support that human judgment and decision making are underpinned
+
+683
+
+by evidence accumulation models (Brown & Heathcote, 2008; Zhu, Sundh, Spicer, Chater,
+
+COGNITIVE NETWORK ENRICHMENT
+
+34
+
+684
+
+& Sanborn, 2024), then higher entropy predicts longer reaction times. This can be easily
+
+685
+
+demonstrated on the back of an envelope. Suppose we want to retrieve B from memory
+
+686
+
+following cueing with A. If concept A is equally connected with concepts B and C, the
+
+687
+
+negative binomial gives the expected number of samples needed to reach a threshold
+
+688
+
+number of r samples of B as E = r/p. If it takes 10 successes to reach the threshold, then
+
+689
+
+it would take 20 samples on average for B to reach the threshold. In contrast, if the
+
+690
+
+probabilities were 0.7 and 0.3, for B and C respectively, then it would take ≈ 14.3 samples,
+
+691
+
+leading to a faster response time. Thus, all other things being equal, higher entropy in the
+
+692
+
+representational structure leads to slower processing.
+
+693
+
+Enrichment will also degrade fluid intelligence in other ways. The two most
+
+694
+
+well-supported explanations for working memory constraints are based on resource
+
+695
+
+limitations and interference (Oberauer et al., 2016), effects not limited to language
+
+696
+
+(Oberauer & Lin, 2024). Interference is likely to arise because, as Amer et al. (2022) points
+
+697
+
+out, older adults suffer from retrieval of more information and less relevant information.
+
+698
+
+Because external cues gain their relevance via their encoded associations in memory
+
+699
+
+(Easdale, Le Pelley, & Beesley, 2019), greater entropy of associations will make targeting
+
+700
+
+appropriate external stimuli more challenging. This also explains the greater impact of
+
+701
+
+external clutter on processing speed in older adults (Amer et al., 2022; McCarley, Yamani,
+
+702
+
+Kramer, & Mounts, 2012). This was indirectly predicted by Hasher and Zacks (1988), who
+
+703
+
+noted that, “If there is an age-related increase in the importance of one’s personal values
+
+704
+
+and experiences along with an age-related increase in the tendency to apply these concerns
+
+705
+
+to a wider range of information, more information. . . is likely to enter working memory.”
+
+706
+
+Here, we might only add that the increase may be due to greater internal competition as a
+
+707
+
+result of enrichment of representational targets.
+
+708
+
+Enrichment may also explain the appearance of impaired inhibition in older adults:
+
+709
+
+the activation strengths associated with extraneous and potentially irrelevant information
+
+710
+
+are relatively more competitive in individuals with more enriched representations. This
+
+COGNITIVE NETWORK ENRICHMENT
+
+35
+
+711
+
+makes older individuals more susceptible to clutter driven by both internal and external
+
+712
+
+distractions. Many aging theorists explain the influence of these distractors as deficits in
+
+713
+
+inhibition (e.g., Stoltzfus, Hasher, & Zacks, 1996). This focuses on the process as the target
+
+714
+
+of age-related decline. The present work reminds us that the outcomes of this process will
+
+715
+
+be directly affected by representational structure (Hills, 2025). The control processes
+
+716
+
+associated with inhibition may be identical in older and younger adults, but older adults
+
+717
+
+may suffer under greater competition from an enrichment of prior knowledge, making
+
+718
+
+inhibition harder.
+
+719
+
+Should the results of the enrichment account generalize to tasks that are less based
+
+720
+
+on prior knowledge? Tasks such as Raven’s Advanced Progressive Matrices, trail-making
+
+721
+
+tasks, or yet other fluid intelligence tasks are often described as knowledge-free. Ramscar
+
+722
+
+et al. (2014) argues cogently that it is quite difficult to establish that a task is
+
+723
+
+language-free. The bar should be raised still higher for producing tasks that are
+
+724
+
+knowledge-free. For example, in an ostensibly knowledge-free decision task (the leapfrog
+
+725
+
+task), Blanco et al. (2016) showed that older adults relied more on prior strategies than
+
+726
+
+younger adults. This served them well when prior strategies were effective (they
+
+727
+
+outperformed younger individuals), but it served them poorly when those strategies were
+
+728
+
+misleading (younger adults performed better). To the extent that tasks can be free of prior
+
+729
+
+knowledge, the enrichment account predicts they should be less influenced by age. But
+
+730
+
+even Raven’s Matrices is influenced by rule learning (Loesche, Wiley, & Hasselhorn, 2015),
+
+731
+
+which would require an encoding independent of prior knowledge to avoid the impact of
+
+732
+
+enrichment. Evidence for that independence is unlikely. A variety of measures of long-term
+
+733
+
+memory correlate with fluid intelligence and working memory tasks (Unsworth, 2019) as do
+
+734
+
+cultural and historical factors commonly associated with the Flynn effect (Brouwers, Van
+
+735
+
+de Vijver, & Van Hemert, 2009). Finally, if we accept more than a century of research
+
+736
+
+showing that learning is itself influenced by prior knowledge then prior knowledge should
+
+737
+
+affect performance on novel tasks. These all suggest that interactions between knowledge
+
+COGNITIVE NETWORK ENRICHMENT
+
+738
+
+representations and knowledge-free tasks should be expected unless rigorously ruled out.
+
+739
+
+One false challenge to the enrichment account is that individuals with higher
+
+36
+
+740
+
+education and occupational attainment are less likely to experience late-life cognitive
+
+741
+
+decline (Clouston et al., 2020; Lövdén, Fratiglioni, Glymour, Lindenberger, & Tucker-Drob,
+
+742
+
+2020; Stern et al., 1994). This is partially a consequence of compensation accorded by skills
+
+743
+
+or strategic repertoires, what is called cognitive reserve (Scarmeas & Stern, 2003).
+
+744
+
+Additionally, there is ample evidence that differences in cognitive skills emerge early in life,
+
+745
+
+prior to education, and therefore lay the foundation for educational attainment later in life
+
+746
+
+(Deary, Whiteman, Starr, Whalley, & Fox, 2004; Lövdén et al., 2020). If differences in
+
+747
+
+processing speed at an early age influence educational attainment at a later age, then
+
+748
+
+slowing later as a consequence of education will be confounded by early processing
+
+749
+
+advantages that facilitated that education. Moreover, these early processing advantages
+
+750
+
+may not be a result of experience at all. IQ is correlated with brain volume (Pietschnig,
+
+751
+
+Gerdesmann, Zeiler, & Voracek, 2022) and is strongly heritable (Peper, Brouwer,
+
+752
+
+Boomsma, Kahn, & Hulshoff Pol, 2007). Furthermore, measures of ‘brain age’ in late life
+
+753
+
+are well-predicted by indicators present in early life (Vidal-Pineiro et al., 2021). Thus,
+
+754
+
+inferring that educational attainment makes individuals more resilient to late-life cognitive
+
+755
+
+decline assumes a causation that may be absent. The capacity for resilience may derive
+
+756
+
+from the same source as the capacity for attainment.
+
+757
+
+Finally, the network enrichment effects observed here are not limited to human
+
+758
+
+cognition but are ubiquitous across complex systems. The stability of economic markets,
+
+759
+
+food webs, IT systems, urban infrastructure, neural networks, gene regulatory networks,
+
+760
+
+and many other systems are impacted by network structure (e.g., Strogatz, 2001; Turnbull
+
+761
+
+et al., 2018). In financial networks and food webs, connectivity can dilute resource flows,
+
+762
+
+affecting stability and flexibility (May, 2013). In cultural systems, an increasing capacity to
+
+763
+
+send and receive information creates competition for attention, altering information quality
+
+764
+
+(Hills, 2019; Qiu, FM Oliveira, Sahami Shirazi, Flammini, & Menczer, 2017). Greater
+
+COGNITIVE NETWORK ENRICHMENT
+
+37
+
+765
+
+connectivity in the brain can facilitate pathology by upseting the balance between
+
+766
+
+integration and segregation (Lord, Stevner, Deco, & Kringelbach, 2017). These systems are
+
+767
+
+each unique, but they often share fundamental topological and resource constraints.
+
+768
+
+Perhaps the aging mind suffers under the same scaling laws as the streets of old Rome
+
+769
+
+(e.g., Bettencourt, 2021). One should not make too much of an analogy, but where
+
+770
+
+constraints are mirrored, phenomenology should follow.
+
+References
+
+771
+
+772
+
+Abbott, J. T., Austerweil, J. L., & Griffiths, T. L. (2015). Random walks on semantic
+
+773
+
+networks can resemble optimal foraging. Psychological Review, 122 (3), 558–569.
+
+774
+
+Amer, T., Wynn, J. S., & Hasher, L. (2022). Cluttered memory representations shape
+
+775
+
+776
+
+777
+
+778
+
+cognition in old age. Trends in Cognitive Sciences, 26 (3), 255–267.
+Anderson, J. R., & Reder, L. M. (1999). The fan effect: New results and new theories.
+Journal of Experimental Psychology: General, 128 (2), 186–197.
+Baltes, P. B., & Lindenberger, U. (1997). Emergence of a powerful connection between
+
+779
+
+sensory and cognitive functions across the adult life span: A new window to the study
+
+780
+
+of cognitive aging? Psychology and Aging, 12 (1), 12–21.
+
+781
+
+Baronchelli, A., Ferrer-i-Cancho, R., Pastor-Satorras, R., Chater, N., & Christiansen, M.
+
+782
+
+H. (2013). Networks in cognitive science. Trends in Cognitive Sciences, 17 (7), 348–360.
+
+783
+
+Barrat, A., Barthelemy, M., Pastor-Satorras, R., & Vespignani, A. (2004). The architecture
+
+784
+
+of complex weighted networks. Proceedings of the National Academy of Sciences,
+
+785
+
+101 (11), 3747–3752.
+
+786
+
+787
+
+788
+
+Bettencourt, L. M. (2021). Introduction to urban science: Evidence and theory of cities as
+complex systems.
+Blanco, N. J., Love, B. C., Ramscar, M., Otto, A. R., Smayda, K., & Maddox, W. T.
+
+789
+
+(2016). Exploratory decision-making as a function of lifelong experience, not cognitive
+
+790
+
+decline. Journal of Experimental Psychology: General, 145 (3), 284–297.
+
+COGNITIVE NETWORK ENRICHMENT
+
+791
+
+Borge-Holthoefer, J., Moreno, Y., & Arenas, A. (2011). Modeling abnormal priming in
+
+792
+
+Alzheimer’s patients with a free association network. PLoS ONE, 6 (8), e22651.
+
+793
+
+Boyle, P. A., Wang, T., Yu, L., Wilson, R. S., Dawe, R., Arfanakis, K., . . . Bennett, D. A.
+
+794
+
+(2021). To what degree is late life cognitive decline driven by age-related
+
+795
+
+neuropathologies? Brain, 144 (7), 2166–2175.
+
+796
+
+797
+
+798
+
+38
+
+Broido, A. D., & Clauset, A. (2019). Scale-free networks are rare. Nature Communications,
+10 (1), 1–10.
+Brouwers, S. A., Van de Vijver, F. J., & Van Hemert, D. A. (2009). Variation in raven’s
+
+799
+
+progressive matrices scores across time and place. Learning and Individual Differences,
+
+800
+
+19 (3), 330–338.
+
+801
+
+802
+
+803
+
+Brown, S. D., & Heathcote, A. (2008). The simplest complete model of choice response
+time: Linear ballistic accumulation. Cognitive Psychology, 57 (3), 153–178.
+Brysbaert, M., Stevens, M., Mandera, P., & Keuleers, E. (2016). How many words do we
+
+804
+
+know? Practical estimates of vocabulary size dependent on word definition, the degree
+
+805
+
+of language input and the participant’s age. Frontiers in Psychology, 7 (1116), 1–11.
+
+806
+
+807
+
+808
+
+Buchler, N. E., & Reder, L. M. (2007). Modeling age-related memory deficits: A
+two-parameter solution. Psychology and Aging, 22 (1), 104–121.
+Burke, D. M., & MacKay, D. G. (1997). Memory, language, and ageing. Philosophical
+
+809
+
+Transactions of the Royal Society of London. Series B: Biological Sciences, 352 (1363),
+
+810
+
+1845–1856.
+
+811
+
+812
+
+813
+
+814
+
+815
+
+816
+
+817
+
+Burke, D. M., & Shafto, M. A. (2004). Aging and language production. Current Directions
+in Psychological Science, 13 (1), 21–24.
+Burke, S. N., & Barnes, C. A. (2006). Neural plasticity in the ageing brain. Nature
+Reviews Neuroscience, 7 (1), 30–40.
+Cancho, R. F. I., & Solé, R. V. (2001). The small world of human language. Proceedings of
+the Royal Society of London. Series B: Biological Sciences, 268 (1482), 2261–2265.
+Cao, M., Wang, J.-H., Dai, Z.-J., Cao, X.-Y., Jiang, L.-L., Fan, F.-M., et al.others. (2014).
+
+COGNITIVE NETWORK ENRICHMENT
+
+39
+
+818
+
+Topological organization of the human brain functional connectome across the lifespan.
+
+819
+
+Developmental Cognitive Neuroscience, 7, 76–93.
+
+820
+
+Castro, N., & Siew, C. S. (2020). Contributions of modern network science to the cognitive
+
+821
+
+sciences: Revisiting research spirals of representation and process. Proceedings of the
+
+822
+
+Royal Society A, 476 (2238), 20190825.
+
+823
+
+Cattell, R. B. (1987). Intelligence: Its structure, growth and action. Elsevier.
+
+824
+
+Ciaglia, F., Stella, M., & Kennington, C. (2023). Investigating preferential acquisition and
+
+825
+
+attachment in early word learning through cognitive, visual and latent multiplex lexical
+
+826
+
+networks. Physica A: Statistical Mechanics and Its Applications, 612, 128468.
+
+827
+
+Clouston, S. A., Smith, D. M., Mukherjee, S., Zhang, Y., Hou, W., Link, B. G., &
+
+828
+
+Richards, M. (2020). Education and cognitive decline: An integrative analysis of global
+
+829
+
+longitudinal studies of cognitive aging. The Journals of Gerontology: Series B, 75 (7),
+
+830
+
+e151–e160.
+
+831
+
+832
+
+833
+
+834
+
+835
+
+Cohen, G. (1990). Recognition and retrieval of proper names: Age differences in the fan
+effect. European Journal of Cognitive Psychology, 2 (3), 193–204.
+Collins, A. M., & Loftus, E. F. (1975). A spreading-activation theory of semantic
+processing. Psychological Review, 82 (6), 407–428.
+Cosgrove, A. L., Beaty, R. E., Diaz, M. T., & Kenett, Y. N. (2023). Age differences in
+
+836
+
+semantic network structure: Acquiring knowledge shapes semantic memory. Psychology
+
+837
+
+and Aging, 38 (2), 87–102.
+
+838
+
+Cosgrove, A. L., Kenett, Y. N., Beaty, R. E., & Diaz, M. T. (2021). Quantifying flexibility
+
+839
+
+in thought: The resiliency of semantic networks differs across the lifespan. Cognition,
+
+840
+
+211, 104631.
+
+841
+
+842
+
+843
+
+844
+
+Damoiseaux, J. S. (2017). Effects of aging on functional and structural brain connectivity.
+Neuroimage, 160, 32–40.
+Dayan, P., & Abbott, L. F. (2005). Theoretical neuroscience: Computational and
+mathematical modeling of neural systems. MIT Press.
+
+COGNITIVE NETWORK ENRICHMENT
+
+40
+
+845
+
+De Deyne, S., Navarro, D. J., Perfors, A., Brysbaert, M., & Storms, G. (2019). The “Small
+
+846
+
+World of Words” English word association norms for over 12,000 cue words. Behavior
+
+847
+
+Research Methods, 51 (3), 987–1006.
+
+848
+
+De Deyne, S., Navarro, D. J., Perfors, A., & Storms, G. (2016). Structure at every scale: A
+
+849
+
+semantic network account of the similarities between unrelated concepts. Journal of
+
+850
+
+Experimental Psychology: General, 145 (9), 1228–1254.
+
+851
+
+852
+
+De Deyne, S., & Storms, G. (2008). Word associations: Network and semantic properties.
+Behavior Research Methods, 40 (1), 213–231.
+
+853
+
+De Deyne, S., Verheyen, S, Perfors, A, & Navarro, D. J. (2015). Evidence for widespread
+
+854
+
+thematic structure in the mental lexicon. Proceedings of the Annual Meeting of the
+
+855
+
+Cognitive Science Society, 37. Retrieved from
+
+856
+
+https://escholarship.org/uc/item/2q99m33t
+
+857
+
+Deary, I. J., Corley, J., Gow, A. J., Harris, S. E., Houlihan, L. M., Marioni, R. E., . . .
+
+858
+
+Starr, J. M. (2009). Age-associated cognitive decline. British Medical Bulletin, 92 (1),
+
+859
+
+135–152.
+
+860
+
+Deary, I. J., Whiteman, M. C., Starr, J. M., Whalley, L. J., & Fox, H. C. (2004). The
+
+861
+
+impact of childhood intelligence on later life: Following up the scottish mental surveys
+
+862
+
+of 1932 and 1947. Journal of Personality and Social Psychology, 86 (1), 130–147.
+
+863
+
+Deery, H. A., Di Paolo, R., Moran, C., Egan, G. F., & Jamadar, S. D. (2023). The older
+
+864
+
+adult brain is less modular, more integrated, and less efficient at rest: A systematic
+
+865
+
+review of large-scale resting-state functional brain networks in aging. Psychophysiology,
+
+866
+
+60 (1), e14159.
+
+867
+
+Desrosiers, G., & Ivison, D. (1986). Paired associate learning: Normative data for
+
+868
+
+differences between high and low associate word pairs. Journal of Clinical and
+
+869
+
+Experimental Neuropsychology, 8 (6), 637–642.
+
+870
+
+871
+
+Dubossarsky, H., De Deyne, S., & Hills, T. (2017). Quantifying the structure of free
+association networks across the life span. Developmental Psychology, 53 (8), 1560–1570.
+
+COGNITIVE NETWORK ENRICHMENT
+
+872
+
+Easdale, L. C., Le Pelley, M. E., & Beesley, T. (2019). The onset of uncertainty facilitates
+
+873
+
+the learning of new associations by increasing attention to cues. Quarterly Journal of
+
+874
+
+Experimental Psychology, 72 (2), 193–208.
+
+875
+
+876
+
+877
+
+878
+
+879
+
+41
+
+Erdös, R., & Rényi, A. (1959). On random graphs. Publicationes Mathematicae, 6,
+290–297.
+Estes, W. (1975). Some targets for mathematical psychology. Journal of Mathematical
+Psychology, 12 (3), 263–282.
+Ferreira, L. K., Regina, A. C. B., Kovacevic, N., Martin, M. da G. M., Santos, P. P.,
+
+880
+
+Carneiro, C. de G., . . . Busatto, G. F. (2016). Aging effects on whole-brain functional
+
+881
+
+connectivity in adults free of cognitive and psychiatric disorders. Cerebral Cortex,
+
+882
+
+26 (9), 3851–3865.
+
+883
+
+Fourtassi, A., Bian, Y., & Frank, M. C. (2020). The growth of children’s semantic and
+
+884
+
+phonological networks: Insight from 10 languages. Cognitive Science, 44 (7), e12847.
+
+885
+
+Fradkin, I., & Eldar, E. (2022). Accumulating evidence for myriad alternatives: Modeling
+
+886
+
+887
+
+the generation of free association. Psychological Review, 6, 1492–1520.
+Ge, Y., Grossman, R. I., Babb, J. S., Rabin, M. L., Mannon, L. J., & Kolson, D. L. (2002).
+
+888
+
+Age-related total gray matter and white matter changes in normal adult brain. Part i:
+
+889
+
+Volumetric MR imaging analysis. American Journal of Neuroradiology, 23 (8),
+
+890
+
+1327–1333.
+
+891
+
+Geerligs, L., Renken, R. J., Saliasi, E., Maurits, N. M., & Lorist, M. M. (2015). A
+
+892
+
+brain-wide study of age-related changes in functional connectivity. Cerebral Cortex,
+
+893
+
+25 (7), 1987–1999.
+
+894
+
+895
+
+896
+
+Gerard, L., Zacks, R. T., Hasher, L., & Radvansky, G. A. (1991). Age deficits in retrieval:
+The fan effect. Journal of Gerontology, 46 (4), P131–P136.
+Giorgio, A., Santelli, L., Tomassini, V., Bosnell, R., Smith, S., De Stefano, N., &
+
+897
+
+Johansen-Berg, H. (2010). Age-related changes in grey and white matter structure
+
+898
+
+throughout adulthood. Neuroimage, 51 (3), 943–951.
+
+COGNITIVE NETWORK ENRICHMENT
+
+899
+
+900
+
+901
+
+902
+
+903
+
+904
+
+905
+
+42
+
+Girvan, M., & Newman, M. E. (2002). Community structure in social and biological
+networks. Proceedings of the National Academy of Sciences, 99 (12), 7821–7826.
+Goh, K.-I., Kahng, B., & Kim, D. (2001). Universal behavior of load distribution in
+scale-free networks. Physical Review Letters, 87 (27), 278701.
+Goldstone, R. L. (1994). Similarity, interactive activation, and mapping. Journal of
+Experimental Psychology: Learning, Memory, and Cognition, 20 (1), 3–28.
+Goldstone, R. L., Rogosky, B. J., Pevtzow, R., & Blair, M. (2017). The construction of
+
+906
+
+perceptual and semantic features during category learning. In Handbook of
+
+907
+
+categorization in cognitive science (pp. 851–882). Elsevier.
+
+908
+
+Grady, C. L., Springer, M. V., Hongwanishkul, D., McIntosh, A. R., & Winocur, G. (2006).
+
+909
+
+Age-related changes in brain activity across the adult lifespan. Journal of Cognitive
+
+910
+
+Neuroscience, 18 (2), 227–241.
+
+911
+
+912
+
+913
+
+Hart, B., & Risley, T. R. (1995). Meaningful differences in the everyday experience of
+young American children. Brookes Publishing Co.
+Hartshorne, J. K., & Germine, L. T. (2015). When does cognitive functioning peak? The
+
+914
+
+asynchronous rise and fall of different cognitive abilities across the life span.
+
+915
+
+Psychological Science, 26 (4), 433–443.
+
+916
+
+917
+
+918
+
+919
+
+920
+
+921
+
+922
+
+923
+
+924
+
+925
+
+Hasher, L., & Zacks, R. T. (1988). Working memory, comprehension, and aging: A review
+and a new view. Psychology of Learning and Motivation, 22, 193–224.
+Hills, T. (2019). The dark side of information proliferation. Perspectives on Psychological
+Science, 14 (3), 323–330.
+Hills, T. (2025). Behavioral network science: Language, mind, and society. Cambridge
+University Press.
+Hills, T., & Adelman, J. S. (2015). Recent evolution of learnability in american english
+from 1800 to 2000. Cognition, 143, 87–92.
+Hills, T., & Kenett, Y. N. (2022). Is the mind a network? Maps, vehicles, and skyhooks in
+cognitive network science. Topics in Cognitive Science, 14 (1), 189–208.
+
+COGNITIVE NETWORK ENRICHMENT
+
+926
+
+927
+
+43
+
+Hills, T., & Kenett, Y. N. (2024). An entropy modulation theory of creative exploration.
+Psychological Review., Advance online publication.
+
+928
+
+Hills, T., Mata, R., Wilke, A., & Samanez-Larkin, G. R. (2013). Mechanisms of age-related
+
+929
+
+decline in memory search across the adult life span. Developmental Psychology, 49 (12),
+
+930
+
+2396–2404.
+
+931
+
+Hoffman, P. (2019). Divergent effects of healthy ageing on semantic knowledge and control:
+
+932
+
+Evidence from novel comparisons with semantically impaired patients. Journal of
+
+933
+
+Neuropsychology, 13 (3), 462–484.
+
+934
+
+Hoppe, D. B., Hendriks, P., Ramscar, M., & Rij, J. van. (2022). An exploration of
+
+935
+
+error-driven learning in simple two-layer networks from a discriminative learning
+
+936
+
+perspective. Behavior Research Methods, 54 (5), 2221–2251.
+
+937
+
+Horn, J. L. (1989). Models of intelligence. In L. R. L. (Ed.), Intelligence: Measurement,
+
+938
+
+theory, and public policy: Proceedings of a symposium in honor of lloyd g. humphreys
+
+939
+
+(pp. 29–73). University of Illinois Press.
+
+940
+
+Jeong, D., & Hills, T. T. (2024). Age-related diversification and specialization in the
+
+941
+
+mental lexicon: Comparing aggregate and individual-level network approaches.
+
+942
+
+Cognitive Science, Advanced online publication.
+
+943
+
+Johns, B. T., Jamieson, R. K., & Jones, M. N. (2023). Scalable cognitive modelling:
+
+944
+
+Putting Simon’s (1969) ant back on the beach. Canadian Journal of Experimental
+
+945
+
+Psychology/Revue Canadienne de Psychologie Expérimentale, 77 (3), 185–201.
+
+946
+
+Johns, B. T., & Jones, M. N. (2010). Evaluating the random representation assumption of
+
+947
+
+lexical semantics in cognitive models. Psychonomic Bulletin & Review, 17, 662–672.
+
+948
+
+Johnson-Laird, P. N. (1980). Mental models in cognitive science. Cognitive Science, 4 (1),
+
+949
+
+950
+
+71–115.
+Jones, M. N., Hills, T., & Todd, P. M. (2015). Hidden processes in structural
+
+951
+
+representations: A reply to Abbott, Austerweil, and Griffiths (2015). Psychological
+
+952
+
+Review, 122 (3), 570–574.
+
+COGNITIVE NETWORK ENRICHMENT
+
+953
+
+44
+
+Kello, C. T., Brown, G. D. A., Ferrer-i-Cancho, R., Holden, J. G., Linkenkaer-Hansen, K.,
+
+954
+
+Rhodes, T., & Van Orden, G. C. (2010). Scaling laws in cognitive sciences. Trends in
+
+955
+
+Cognitive Sciences, 14 (5), 223–232.
+
+956
+
+957
+
+958
+
+Kemp, C., & Tenenbaum, J. B. (2008). The discovery of structural form. Proceedings of
+the National Academy of Sciences, 105 (31), 10687–10692.
+Keuleers, E., Stevens, M., Mandera, P., & Brysbaert, M. (2015). Word knowledge in the
+
+959
+
+crowd: Measuring vocabulary size and word prevalence in a massive online experiment.
+
+960
+
+Quarterly Journal of Experimental Psychology, 68 (8), 1665–1692.
+
+961
+
+962
+
+963
+
+964
+
+965
+
+966
+
+967
+
+968
+
+Koen, J. D., & Rugg, M. D. (2019). Neural dedifferentiation in the aging brain. Trends in
+Cognitive Sciences, 23 (7), 547–559.
+Kovács, L., Bóta, A., Hajdu, L., & Krész, M. (2021). Networks in the mind–what
+communities reveal about the structure of the lexicon. Open Linguistics, 7 (1), 181–199.
+Kumar, A. A. (2021). Modeling semantic structure and spreading activation in retrieval
+tasks (PhD thesis). Washington University in St. Louis.
+Larkey, L. B., & Markman, A. B. (2005). Processes of similarity judgment. Cognitive
+Science, 29 (6), 1061–1076.
+
+969
+
+Lemaitre, H., Goldman, A. L., Sambataro, F., Verchinski, B. A., Meyer-Lindenberg, A.,
+
+970
+
+Weinberger, D. R., & Mattay, V. S. (2012). Normal age-related brain morphometric
+
+971
+
+changes: Nonuniformity across cortical thickness, surface area and gray matter volume?
+
+972
+
+Neurobiology of Aging, 33 (3), 617.e1–617.e9.
+
+973
+
+Li, Y., Engelthaler, T., Siew, C. S., & Hills, T. (2019). The Macroscope: A tool for
+
+974
+
+examining the historical structure of language. Behavior Research Methods, 51 (4),
+
+975
+
+1864–1877.
+
+976
+
+977
+
+978
+
+979
+
+Li, Y., & Siew, C. S. (2022). Diachronic semantic change in language is constrained by how
+people use and learn language. Memory & Cognition, 50 (6), 1284–1298.
+Loesche, P., Wiley, J., & Hasselhorn, M. (2015). How knowing the rules affects solving the
+raven advanced progressive matrices test. Intelligence, 48, 58–75.
+
+COGNITIVE NETWORK ENRICHMENT
+
+980
+
+45
+
+Lord, L.-D., Stevner, A. B., Deco, G., & Kringelbach, M. L. (2017). Understanding
+
+981
+
+principles of integration and segregation using whole-brain computational connectomics:
+
+982
+
+Implications for neuropsychiatric disorders. Philosophical Transactions of the Royal
+
+983
+
+Society A: Mathematical, Physical and Engineering Sciences, 375 (2096), 20160283.
+
+984
+
+Lövdén, M., Fratiglioni, L., Glymour, M. M., Lindenberger, U., & Tucker-Drob, E. M.
+
+985
+
+(2020). Education and cognitive functioning across the life span. Psychological Science
+
+986
+
+in the Public Interest, 21 (1), 6–41.
+
+987
+
+Luef, E. M. (2022). Growth algorithms in the phonological networks of second language
+
+988
+
+learners: A replication of siew and vitevitch (2020a). Journal of Experimental
+
+989
+
+Psychology: General, 151 (12), e26.
+
+990
+
+991
+
+992
+
+Lustig, C., May, C. P., & Hasher, L. (2001). Working memory span and the role of
+proactive interference. Journal of Experimental Psychology: General, 130 (2), 199–207.
+Mata, R., Schooler, L. J., & Rieskamp, J. (2007). The aging decision maker: Cognitive
+
+993
+
+aging and the adaptive selection of decision strategies. Psychology and Aging, 22 (4),
+
+994
+
+796–810.
+
+995
+
+May, R. M. (2013). Networks and webs in ecosystems and financial systems. Philosophical
+
+996
+
+Transactions of the Royal Society A: Mathematical, Physical and Engineering Sciences,
+
+997
+
+371 (1987), 20120376.
+
+998
+
+999
+
+1000
+
+McCarley, J. S., Yamani, Y., Kramer, A. F., & Mounts, J. R. (2012). Age, clutter, and
+competitive selection. Psychology and Aging, 27 (3), 616–626.
+McClelland, J. L., & Rumelhart, D. E. (1981). An interactive activation model of context
+
+1001
+
+effects in letter perception: I. An account of basic findings. Psychological Review, 88 (5),
+
+1002
+
+375–407.
+
+1003
+
+1004
+
+1005
+
+1006
+
+Menczer, F., Fortunato, S., & Davis, C. A. (2020). A first course in network science.
+Cambridge University Press.
+Miller, R. R., Barnet, R. C., & Grahame, N. J. (1995). Assessment of the Rescorla-Wagner
+model. Psychological Bulletin, 117 (3), 363–386.
+
+COGNITIVE NETWORK ENRICHMENT
+
+1007
+
+1008
+
+Oberauer, K., Farrell, S., Jarrold, C., & Lewandowsky, S. (2016). What limits working
+memory capacity? Psychological Bulletin, 142 (7), 758–799.
+
+1009
+
+Oberauer, K., & Lin, H.-Y. (2024). An interference model for visual and verbal working
+
+1010
+
+memory. Journal of Experimental Psychology: Learning, Memory, and Cognition,
+
+1011
+
+50 (6), 858–888.
+
+1012
+
+1013
+
+1014
+
+1015
+
+46
+
+Opsahl, T., Agneessens, F., & Skvoretz, J. (2010). Node centrality in weighted networks:
+Generalizing degree and shortest paths. Social Networks, 32 (3), 245–251.
+Park, D. C., & Reuter-Lorenz, P. (2009). The adaptive brain: Aging and neurocognitive
+scaffolding. Annual Review of Psychology, 60, 173–196.
+
+1016
+
+Peper, J. S., Brouwer, R. M., Boomsma, D. I., Kahn, R. S., & Hulshoff Pol, H. E. (2007).
+
+1017
+
+Genetic influences on human brain structure: A review of brain imaging studies in
+
+1018
+
+twins. Human Brain Mapping, 28 (6), 464–473.
+
+1019
+
+Pietschnig, J., Gerdesmann, D., Zeiler, M., & Voracek, M. (2022). Of differing methods,
+
+1020
+
+disputed estimates and discordant interpretations: The meta-analytical multiverse of
+
+1021
+
+brain volume and IQ associations. Royal Society Open Science, 9 (5), 211621.
+
+1022
+
+Qiu, X., FM Oliveira, D., Sahami Shirazi, A., Flammini, A., & Menczer, F. (2017).
+
+1023
+
+Limited individual attention and online virality of low-quality information. Nature
+
+1024
+
+Human Behaviour, 1 (7), 1–7.
+
+1025
+
+Ramscar, M., Hendrix, P., Love, B., & Baayen, R. H. (2013). Learning is not decline: The
+
+1026
+
+mental lexicon as a window into cognition across the lifespan. The Mental Lexicon,
+
+1027
+
+8 (3), 450–481.
+
+1028
+
+Ramscar, M., Hendrix, P., Shaoul, C., Milin, P., & Baayen, H. (2014). The myth of
+
+1029
+
+cognitive decline: Non-linear dynamics of lifelong learning. Topics in Cognitive Science,
+
+1030
+
+6 (1), 5–42.
+
+1031
+
+Ramscar, M., Sun, C. C., Hendrix, P., & Baayen, H. (2017). The mismeasurement of mind:
+
+1032
+
+Life-span changes in paired-associate-learning scores reflect the “cost” of learning, not
+
+1033
+
+cognitive decline. Psychological Science, 28 (8), 1171–1179.
+
+COGNITIVE NETWORK ENRICHMENT
+
+1034
+
+1035
+
+1036
+
+Rescorla, R. A. (1988). Pavlovian conditioning: It’s not what you think it is. American
+Psychologist, 43 (3), 151–160.
+Rescorla, R. A., & Wagner, A. R. (1972). A theory of Pavlovian conditioning: Variations
+
+1037
+
+in the effectiveness of reinforcement and non-reinforcement. In A. H. Prokasy (Ed.),
+
+1038
+
+Classical conditioning II: Current research and theory (pp. 64–69).
+
+1039
+
+Appleton-Century-Crofts.
+
+1040
+
+Resnick, S. M., Pham, D. L., Kraut, M. A., Zonderman, A. B., & Davatzikos, C. (2003).
+
+1041
+
+Longitudinal magnetic resonance imaging studies of older adults: A shrinking brain.
+
+1042
+
+Journal of Neuroscience, 23 (8), 3295–3301.
+
+1043
+
+47
+
+Reuter-Lorenz, P. A., & Cappell, K. A. (2008). Neurocognitive aging and the
+
+1044
+
+compensation hypothesis. Current Directions in Psychological Science, 17 (3), 177–182.
+
+1045
+
+Riedel, L., Heuvel, M. P. van den, & Markett, S. (2022). Trajectory of rich club properties
+
+1046
+
+1047
+
+1048
+
+in structural brain networks. Human Brain Mapping, 43 (14), 4239–4253.
+Roberts, S., & Pashler, H. (2000). How persuasive is a good fit? A comment on theory
+testing. Psychological Review, 107 (2), 358–367.
+
+1049
+
+Roesch, M. R., Esber, G. R., Li, J., Daw, N. D., & Schoenbaum, G. (2012). Surprise!
+
+1050
+
+Neural correlates of Pearce–Hall and Rescorla–Wagner coexist within the brain.
+
+1051
+
+European Journal of Neuroscience, 35 (7), 1190–1200.
+
+1052
+
+1053
+
+1054
+
+1055
+
+1056
+
+1057
+
+1058
+
+1059
+
+1060
+
+Rotaru, A. S., Vigliocco, G., & Frank, S. L. (2018). Modeling the structure and dynamics
+of semantic processing. Cognitive Science, 42 (8), 2890–2917.
+Salthouse, T. A. (1992). Mechanisms of age-cognition relations in adulthood. Lawrence
+Erlbaum Associates, Inc.
+Salthouse, T. A. (2004). What and when of cognitive aging. Current Directions in
+Psychological Science, 13 (4), 140–144.
+Salthouse, T. A. (2019). Trajectories of normal cognitive aging. Psychology and Aging,
+34 (1), 17–24.
+Scarmeas, N., & Stern, Y. (2003). Cognitive reserve and lifestyle. Journal of Clinical and
+
+COGNITIVE NETWORK ENRICHMENT
+
+1061
+
+1062
+
+Experimental Neuropsychology, 25 (5), 625–633.
+Shelton, J. T., Elliott, E. M., Matthews, R. A., Hill, B., & Gouvier, W. D. (2010). The
+
+1063
+
+relationships of working memory, secondary memory, and general fluid intelligence:
+
+1064
+
+Working memory is special. Journal of Experimental Psychology: Learning, Memory,
+
+1065
+
+and Cognition, 36 (3), 813–820.
+
+1066
+
+1067
+
+48
+
+Siew, C. S. (2019). spreadr: An R package to simulate spreading activation in a network.
+Behavior Research Methods, 51 (2), 910–929.
+
+1068
+
+Siew, C. S., & Vitevitch, M. S. (2020). An investigation of network growth principles in the
+
+1069
+
+phonological language network. Journal of Experimental Psychology: General, 149 (12),
+
+1070
+
+2376–2394.
+
+1071
+
+Siew, C. S., Wulff, D. U., Beckage, N., & Kenett, Y. N. (2019). Cognitive network science:
+
+1072
+
+A review of research on cognition through the lens of network representations,
+
+1073
+
+processes, and dynamics. Complexity, 2019, 2108423.
+
+1074
+
+Simon, H. A. (1977). The organization of complex systems. In Models of discovery: And
+
+1075
+
+other topics in the methods of science (pp. 245–261). Dordrecht: Springer Netherlands.
+
+1076
+
+https://doi.org/10.1007/978-94-010-9521-1_14
+
+1077
+
+Soto, F. A., Vogel, E. H., Uribe-Bahamonde, Y. E., & Perez, O. D. (2023). Why is the
+
+1078
+
+Rescorla-Wagner model so influential? Neurobiology of Learning and Memory, 204,
+
+1079
+
+107794.
+
+1080
+
+Spreng, R. N., & Turner, G. R. (2019). The shifting architecture of cognition and brain
+
+1081
+
+function in older adulthood. Perspectives on Psychological Science, 14 (4), 523–542.
+
+1082
+
+Spreng, R. N., & Turner, G. R. (2021). From exploration to exploitation: A shifting mental
+
+1083
+
+1084
+
+mode in late life development. Trends in Cognitive Sciences, 25 (12), 1058–1071.
+Stella, M. (2020). Multiplex networks quantify robustness of the mental lexicon to
+
+1085
+
+catastrophic concept failures, aphasic degradation and ageing. Physica A: Statistical
+
+1086
+
+Mechanics and Its Applications, 554, 124382.
+
+1087
+
+Stella, M., Beckage, N., & Brede, M. (2017). Multiplex lexical networks reveal patterns in
+
+COGNITIVE NETWORK ENRICHMENT
+
+1088
+
+49
+
+early word acquisition in children. Scientific Reports, 7 (1), 1–10.
+
+1089
+
+Stern, Y., Gurland, B., Tatemichi, T. K., Tang, M. X., Wilder, D., & Mayeux, R. (1994).
+
+1090
+
+Influence of education and occupation on the incidence of Alzheimer’s disease. Jama,
+
+1091
+
+271 (13), 1004–1010.
+
+1092
+
+Steyvers, M., & Tenenbaum, J. B. (2005). The large-scale structure of semantic networks:
+
+1093
+
+statistical analyses and a model of semantic growth. Cognitive Science, 29 (1), 41–78.
+
+1094
+
+Stoltzfus, E. R., Hasher, L., & Zacks, R. T. (1996). Working memory and aging: Current
+
+1095
+
+status of the inhibitory view. Working Memory and Human Cognition, 66–88.
+
+1096
+
+Strogatz, S. H. (2001). Exploring complex networks. Nature, 410 (6825), 268–276.
+
+1097
+
+Sutton, R. S., & Barto, A. G. (1981). Toward a modern theory of adaptive networks:
+
+1098
+
+Expectation and prediction. Psychological Review, 88 (2), 135–170.
+
+1099
+
+Sutton, R. S., & Barto, A. G. (2018). Reinforcement learning: An introduction. MIT Press.
+
+1100
+
+Trimmer, P. C., McNamara, J. M., Houston, A. I., & Marshall, J. A. (2012). Does natural
+
+1101
+
+selection favour the Rescorla–Wagner rule? Journal of Theoretical Biology, 302, 39–52.
+
+1102
+
+Troyer, A. K., Moscovitch, M., & Winocur, G. (1997). Clustering and switching as two
+
+1103
+
+components of verbal fluency: Evidence from younger and older healthy adults.
+
+1104
+
+Neuropsychology, 11 (1), 138–146.
+
+1105
+
+Tucker-Drob, E. M., De la Fuente, J., Köhncke, Y., Brandmaier, A. M., Nyberg, L., &
+
+1106
+
+Lindenberger, U. (2022). A strong dependency between changes in fluid and crystallized
+
+1107
+
+abilities in human cognitive aging. Science Advances, 8 (5), eabj2422.
+
+1108
+
+Turnbull, L., Hütt, M.-T., Ioannides, A. A., Kininmonth, S., Poeppl, R., Tockner, K., et
+
+1109
+
+al.others. (2018). Connectivity and complex systems: Learning from a
+
+1110
+
+multi-disciplinary perspective. Applied Network Science, 3, 1–49.
+
+1111
+
+1112
+
+1113
+
+1114
+
+Unsworth, N. (2019). Individual differences in long-term memory. Psychological Bulletin,
+145 (1), 79–139.
+Verhaeghen, P. (2003). Aging and vocabulary score: A meta-analysis. Psychology and
+Aging, 18 (2), 332–339.
+
+COGNITIVE NETWORK ENRICHMENT
+
+50
+
+1115
+
+Vidal-Pineiro, D., Wang, Y., Krogsrud, S. K., Amlien, I. K., Baaré, W. F., Bartres-Faz, D.,
+
+1116
+
+et al.others. (2021). Individual variations in “brain age” relate to early-life factors more
+
+1117
+
+than to longitudinal brain change. Elife, 10, e69995.
+
+1118
+
+Vitevitch, M. S., & Mullin, G. J. (2021). What do cognitive networks do? Simulations of
+
+1119
+
+spoken word recognition using the cognitive network science approach. Brain Sciences,
+
+1120
+
+11 (12), 1628.
+
+1121
+
+Weeks, J. C., Grady, C. L., Hasher, L., & Buchsbaum, B. R. (2020). Holding on to the
+
+1122
+
+past: Older adults show lingering neural activation of no-longer-relevant items in
+
+1123
+
+working memory. Journal of Cognitive Neuroscience, 32 (10), 1946–1962.
+
+1124
+
+Wulff, D. U., De Deyne, S., Aeschbach, S., & Mata, R. (2022). Using network science to
+
+1125
+
+understand the aging lexicon: Linking individuals’ experience, semantic networks, and
+
+1126
+
+cognitive performance. Topics in Cognitive Science, 14 (1), 93–110.
+
+1127
+
+1128
+
+1129
+
+1130
+
+1131
+
+1132
+
+1133
+
+Wulff, D. U., De Deyne, S., Jones, M. N., & Mata, R. (2019). New perspectives on the
+aging lexicon. Trends in Cognitive Sciences, 23 (8), 686–698.
+Wulff, D. U., Hills, T., & Mata, R. (2022). Structural differences in the semantic networks
+of younger and older adults. Scientific Reports, 12 (21459), 1–13.
+Yau, J. O.-Y., & McNally, G. P. (2023). The rescorla-wagner model, prediction error, and
+fear learning. Neurobiology of Learning and Memory, 203, 107799.
+Yu, C., Suanda, S. H., & Smith, L. B. (2019). Infant sustained attention but not joint
+
+1134
+
+attention to objects at 9 months predicts vocabulary at 12 and 15 months.
+
+1135
+
+Developmental Science, 22 (1), e12735.
+
+1136
+
+Zhu, J.-Q., Sundh, J., Spicer, J., Chater, N., & Sanborn, A. N. (2024). The autocorrelated
+
+1137
+
+bayesian sampler: A rational process for probability judgments, estimates, confidence
+
+1138
+
+intervals, choices, confidence judgments, and response times. Psychological Review,
+
+1139
+
+131 (2), 456–493.
+
+1140
+
+1141
+
+Zortea, M., Menegola, B., Villavicencio, A., & Salles, J. F. de. (2014). Graph analysis of
+semantic word association among children, adults, and the elderly. Psicologia: Reflexao
+
+COGNITIVE NETWORK ENRICHMENT
+
+1142
+
+e Critica, 27, 90–99.
+
+51
+
+COGNITIVE NETWORK ENRICHMENT
+
+52
+
+Table 1
+Statistics for the environments and growing representations.
+
+Type
+
+Measures
+
+Nodes
+Edges
+Strength
+Degree
+ASPL
+ER random
+C
+M
+Nodes
+Edges
+Strength
+Degree
+ASPL
+Scale-free
+C
+M
+Nodes
+Edges
+Strength
+Degree
+ASPL
+Small-world
+C
+M
+Nodes
+Edges
+Strength
+Degree
+Scale-free small-world ASPL
+C
+M
+Note:
+
+Environment
+499.84
+1984.16
+8.003
+7.94
+3.239
+0.016
+0.282
+442.23
+1390.60
+9.042
+6.29
+3.141
+0.382
+0.111
+499.81
+1941.61
+8.003
+7.77
+3.551
+0.049
+0.653
+445.21
+1193.40
+8.981
+5.36
+3.612
+0.379
+0.611
+
+1
+305.15
+234.82
+0.010
+0.94
+0.056
+0.002
+0.952
+172.12
+219.51
+0.009
+0.99
+0.028
+0.158
+0.597
+305.43
+234.30
+0.010
+0.94
+0.050
+0.006
+0.957
+176.64
+199.44
+0.009
+0.90
+0.038
+0.165
+0.744
+
+Epoch
+2
+3
+415.16
+449.25
+0.020
+1.80
+0.091
+0.004
+0.766
+248.13
+755.67
+0.016
+3.42
+0.016
+0.182
+0.535
+415.35
+447.05
+0.020
+1.79
+0.099
+0.012
+0.800
+253.54
+666.05
+0.017
+2.99
+0.019
+0.190
+0.717
+
+459.33
+941.92
+0.029
+3.77
+0.033
+0.019
+0.647
+295.28
+1570.71
+0.022
+7.10
+0.012
+0.201
+0.500
+459.63
+936.21
+0.029
+3.75
+0.034
+0.028
+0.707
+301.05
+1414.21
+0.024
+6.35
+0.014
+0.208
+0.706
+
+4
+478.76
+1832.35
+0.039
+7.33
+0.018
+0.043
+0.583
+327.32
+2430.35
+0.028
+10.99
+0.011
+0.214
+0.475
+478.88
+1803.15
+0.039
+7.22
+0.019
+0.051
+0.670
+333.10
+2225.90
+0.030
+9.99
+0.012
+0.223
+0.700
+
+Measures averaged over 1000 environments and cognitive representations learned over
+
+four epochs of 250 learning events each. Nodes indicate non-isolates. Strength is sum of edge
+weights. Degree is number of associations positive. ASPL is average shortest path length. C is
+mean local clustering coefficient. M is modularity.
+
+
