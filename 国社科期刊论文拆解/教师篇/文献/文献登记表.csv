@@ -7,9 +7,9 @@ T05,"De Deyne, Navarro, Perfors, Brysbaert & Storms (2019). BRM 51(3), 987–100
 T06,"van Hell & de Groot (1998). BLC 1(3), 193–211",词类预期：名词、具体词、同源词的跨语言联想更常互为译词,摘要,Cambridge 出版页摘要,出版页,已核（摘要层）
 T07,"Fitzpatrick & Thwaites (2020). Language Teaching 53(3), 237–274",跨语言联想综述；Kolers 1963、van Hell & de Groot 1998、Fitzpatrick & Izura 2011 的转述；一语启动只在低水平者中显著,全文,PDF 第29–30页（内部页码，正式页码待核）,全龄篇 R02 L03_全文提取.txt,已核
 T08,"Fitzpatrick & Izura (2011). SSLA 33(3), 373–398",二语联想经一语中介,摘要；综述转述,Cambridge 出版页摘要；T07 PDF 第30页,出版页；卡迪夫仓储 403,已核（摘要层，OpenAlex 摘要：一语译词启动显著，提示一语中介，联系修正层级模型讨论）；全文待下载
-T09,"Burke & Peters (1986). Psychology and Aging 1(4), 283–292",语义稳定观,全文,—,项目文件夹 PDF,已核
+T09,"Burke & Peters (1986). Psychology and Aging 1(4), 283–292",语义稳定观,全文,摘要,项目文件夹 PDF,已核（2026-12-10 复核摘要：80 名年轻人、80 名老年人、113 个刺激词）
 T10,"Dubossarsky, De Deyne & Hills (2017). Dev Psych 53(8), 1560–1570",年龄的非线性变化,相关章节,全龄篇 R02 L02,全龄篇 R02,已核
-T11,"Jeong & Hills (2024). Cognitive Science 48(11), e70008",汇总网络与个人层面的区别,相关章节,全龄篇 R02 L01,全龄篇 R02,已核
+T11,"Jeong & Hills (2024). Cognitive Science 48(11), e70008",个人层面与汇总层面：多数模式一致；年长者同一刺激词的多个反应彼此距离更远,相关章节,摘要,全龄篇 R02,已核（2026-12-10 复核摘要）
 T12,"Zhang & Wang (2026). Cognitive Science 50(4), e70205",同一数据；任务间隔约半年,全文,§2.1、§2.3,项目文件夹 PDF,已核；背景信息与原始文件不符，见核查文件
 T13,"Joulin et al. (2018). EMNLP 2018, 2979–2984",对齐词向量,原文,—,此前核对,已核
 T14,"Bojanowski et al. (2017). TACL 5, 135–146",fastText,题录（OpenAlex）,—,OpenAlex,题录已核
@@ -28,3 +28,4 @@ T26,"Thompson, Roberts & Lupyan (2020). NHB 4(10), 1029–1038",跨语言语义�
 T27,"Verhaeghen (2003). Psychology and Aging 18(2), 332–339",年长者词汇量更大,摘要（PubMed 12825780）,摘要,PubMed 片段,已核（摘要层）：年长者词汇分数高 0.80 SD；产出测验 0.68 SD
 T28,Gentner (1982); Gentner & Boroditsky (2001),词类差异：名词意义跨语言更稳定,未取得,—,实验室页面 404,待下载；在此之前讨论中的这一推理写成本研究的解释
 T29,"Ameel, Storms, Malt & Van Assche (2008). Proceedings of the Annual Meeting of the Cognitive Science Society 30, 53–58",语义趋同（会议版）：双语者两种语言的类别原型相关更高，类别边界更简单,全文,摘要；p. 57 总讨论,全文/Ameel2008CogSci.pdf（eScholarship）,已核
+T30,张萍 (2026). 汉英词汇联想反应分类的共用框架：MMAF的构建及可适性分析. 世界汉语教学 40(1): 101–112,同一数据（中年组、老年组）；国内联想研究关注二语与母语是否共享概念系统,全文,p. 102；p. 108,项目文件夹 MMAF原文_张萍2026.pdf,"已核；p. 108 称老年组为""退休教师""，与 Zhang & Wang 2026""in-service""不一致，待用户确认"

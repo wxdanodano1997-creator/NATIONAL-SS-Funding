@@ -4,7 +4,7 @@
 输出：结果/主图_跨语言一致性.png、.pdf
 误差线：同组同词类 10 个刺激词的标准误。
 本机没有宋体，中文暂用文泉驿正黑、西文用 Liberation Serif（与 Times New Roman 等宽）；
-定稿时把 ZH_FONT 改为 SimSun、EN_FONT 改为 Times New Roman 重跑。
+有 SimSun 和 Times New Roman 时自动使用（投稿要求）；没有时退回开源字体。
 """
 from pathlib import Path
 import numpy as np
@@ -15,8 +15,10 @@ import matplotlib.pyplot as plt
 from matplotlib import font_manager as fm
 
 HERE = Path(__file__).resolve().parent
-ZH_FONT = 'WenQuanYi Zen Hei'
-EN_FONT = 'Liberation Serif'
+_have = {f.name for f in fm.fontManager.ttflist}
+ZH_FONT = next((f for f in ['SimSun', 'NSimSun', 'Songti SC', 'STSong', 'WenQuanYi Zen Hei'] if f in _have), 'WenQuanYi Zen Hei')
+EN_FONT = next((f for f in ['Times New Roman', 'Liberation Serif'] if f in _have), 'Liberation Serif')
+print('图字体：', ZH_FONT, EN_FONT)
 plt.rcParams.update({'font.family': [EN_FONT, ZH_FONT], 'font.size': 10.5,
                      'axes.linewidth': 0.8, 'axes.edgecolor': 'black',
                      'axes.unicode_minus': True})
