@@ -72,6 +72,8 @@ ex = pd.read_csv(R / '描述_典型对应示例.csv')
 for _, r in ex.iterrows():
     exp += [(f'表5·{r["刺激词_英"]}·{r["组别"]}·{r["汉语反应"]}', f(r['汉语比例'], 2)),
             (f'表5·{r["刺激词_英"]}·{r["组别"]}·{r["英语反应"]}', f(r['英语比例'], 2))]
+rel = pd.read_csv(R / '核查_译词编码一致性.csv').set_index('范围')
+exp += [('编码一致率', f"{rel.loc['全部', '一致率'] * 100:.1f}%"), ('编码kappa', f(rel.loc['全部', 'kappa'], 2))]
 # 文献中的数字（出处见 文献/论断证据表.csv），不由本研究计算
 LIT = {'0.80': 'Verhaeghen 2003 摘要'}
 exp += [(f'文献·{v}', k) for k, v in LIT.items()]

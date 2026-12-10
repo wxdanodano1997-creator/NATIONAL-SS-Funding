@@ -1,0 +1,25 @@
+﻿编号,刺激词_汉,刺激词_英,汉语反应,英语反应,来源,判定,复判,说明,备注
+6,睡,sleep,美容,beauty,向量最近邻,1,0,美容—beauty（语境 beauty sleep）,
+34,暗指,imply,猜想,theory,向量最近邻,0,1,,
+39,白色的,white,浴巾,towel,向量最近邻,1,0,浴巾—towel,
+66,复杂的,complex,心情,feeling,向量最近邻,0,1,,
+84,吸引,attract,帅哥,handsome,词典,1,0,,
+94,河流,river,浅蓝色,blue,向量最近邻,0,1,,
+96,老的,old,自己,own,向量最近邻,1,0,自己—own,
+97,暗指,imply,寓意,symbolize,向量最近邻,0,1,,
+123,树,tree,避雨,shelter,向量最近邻,0,1,,
+125,微笑,smile,狅笑,laugh,向量最近邻,0,1,,“狅笑”按“狂笑”理解。
+141,吸引,attract,吸附,absorb,词典,1,0,,
+181,扔,throw,甩,dump,词典,0,1,甩=fling；语境中 dump 为倾倒、丢弃,
+187,睡,sleep,梦想,dream,词典,0,1,"语境（睡）中 dream 为""梦""，梦想为志向义",
+198,扔,throw,使劲儿扔,throw away,向量最近邻,0,1,,
+231,适当的,proper,可使用,use,向量最近邻,1,0,可使用—use,
+245,暗指,imply,直白,open,词典,0,1,直白=straightforward，非 open,
+261,河流,river,壮美,beautiful,向量最近邻,0,1,,
+265,和平,peace,和乐,harmony,向量最近邻,0,1,,
+318,柔软的,soft,玩具,plush toys,向量最近邻,1,0,玩具—plush toys，中心词 toy,
+349,和平,peace,爱心,heart,词典,1,0,,
+356,尝试,attempt,愿意,wish,词典,1,0,,
+359,价值,value,衡量,assess,向量最近邻,0,1,,
+108,计算机,computer,广,ai,向量最近邻,0,?,,查词后仍难辨“广”的原意。
+140,扔,throw,了,way,向量最近邻,0,?,,查词后仍难辨“了”的原意。
