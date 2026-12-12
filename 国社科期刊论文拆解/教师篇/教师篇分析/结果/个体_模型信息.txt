@@ -1,0 +1,78 @@
+  未采用： (1 + 词性 | 被试编号) + (1 + 组别 | 刺激词_英) ； boundary (singular) fit: see help('isSingular')；奇异拟合 
+  未采用： (1 + 词性 || 被试编号) + (1 + 组别 || 刺激词_英) ； boundary (singular) fit: see help('isSingular')；奇异拟合 
+
+==== RQ1 跨语言词汇一致性 ====
+固定效应： 词汇_指标 ~ 组别 * 词性  
+随机效应： (1 | 被试编号) + (1 | 刺激词_英) （ 收敛，非奇异 ）
+观测数： 2820 ；被试 94 ；刺激词 30 
+被试层面均值的组内合并标准差： 0.04519817 
+ Groups    Name        Std.Dev.
+ 被试编号  (Intercept) 0.033865
+ 刺激词_英 (Intercept) 0.021156
+ Residual              0.163954
+Type III Analysis of Variance Table with Satterthwaite's method
+            Sum Sq  Mean Sq NumDF   DenDF F value Pr(>F)
+组别      0.047134 0.015711     3   90.00  0.5845 0.6267
+词性      0.052570 0.026285     2   27.24  0.9778 0.3889
+组别:词性 0.187558 0.031260     6 2691.00  1.1629 0.3233
+  未采用： (1 + 词性 | 被试编号) + (1 + 组别 | 刺激词_英) ； boundary (singular) fit: see help('isSingular')；奇异拟合 
+  未采用： (1 + 词性 || 被试编号) + (1 + 组别 || 刺激词_英) ； boundary (singular) fit: see help('isSingular')；奇异拟合 
+  未采用： (1 | 被试编号) + (1 | 刺激词_英) ； boundary (singular) fit: see help('isSingular')；奇异拟合 
+
+==== RQ2 跨语言语义一致性 ====
+固定效应： 语义_指标 ~ 组别 * 词性  
+随机效应： (1 | 被试编号) + (1 | 刺激词_英) （ 最简结构 ）
+观测数： 2820 ；被试 94 ；刺激词 30 
+被试层面均值的组内合并标准差： 0.0140792 
+ Groups    Name        Std.Dev.
+ 被试编号  (Intercept) 0.011869
+ 刺激词_英 (Intercept) 0.000000
+ Residual              0.041480
+Type III Analysis of Variance Table with Satterthwaite's method
+            Sum Sq   Mean Sq NumDF DenDF F value  Pr(>F)  
+组别      0.011684 0.0038946     3    90  2.2635 0.08647 .
+词性      0.003925 0.0019625     2  2718  1.1406 0.31979  
+组别:词性 0.025870 0.0043116     6  2718  2.5058 0.02022 *
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+  未采用： (1 + 词性 | 被试编号) + (1 + 组别 | 刺激词_英) ； boundary (singular) fit: see help('isSingular')；奇异拟合 
+  未采用： (1 + 词性 || 被试编号) + (1 + 组别 || 刺激词_英) ； boundary (singular) fit: see help('isSingular')；奇异拟合 
+
+==== 补充模型 词汇一致性 ====
+固定效应： 词汇_指标 ~ 组别 * 词性 + 英语水平 + 留学 
+随机效应： (1 | 被试编号) + (1 | 刺激词_英) （ 收敛，非奇异 ）
+观测数： 2820 ；被试 94 ；刺激词 30 
+被试层面均值的组内合并标准差： 0.04519817 
+ Groups    Name        Std.Dev.
+ 被试编号  (Intercept) 0.034532
+ 刺激词_英 (Intercept) 0.021156
+ Residual              0.163954
+Type III Analysis of Variance Table with Satterthwaite's method
+            Sum Sq   Mean Sq NumDF   DenDF F value Pr(>F)
+组别      0.045631 0.0152104     3   88.00  0.5658 0.6390
+词性      0.052570 0.0262848     2   27.24  0.9778 0.3889
+英语水平  0.000024 0.0000243     1   88.00  0.0009 0.9761
+留学      0.000793 0.0007934     1   88.00  0.0295 0.8640
+组别:词性 0.187558 0.0312596     6 2691.00  1.1629 0.3233
+  未采用： (1 + 词性 | 被试编号) + (1 + 组别 | 刺激词_英) ； boundary (singular) fit: see help('isSingular')；奇异拟合 
+  未采用： (1 + 词性 || 被试编号) + (1 + 组别 || 刺激词_英) ； boundary (singular) fit: see help('isSingular')；奇异拟合 
+  未采用： (1 | 被试编号) + (1 | 刺激词_英) ； boundary (singular) fit: see help('isSingular')；奇异拟合 
+
+==== 补充模型 语义一致性 ====
+固定效应： 语义_指标 ~ 组别 * 词性 + 英语水平 + 留学 
+随机效应： (1 | 被试编号) + (1 | 刺激词_英) （ 最简结构 ）
+观测数： 2820 ；被试 94 ；刺激词 30 
+被试层面均值的组内合并标准差： 0.0140792 
+ Groups    Name        Std.Dev.  
+ 被试编号  (Intercept) 1.2045e-02
+ 刺激词_英 (Intercept) 7.0716e-08
+ Residual              4.1480e-02
+Type III Analysis of Variance Table with Satterthwaite's method
+             Sum Sq   Mean Sq NumDF  DenDF F value  Pr(>F)  
+组别      0.0112348 0.0037449     3   88.0  2.1765 0.09644 .
+词性      0.0039250 0.0019625     2 2717.9  1.1406 0.31979  
+英语水平  0.0000251 0.0000251     1   88.0  0.0146 0.90424  
+留学      0.0001576 0.0001576     1   88.0  0.0916 0.76290  
+组别:词性 0.0258697 0.0043116     6 2718.0  2.5058 0.02022 *
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
